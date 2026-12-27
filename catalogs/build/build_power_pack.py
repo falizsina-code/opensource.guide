@@ -61,10 +61,9 @@ def story(toc):
     st.append(h1("1.  General Overview"))
     st.append(P("This catalogue describes the Diesel Power Pack supplied by Foxsson "
                 "Energy Technology Co., Ltd. (FOXSSON FET). The power pack is a "
-                "skid-mounted diesel hydraulic power unit for coiled tubing workover "
-                "packages. It provides all hydraulic power required to operate and "
-                "control the coiled tubing reel, injector head, power hose reels and the "
-                "BOP control system."))
+                "skid-mounted diesel hydraulic power unit. It supplies the hydraulic "
+                "circuits of the coiled tubing equipment through dedicated, "
+                "pressure-limited, quick-connect outlets."))
     st.append(P("The power unit skid carries the diesel engine, fuel tank, transfer "
                 "case, hydraulic pumps, hydraulic tank, radiator, generator and "
                 "batteries. The skid base is equipped with a drip pan, 300 × 150 mm "
@@ -95,20 +94,6 @@ def story(toc):
         ["Skid base", "Drip pan with drain port · forklift pockets 300 × 150 mm at "
                       "1,830 mm centres · lifting lugs at each corner · enclosed base"],
     ]))
-
-    st.append(h2("2.2  Companion Skids"))
-    st.append(make_table([
-        ["Item", "Specification"],
-        ["Three-phase AC generator skid",
-         "Rated power 50 kW · voltage 220 V · dimensions ~1,880 × 900 × 1,300 mm · "
-         "weight ~1,200 kg · ambient temperature 60 °C · air intake turbocharged with "
-         "aftercooler · electronic speed governor · 24 V electric start · closed-loop "
-         "water cooling · skid base with lifting holes"],
-        ["Tool box skid",
-         "Dimensions ~5,000 × 2,500 × 2,400 mm · forklift pockets 300 × 150 mm "
-         "(1,830 mm centre-to-center) · lifting lugs at each corner"],
-        ["Diesel fuel tank", "Capacity 2,000 L (separate tank)"],
-    ], [120, CONTENT_W - 120]))
 
     # ---------------- 3. diesel engine ----------------
     st.append(h1("3.  Diesel Engine — CAT C15"))
@@ -157,27 +142,29 @@ def story(toc):
                 "hydraulic components, safety devices and auxiliary devices. Hydraulic "
                 "pumps, valves and components are Parker (Denison)."))
 
-    st.append(h2("5.1  Main Hydraulic System (Injector Drive)"))
-    st.append(P("The main hydraulic system drives the injector head. It is a closed-loop "
-                "system consisting of hydraulic pumps, hydraulic motors, hydraulic valves "
-                "and filters, with stepless speed regulation. The two hydraulic lines "
-                "supplying the injector motor are fitted with high-pressure filters with "
-                "visual clogging indicators."))
+    st.append(h2("5.1  Main Hydraulic System (Injector Drive Circuit)"))
+    st.append(P("The main hydraulic system is the closed-loop injector drive circuit. It "
+                "consists of hydraulic pumps, hydraulic motors, hydraulic valves and "
+                "filters, with stepless speed regulation. The two pressure lines of the "
+                "circuit are fitted with high-pressure filters with visual clogging "
+                "indicators. The circuit powers the injector drive motor of the coiled "
+                "tubing unit through quick-connect outlets."))
 
     st.append(h2("5.2  Auxiliary Hydraulic System"))
-    st.append(P("The auxiliary hydraulic system is powered by hydraulic pumps for the "
-                "following equipment:"))
+    st.append(P("The auxiliary hydraulic system is powered by hydraulic pumps with "
+                "dedicated, pressure-limited outlets for the connected coiled tubing "
+                "equipment:"))
     st.extend(bullets([
-        "Tubing reel drive motor",
-        "Tubing guide motor",
-        "Tubing guide height control cylinder",
-        "Hose reel motors",
-        "Control cabin lift cylinder",
-        "BOP control",
-        "Stripper control",
-        "Injector head chain gripper clamping system",
-        "Injector head chain tensioning system",
-        "Hydraulic oil cooling fan",
+        "Reel drive motor outlet (32 gpm @ 2,500 psi)",
+        "Tubing guide drive outlet (19 gpm @ 2,500 psi, shared circuit)",
+        "Tubing guide elevation cylinder outlet",
+        "Hose reel drive outlets",
+        "Control cabin lift cylinder outlet",
+        "BOP control supply (15 gpm @ 3,000 psi, with accumulators)",
+        "Stripper control supply",
+        "Injector chain gripper clamping supply",
+        "Injector chain tensioning supply",
+        "Hydraulic oil cooling fan supply (15 gpm)",
     ]))
 
     st.append(h2("5.3  Circuit Design Basis"))
@@ -203,8 +190,8 @@ def story(toc):
 
     st.append(h2("5.5  Manual Hand-Pump Backup"))
     st.append(P("A manual hand-pump system is provided to supply backup power for the "
-                "BOP, the stripper, the injector head chain clamping system and the "
-                "injector head chain tensioning system."))
+                "BOP circuit, the stripper circuit, the injector chain clamping circuit "
+                "and the injector chain tensioning circuit of the connected equipment."))
 
     st.append(h2("5.6  Reservoir, Filtration and Cooling"))
     st.extend(bullets([
@@ -225,9 +212,9 @@ def story(toc):
     d = hydraulic_schematic()
     fh = CONTENT_W * d.height / float(d.width)
     st.append(DrawingFlowable(d, CONTENT_W, fh))
-    st.append(P("Figure 1 — Hydraulic schematic of the FOXSSON FET diesel power pack: "
+    st.append(P("Figure 1 — Hydraulic schematic, drawing No. FX-PP-HS-001, Rev. A: "
                 "CAT C15 engine, FUNK / STABLE transfer case, Parker (Denison) hydraulic "
-                "components, Eaton (or equivalent) quick-connect fittings.", "caption"))
+                "components, Eaton (or equivalent) quick-connect outlets.", "caption"))
     st.append(P("Note: Before breaking any line in the BOP circuit, refer to the BOP "
                 "pressure gauge on the power pack and ensure that the circuit pressure "
                 "is zero.", "note"))

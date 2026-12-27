@@ -22,12 +22,12 @@ pdfmetrics.registerFontFamily("DVS", normal="DVS", bold="DVS-B",
                               italic="DVS", boldItalic="DVS-B")
 
 # ---------------------------------------------------------------- colours
-NAVY = colors.HexColor("#013147")
-NAVY_2 = colors.HexColor("#0A4A68")
+NAVY = colors.HexColor("#0E5A44")     # deep corporate green (primary accent)
+NAVY_2 = colors.HexColor("#17785C")
 GREY = colors.HexColor("#5B6770")
-LIGHT = colors.HexColor("#EEF2F5")
-LINE = colors.HexColor("#C7D2D9")
-ROW_ALT = colors.HexColor("#F6F9FA")
+LIGHT = colors.HexColor("#EAF2EE")
+LINE = colors.HexColor("#C2D6CB")
+ROW_ALT = colors.HexColor("#F3F7F4")
 WHITE = colors.white
 GOLD = colors.HexColor("#A8873B")
 

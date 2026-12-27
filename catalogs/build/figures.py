@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
-"""Vector figures: hydraulic schematic and tubing-reel general arrangement.
+"""Engineering drawings for the FOXSSON FET catalogues.
 
+Drawings are styled as CAD-produced sheets: zone border, title block,
+dimension lines with arrowheads, centre lines, hatching and balloons.
 Importing `common` first registers the DejaVu fonts used by the drawings.
-Both drawings are sized so that they fit on one catalogue page together
-with their section heading and caption.
 """
 
 import math
@@ -14,23 +14,26 @@ from reportlab.lib import colors
 
 import common  # noqa: F401  (registers fonts, defines palette)
 
-NAVY = common.NAVY
-INK = colors.HexColor("#1D252B")
-GREY = common.GREY
-LINE = colors.HexColor("#9FB0BA")
+INK = colors.HexColor("#1D252B")     # object / geometry lines
+GREY = colors.HexColor("#5B6770")    # dimension text, secondary lines
+GREEN = common.NAVY                  # corporate accent (title block, stamps)
+LINEC = colors.HexColor("#9FB0BA")   # thin construction lines
 WHITE = colors.white
 LIGHT = common.LIGHT
+FILL = colors.HexColor("#E7EEEA")    # section / component fill
 
-FS = 1.0  # drawings are sized 1:1 for the 503 pt content width
+OBJ = 1.25    # object line weight
+THIN = 0.55   # dimension / extension line weight
+SYM = 0.85    # symbol line weight
 
 
-def T(x, y, s, size=7.2, font="DVS", color=INK, anchor="start"):
+def T(x, y, s, size=6.4, font="DVS", color=INK, anchor="start"):
     t = String(x, y, s, fontName=font, fontSize=size, fillColor=color)
     t.textAnchor = anchor
     return t
 
 
-def L(x1, y1, x2, y2, w=0.9, color=NAVY, dash=None):
+def L(x1, y1, x2, y2, w=OBJ, color=INK, dash=None):
     l = Line(x1, y1, x2, y2)
     l.strokeWidth = w
     l.strokeColor = color
@@ -39,7 +42,7 @@ def L(x1, y1, x2, y2, w=0.9, color=NAVY, dash=None):
     return l
 
 
-def R(x, y, w, h, fill=None, stroke=NAVY, sw=0.9, dash=None):
+def R(x, y, w, h, fill=None, stroke=INK, sw=OBJ, dash=None):
     r = Rect(x, y, w, h, strokeWidth=sw)
     r.fillColor = fill if fill is not None else None
     r.strokeColor = stroke
@@ -48,54 +51,220 @@ def R(x, y, w, h, fill=None, stroke=NAVY, sw=0.9, dash=None):
     return r
 
 
-def C(x, y, r, fill=WHITE, stroke=NAVY, sw=0.9):
+def C(x, y, r, fill=WHITE, stroke=INK, sw=SYM):
     c = Circle(x, y, r, strokeWidth=sw)
     c.fillColor = fill
     c.strokeColor = stroke
     return c
 
 
-def arrow(x1, y1, x2, y2, w=0.9, color=NAVY, size=3.0):
-    g = Group()
-    g.add(L(x1, y1, x2, y2, w=w, color=color))
-    ang = math.atan2(y2 - y1, x2 - x1)
-    a1 = ang + math.radians(150)
-    a2 = ang - math.radians(150)
-    g.add(Polygon([x2, y2,
-                   x2 + size * 2 * math.cos(a1), y2 + size * 2 * math.sin(a1),
-                   x2 + size * 2 * math.cos(a2), y2 + size * 2 * math.sin(a2)],
-                  fillColor=color, strokeColor=color, strokeWidth=0.2))
-    return g
+CENTER_DASH = [7, 2.4, 1.6, 2.4]
+HIDDEN_DASH = [4, 2]
+
+
+def centreline(d, x1, y1, x2, y2):
+    d.add(L(x1, y1, x2, y2, w=0.4, color=GREY, dash=CENTER_DASH))
+
+
+def hiddenline(d, x1, y1, x2, y2):
+    d.add(L(x1, y1, x2, y2, w=0.5, color=GREY, dash=HIDDEN_DASH))
+
+
+def arrowhead(d, x, y, dx, dy, size=6.5, color=INK):
+    """Filled drafting arrowhead pointing along (dx, dy)."""
+    n = math.hypot(dx, dy)
+    ux, uy = dx / n, dy / n
+    px, py = -uy, ux
+    d.add(Polygon([x, y,
+                   x - size * ux + size * 0.28 * px, y - size * uy + size * 0.28 * py,
+                   x - size * ux - size * 0.28 * px, y - size * uy - size * 0.28 * py],
+                  fillColor=color, strokeColor=color, strokeWidth=0.1))
+
+
+def dim_line(d, x1, y1, x2, y2, inside=True):
+    """Dimension line with arrowheads at both ends."""
+    d.add(L(x1, y1, x2, y2, w=THIN, color=GREY))
+    dx, dy = x2 - x1, y2 - y1
+    n = math.hypot(dx, dy)
+    ux, uy = dx / n, dy / n
+    if inside:
+        arrowhead(d, x1, y1, ux, uy, color=GREY)
+        arrowhead(d, x2, y2, -ux, -uy, color=GREY)
+    else:
+        arrowhead(d, x1, y1, -ux, -uy, color=GREY)
+        arrowhead(d, x2, y2, ux, uy, color=GREY)
+
+
+def dim_h(d, xa, xb, y, text, ya, yb, size=6.0, outside=False):
+    """Horizontal dimension: extension lines from (xa,ya)/(xb,yb) down to y."""
+    d.add(L(xa, ya, xa, y + (2.5 if ya > y else -2.5), w=THIN, color=GREY))
+    d.add(L(xb, yb, xb, y + (2.5 if yb > y else -2.5), w=THIN, color=GREY))
+    dim_line(d, xa, y, xb, y, inside=not outside)
+    cx = (xa + xb) / 2.0
+    d.add(T(cx, y + 2.0, text, size=size, font="DVS-B", color=INK, anchor="middle"))
+
+
+def dim_v(d, ya, yb, x, text, xa, xb, size=6.0, outside=False):
+    """Vertical dimension: extension lines from (xa,ya)/(xb,yb) across to x."""
+    d.add(L(xa, ya, x + (2.5 if xa > x else -2.5), ya, w=THIN, color=GREY))
+    d.add(L(xb, yb, x + (2.5 if xb > x else -2.5), yb, w=THIN, color=GREY))
+    dim_line(d, x, ya, x, yb, inside=not outside)
+    cy = (ya + yb) / 2.0
+    d.add(T(x + 3.0, cy - 2.0, text, size=size, font="DVS-B", color=INK))
+
+
+def dim_dia(d, cx, cy, r, text, size=6.0):
+    """Diameter dimension drawn horizontally across a circular feature."""
+    dim_line(d, cx - r, cy, cx + r, cy)
+    d.add(T(cx + r + 4, cy - 2.0, text, size=size, font="DVS-B", color=INK))
+
+
+def leader(d, x, y, tx, ty, text=None, side=1, size=5.6):
+    """Leader line with start arrow to feature (x,y), landing at (tx,ty)."""
+    arrowhead(d, x, y, tx - x, ty - y, size=5.0, color=GREY)
+    d.add(L(x, y, tx, ty, w=THIN, color=GREY))
+    if text:
+        if side >= 0:
+            d.add(T(tx + 3, ty - 2.0, text, size=size, color=GREY))
+        else:
+            d.add(T(tx - 3, ty - 2.0, text, size=size, color=GREY, anchor="end"))
+
+
+def hatch(d, x, y, w, h, step=3.4, color=GREY):
+    """45-degree section hatching clipped to the rectangle."""
+    i = x - h
+    while i < x + w:
+        xa = max(x, i)
+        ya = y + (xa - i)
+        xb = min(x + w, i + h)
+        yb = y + (xb - i)
+        if xb > xa + 0.4:
+            d.add(L(xa, ya, xb, yb, w=0.45, color=color))
+        i += step
 
 
 def balloon(d, x, y, n, tx=None, ty=None):
-    """Numbered drafting balloon; optional leader to (tx, ty)."""
-    d.add(C(x, y, 7, fill=WHITE, stroke=NAVY, sw=0.9))
-    d.add(T(x, y - 2.1, str(n), size=6.0, font="DVS-B", color=NAVY, anchor="middle"))
+    """Numbered drafting balloon with an optional leader."""
+    d.add(C(x, y, 7, fill=WHITE, stroke=INK, sw=SYM))
+    d.add(T(x, y - 2.1, str(n), size=6.0, font="DVS-B", color=INK, anchor="middle"))
     if tx is not None:
-        d.add(L(x, y - 7, tx, ty, w=0.6, color=GREY))
+        arrowhead(d, tx, ty, x - tx, y - ty, size=5.0, color=GREY)
+        d.add(L(x, y - 7, tx, ty, w=THIN, color=GREY))
+
+
+def junction(d, x, y):
+    d.add(C(x, y, 1.7, fill=INK, stroke=INK, sw=0.2))
+
+
+def sheet_frame(d, W, H, cols=8, rows=5):
+    """CAD sheet border with zone grid (columns 1..N, rows A..E)."""
+    d.add(R(4, 4, W - 8, H - 8, sw=1.6))
+    d.add(R(14, 14, W - 28, H - 28, sw=0.7))
+    cw, rh = (W - 28) / float(cols), (H - 28) / float(rows)
+    for i in range(cols + 1):
+        x = 14 + i * cw
+        tick = L(x, H - 14, x, H - 9, w=0.5, color=GREY)
+        d.add(tick)
+        d.add(L(x, 9, x, 14, w=0.5, color=GREY))
+        if i < cols:
+            d.add(T(x + cw / 2, H - 12.4, str(i + 1), size=5.0, color=GREY,
+                    anchor="middle"))
+            d.add(T(x + cw / 2, 6.6, str(i + 1), size=5.0, color=GREY, anchor="middle"))
+    for j in range(rows + 1):
+        y = 14 + j * rh
+        d.add(L(9, y, 14, y, w=0.5, color=GREY))
+        d.add(L(W - 14, y, W - 9, y, w=0.5, color=GREY))
+        if j < rows:
+            d.add(T(11.5, y + rh / 2 - 1.8, chr(ord("A") + j), size=5.0, color=GREY,
+                    anchor="middle"))
+            d.add(T(W - 11.5, y + rh / 2 - 1.8, chr(ord("A") + j), size=5.0,
+                    color=GREY, anchor="middle"))
+
+
+def title_block(d, x, y, w, h, title, dwg_no, scale, sheet="1 OF 1",
+                company="FOXSSON FET", legal="Foxsson Energy Technology Co., Ltd.",
+                date="DECEMBER 2026", proj="TUBING REEL PACKAGE"):
+    """Standard CAD title block (bottom-right of the sheet)."""
+    # outer cell + inner rule
+    d.add(R(x, y, w, h, sw=1.2))
+    r1, r2, r3 = h * 0.30, h * 0.52, h * 0.74   # internal row tops
+    # row 1 — company band (green accent)
+    d.add(R(x, y + r3, w, h - r3, fill=GREEN, sw=0))
+    d.add(T(x + w / 2, y + r3 + (h - r3) / 2 - 2.2, company, size=9.5, font="DVS-B",
+            color=WHITE, anchor="middle"))
+    d.add(T(x + w / 2, y + r3 + (h - r3) / 2 - 11, legal, size=4.8, color=WHITE,
+            anchor="middle"))
+    # rows separated
+    d.add(L(x, y + r3, x + w, y + r3, w=1.0))
+    d.add(L(x, y + r2, x + w, y + r2, w=0.7))
+    d.add(L(x, y + r1, x + w, y + r1, w=0.7))
+    # row 2 — drawing title
+    d.add(T(x + 5, y + r2 + (r3 - r2) / 2 - 2.4, title, size=7.4, font="DVS-B",
+            color=INK, anchor="middle" if False else "start"))
+    # row 3 — drawn / checked / approved
+    cw3 = w / 3.0
+    for i in range(1, 3):
+        d.add(L(x + i * cw3, y + r1, x + i * cw3, y + r2, w=0.6))
+    for i, (k, v) in enumerate([("DRAWN", "Tech. Documentation"),
+                                ("CHECKED", "Engineering"),
+                                ("APPROVED", "Engineering")]):
+        cx0 = x + i * cw3
+        d.add(T(cx0 + 4, y + r1 + 10, k, size=4.6, color=GREY))
+        d.add(T(cx0 + 4, y + r1 + 3.2, v, size=5.4, color=INK))
+    # row 4 — scale / date / dwg no / rev / sheet
+    cw4 = [w * 0.16, w * 0.24, w * 0.34, w * 0.12, w * 0.14]
+    cxx = x
+    bounds = []
+    for frac in cw4:
+        cxx_next = cxx + frac
+        bounds.append((cxx, cxx_next))
+        if cxx_next < x + w - 0.5:
+            d.add(L(cxx_next, y, cxx_next, y + r1, w=0.6))
+        cxx = cxx_next
+    cells = [("SCALE", scale), ("DATE", date), ("DWG NO.", dwg_no), ("REV", "A"),
+             ("SHEET", sheet)]
+    for (bx0, bx1), (k, v) in zip(bounds, cells):
+        d.add(T(bx0 + 4, y + r1 - 8.5, k, size=4.6, color=GREY))
+        if k == "DWG NO.":
+            d.add(T((bx0 + bx1) / 2, y + 4, v, size=6.6, font="DVS-B", color=GREEN,
+                    anchor="middle"))
+        else:
+            d.add(T((bx0 + bx1) / 2, y + 4, v, size=5.6, color=INK, anchor="middle"))
+    # projection note above title block
+    d.add(T(x, y + h + 5, "THIRD ANGLE PROJECTION · DIMENSIONS IN mm (in) UNLESS NOTED",
+            size=5.0, color=GREY))
+
+
+def notes_block(d, x, y_top, notes, title="NOTES:", width=250, gap=9.5, size=5.8):
+    d.add(T(x, y_top, title, size=6.4, font="DVS-B", color=INK))
+    yy = y_top - gap
+    for i, n in enumerate(notes, start=1):
+        lines = 1
+        d.add(T(x, yy, "%d.  %s" % (i, n), size=size, color=INK))
+        yy -= gap
+    return yy
 
 
 # ---------------------------------------------------------- ISO-style symbols
 def sym_pump(x, y, r=12):
     g = Group()
-    g.add(C(x, y, r))
-    g.add(Polygon([x - 5, y + 5, x - 5, y - 5, x + 6, y], fillColor=NAVY,
-                  strokeColor=NAVY, strokeWidth=0.2))
+    g.add(C(x, y, r, sw=SYM))
+    g.add(Polygon([x - 5, y + 5, x - 5, y - 5, x + 6, y], fillColor=INK,
+                  strokeColor=INK, strokeWidth=0.2))
     return g
 
 
 def sym_motor(x, y, r=12):
     g = Group()
-    g.add(C(x, y, r))
+    g.add(C(x, y, r, sw=SYM))
     g.add(Polygon([x + 5, y + 5, x + 5, y - 5, x - 6, y], fillColor=WHITE,
-                  strokeColor=NAVY, strokeWidth=0.9))
+                  strokeColor=INK, strokeWidth=SYM))
     return g
 
 
 def sym_valve(x, y, w=34, h=20):
     g = Group()
-    g.add(R(x - w / 2, y - h / 2, w, h))
+    g.add(R(x - w / 2, y - h / 2, w, h, sw=SYM))
     g.add(L(x - w / 6, y - h / 2, x - w / 6, y + h / 2, w=0.6))
     g.add(L(x + w / 6, y - h / 2, x + w / 6, y + h / 2, w=0.6))
     return g
@@ -103,15 +272,15 @@ def sym_valve(x, y, w=34, h=20):
 
 def sym_cylinder(x, y, w=36, h=18):
     g = Group()
-    g.add(R(x - w / 2, y - h / 2, w, h))
-    g.add(L(x - 2, y - h / 2, x - 2, y + h / 2, w=1.1))
-    g.add(L(x - 2, y, x + w / 2 + 12, y, w=1.4))
+    g.add(R(x - w / 2, y - h / 2, w, h, sw=SYM))
+    g.add(L(x - 2, y - h / 2, x - 2, y + h / 2, w=1.0))
+    g.add(L(x - 2, y, x + w / 2 + 12, y, w=1.3))
     return g
 
 
 def sym_accumulator(x, y, r=8, label=True):
     g = Group()
-    g.add(C(x, y, r))
+    g.add(C(x, y, r, sw=SYM))
     g.add(L(x - r, y - 2, x + r, y - 2, w=0.8))
     if label:
         g.add(T(x, y + r + 3, "N₂", size=5.0, font="DVS-B", color=GREY,
@@ -121,162 +290,160 @@ def sym_accumulator(x, y, r=8, label=True):
 
 def sym_filter(x, y, w=10, h=16):
     g = Group()
-    g.add(R(x - w / 2, y - h / 2, w, h))
+    g.add(R(x - w / 2, y - h / 2, w, h, sw=SYM))
     g.add(L(x, y - h / 2, x, y + h / 2, w=0.6, dash=[1.6, 1.6]))
     return g
 
 
 def sym_cooler(x, y, w=34, h=18):
     g = Group()
-    g.add(R(x - w / 2, y - h / 2, w, h))
+    g.add(R(x - w / 2, y - h / 2, w, h, sw=SYM))
     pts = []
     n = 5
     for i in range(n + 1):
         px = x - w / 2 + 5 + i * (w - 10) / float(n)
         py = y - 4 if i % 2 == 0 else y + 4
         pts += [px, py]
-    g.add(PolyLine(pts, strokeColor=NAVY, strokeWidth=0.8))
+    g.add(PolyLine(pts, strokeColor=INK, strokeWidth=0.8))
     return g
 
 
 def sym_relief(x, y, w=12, h=16):
     g = Group()
-    g.add(R(x - w / 2, y - h / 2, w, h))
+    g.add(R(x - w / 2, y - h / 2, w, h, sw=SYM))
     g.add(L(x - w / 2 + 2, y + h / 2 - 2, x + w / 2 - 2, y - h / 2 + 2, w=0.7))
     return g
 
 
 # =====================================================================
-# Hydraulic schematic — diesel power pack  (520 × 660)
+# Hydraulic schematic — diesel power pack (CAD sheet 520 × 700)
 # =====================================================================
 def hydraulic_schematic():
-    W, H = 520, 660
+    W, H = 520, 700
     d = Drawing(W, H)
+    sheet_frame(d, W, H, cols=8, rows=6)
 
-    d.add(T(W / 2, H - 20, "HYDRAULIC SCHEMATIC — DIESEL POWER PACK",
-            size=9.6, font="DVS-B", color=NAVY, anchor="middle"))
-    d.add(T(W / 2, H - 33,
-            "CAT C15 engine · FUNK / STABLE transfer case · Parker (Denison) hydraulic components",
-            size=7.0, color=GREY, anchor="middle"))
-    d.add(L(30, H - 42, W - 30, H - 42, w=0.8, color=LINE))
-
-    # ---- engine + transfer case
-    d.add(R(30, H - 102, 118, 40, fill=LIGHT))
-    d.add(T(89, H - 80, "CAT C15", size=8.2, font="DVS-B", color=NAVY, anchor="middle"))
-    d.add(T(89, H - 92, "540 HP @ 2,100 RPM", size=6.0, color=GREY, anchor="middle"))
-    d.add(R(172, H - 102, 122, 40, fill=LIGHT))
-    d.add(T(233, H - 80, "FUNK / STABLE", size=7.4, font="DVS-B", color=NAVY, anchor="middle"))
-    d.add(T(233, H - 92, "TRANSFER CASE", size=6.0, color=GREY, anchor="middle"))
-    d.add(arrow(148, H - 82, 172, H - 82))
-    d.add(T(320, H - 82, "SAE No. 1 FLYWHEEL HOUSING", size=5.6, color=GREY))
+    # ---- engine + transfer case (top area)
+    d.add(R(34, H - 102, 118, 40, fill=LIGHT, sw=SYM))
+    d.add(T(93, H - 80, "CAT C15", size=8.2, font="DVS-B", color=INK, anchor="middle"))
+    d.add(T(93, H - 92, "540 HP @ 2,100 RPM", size=6.0, color=GREY, anchor="middle"))
+    d.add(R(176, H - 102, 122, 40, fill=LIGHT, sw=SYM))
+    d.add(T(237, H - 80, "FUNK / STABLE", size=7.4, font="DVS-B", color=INK,
+            anchor="middle"))
+    d.add(T(237, H - 92, "TRANSFER CASE", size=6.0, color=GREY, anchor="middle"))
+    dim_line(d, 152, H - 82, 176, H - 82)
+    arrowhead(d, 176, H - 82, 1, 0, size=5.5)
+    d.add(T(320, H - 82, "SAE No. 1 FLYWHEEL HOUSING", size=5.4, color=GREY))
 
     # PTO vertical drive line
-    pto_x = 233
-    d.add(L(pto_x, H - 102, pto_x, 150, w=1.1))
-    d.add(T(pto_x + 5, H - 114, "PUMP DRIVE", size=5.6, color=GREY))
+    pto_x = 237
+    d.add(L(pto_x, H - 102, pto_x, 178, w=1.0))
+    d.add(T(pto_x + 5, H - 114, "PUMP DRIVE", size=5.4, color=GREY))
 
     # suction header
-    suc_x = 198
-    d.add(L(suc_x, 60, suc_x, H - 146, w=1.0, color=GREY))
-    d.add(sym_filter(suc_x, 96))
-    d.add(T(206, 106, "SUCTION STRAINER", size=5.0, color=GREY))
+    suc_x = 200
+    d.add(L(suc_x, 106, suc_x, H - 146, w=0.9, color=GREY))
+    d.add(sym_filter(suc_x, 118))
+    d.add(T(suc_x + 8, 130, "SUCTION STRAINER", size=4.8, color=GREY))
 
-    # reservoir
-    d.add(R(30, 20, 460, 44, fill=LIGHT))
-    d.add(T(260, 46, "HYDRAULIC RESERVOIR", size=7.5, font="DVS-B", color=NAVY,
+    # reservoir (kept clear of the title-block zone on the right)
+    d.add(R(30, 62, 300, 34, fill=LIGHT, sw=SYM))
+    d.add(T(180, 82, "HYDRAULIC RESERVOIR", size=7.0, font="DVS-B", color=INK,
             anchor="middle"))
-    d.add(T(260, 34, "suction strainers · clean-out covers · drain / isolation valves",
-            size=5.2, color=GREY, anchor="middle"))
-    d.add(T(260, 25, "visible level indicator · temperature gauge",
-            size=5.2, color=GREY, anchor="middle"))
+    d.add(T(180, 71, "suction strainers · clean-out covers · drain / isolation valves · level & temperature indicators",
+            size=4.5, color=GREY, anchor="middle"))
+    d.add(L(34, 70, 326, 70, w=0.4, color=GREY, dash=[6, 2.4]))
 
     # return header
-    ret_x = 490
-    d.add(L(ret_x, 154, ret_x, 68, w=0.7, color=GREY, dash=[3, 2.4]))
-    d.add(sym_filter(ret_x, 136))
-    d.add(sym_cooler(ret_x, 104))
-    d.add(T(482, 148, "RETURN FILTER", size=5.0, color=GREY, anchor="end"))
-    d.add(T(482, 92, "AIR-TO-OIL COOLER", size=5.0, color=GREY, anchor="end"))
-    d.add(L(ret_x, 96, ret_x, 64, w=0.7, color=GREY, dash=[3, 2.4]))
+    ret_x = 486
+    d.add(L(ret_x, 180, ret_x, 102, w=0.6, color=GREY, dash=[3, 2.2]))
+    d.add(sym_filter(ret_x, 164))
+    d.add(sym_cooler(ret_x, 132))
+    d.add(T(ret_x - 7, 176, "RETURN FILTER", size=4.8, color=GREY, anchor="end"))
+    d.add(T(ret_x - 7, 122, "AIR-TO-OIL COOLER", size=4.8, color=GREY, anchor="end"))
 
     # rows: (y, code, name, flow, kind, act_label, extra)
     rows = [
-        (H - 158, "P1", "INJECTOR PUMP", "closed loop",
-         "motor", "INJECTOR MOTOR", "stepless speed regulation"),
-        (H - 214, "P2", "REEL PUMP", "32 gpm @ 2,500 psi",
-         "motor", "REEL MOTOR", "hydraulic motor + gearbox drive"),
-        (H - 270, "P3", "LEVELWIND PUMP", "19 gpm @ 2,500 psi",
-         "motor", "LEVELWIND MOTOR", "guide arm lift cylinder"),
-        (H - 326, "P4", "FAN PUMP", "15 gpm",
-         "motor", "FAN MOTOR", "air-to-oil heat exchanger"),
-        (H - 382, "P5", "BOP PUMP", "15 gpm @ 3,000 psi",
+        (H - 168, "P1", "INJECTOR PUMP", "closed loop",
+         "motor", "INJECTOR DRIVE", "stepless speed regulation"),
+        (H - 224, "P2", "REEL PUMP", "32 gpm @ 2,500 psi",
+         "motor", "REEL DRIVE", "pressure-limited outlet"),
+        (H - 280, "P3", "LEVELWIND PUMP", "19 gpm @ 2,500 psi",
+         "motor", "LEVELWIND DRIVE", "pressure-limited outlet"),
+        (H - 336, "P4", "FAN PUMP", "15 gpm",
+         "motor", "COOLING FAN", "air-to-oil heat exchanger"),
+        (H - 392, "P5", "BOP PUMP", "15 gpm @ 3,000 psi",
          "accum", "BOP CIRCUIT", "4 × 10 US gal · PED"),
-        (H - 438, "P6", "PRIORITY PUMP", "15 gpm @ 3,000 psi",
+        (H - 448, "P6", "PRIORITY PUMP", "15 gpm @ 3,000 psi",
          "accum1", "PRIORITY", "1 × 2.5 US gal · PED"),
-        (H - 494, "P7", "AUXILIARY PUMP", "32 gpm @ 2,500 psi",
-         "aux", "AUX. OUTLETS", "quick-connect outlets"),
+        (H - 504, "P7", "AUXILIARY PUMP", "32 gpm @ 2,500 psi",
+         "aux", "AUX. OUTLETS", "quick-connect, 1 circuit at a time"),
     ]
 
+    line_no = 201
     for (y, code, name, flow, kind, act_label, extra) in rows:
         # branch from pump drive
-        d.add(L(pto_x, y, 244, y, w=0.8))
-        d.add(sym_pump(244, y))
-        d.add(T(244, y + 15, code, size=7.2, font="DVS-B", color=NAVY, anchor="middle"))
-        d.add(T(244, y - 22, name, size=6.0, font="DVS-B", color=INK, anchor="middle"))
-        # suction branch
-        d.add(L(suc_x, y, 232, y, w=0.7, color=GREY))
-        # pressure line to valve
-        d.add(arrow(256, y, 283, y))
-        d.add(sym_valve(300, y))
-        d.add(T(300, y + 15, flow, size=5.6, color=GREY, anchor="middle"))
-        # relief (pressure-limited circuits)
+        d.add(L(pto_x, y, 246, y, w=0.7))
+        d.add(sym_pump(246, y))
+        d.add(T(246, y + 15, code, size=7.0, font="DVS-B", color=INK, anchor="middle"))
+        d.add(T(246, y - 22, name, size=5.8, font="DVS-B", color=INK, anchor="middle"))
+        # suction branch with junction dot
+        d.add(L(suc_x, y, 234, y, w=0.6, color=GREY))
+        junction(d, suc_x, y)
+        # pressure line to valve with line number
+        d.add(L(258, y, 285, y, w=0.8))
+        arrowhead(d, 285, y, 27, 0, size=5.5)
+        d.add(T(271, y + 5.4, str(line_no), size=4.4, color=GREY, anchor="middle"))
+        line_no += 1
+        d.add(sym_valve(302, y))
+        d.add(T(302, y + 15, flow, size=5.4, color=GREY, anchor="middle"))
+        # relief (pressure-limited circuits) with dash-dot pilot line
         if code in ("P2", "P3", "P7"):
-            d.add(L(300, y + 10, 300, y + 21, w=0.7, dash=[2, 1.6]))
-            d.add(sym_relief(300, y + 27))
+            d.add(L(302, y + 10, 302, y + 21, w=0.5, color=GREY, dash=CENTER_DASH))
+            d.add(sym_relief(302, y + 27))
         # valve to actuator
         if kind == "motor":
-            d.add(L(317, y, 378, y, w=0.9))
-            d.add(sym_motor(390, y))
-            d.add(T(390, y + 17, act_label, size=6.0, font="DVS-B", color=INK,
+            d.add(L(319, y, 380, y, w=0.8))
+            d.add(sym_motor(392, y))
+            d.add(T(392, y + 17, act_label, size=5.8, font="DVS-B", color=INK,
                     anchor="middle"))
-            d.add(T(390, y - 22, extra, size=5.2, color=GREY, anchor="middle"))
-            d.add(L(402, y - 12, ret_x, y - 12, w=0.7, color=GREY, dash=[3, 2.4]))
+            d.add(T(392, y - 22, extra, size=5.0, color=GREY, anchor="middle"))
+            d.add(L(404, y - 12, ret_x, y - 12, w=0.6, color=GREY, dash=[3, 2.2]))
+            junction(d, ret_x, y - 12)
         elif kind == "accum":
-            d.add(L(317, y, 328, y, w=0.9))
+            d.add(L(319, y, 330, y, w=0.8))
             for i in range(4):
-                d.add(sym_accumulator(336 + i * 18, y, r=6, label=(i == 0)))
-            d.add(sym_cylinder(428, y))
-            d.add(T(428, y + 17, act_label, size=6.0, font="DVS-B", color=INK,
+                d.add(sym_accumulator(338 + i * 18, y, r=6, label=(i == 0)))
+            d.add(sym_cylinder(430, y))
+            d.add(T(430, y + 17, act_label, size=5.8, font="DVS-B", color=INK,
                     anchor="middle"))
-            d.add(T(418, y - 22, extra, size=5.2, color=GREY, anchor="middle"))
-            d.add(L(450, y, ret_x, y, w=0.7, color=GREY, dash=[3, 2.4]))
+            d.add(T(420, y - 22, extra, size=5.0, color=GREY, anchor="middle"))
+            d.add(L(452, y, ret_x, y, w=0.6, color=GREY, dash=[3, 2.2]))
+            junction(d, ret_x, y)
         elif kind == "accum1":
-            d.add(L(317, y, 338, y, w=0.9))
-            d.add(sym_accumulator(348, y, r=8))
-            d.add(R(396, y - 10, 82, 20))
-            d.add(T(437, y + 2, act_label, size=5.8, font="DVS-B", color=INK,
+            d.add(L(319, y, 340, y, w=0.8))
+            d.add(sym_accumulator(350, y, r=8))
+            d.add(R(398, y - 10, 82, 20, sw=SYM))
+            d.add(T(439, y + 2, act_label, size=5.6, font="DVS-B", color=INK,
                     anchor="middle"))
-            d.add(T(437, y - 22, extra, size=5.2, color=GREY, anchor="middle"))
-            d.add(L(478, y, ret_x, y, w=0.7, color=GREY, dash=[3, 2.4]))
+            d.add(T(439, y - 22, extra, size=5.0, color=GREY, anchor="middle"))
+            d.add(L(480, y, ret_x, y, w=0.6, color=GREY, dash=[3, 2.2]))
+            junction(d, ret_x, y)
         elif kind == "aux":
-            d.add(L(317, y, 377, y, w=0.9))
-            d.add(sym_valve(390, y, w=26, h=16))
-            d.add(T(390, y + 17, act_label, size=6.0, font="DVS-B", color=INK,
+            d.add(L(319, y, 379, y, w=0.8))
+            d.add(sym_valve(392, y, w=26, h=16))
+            d.add(T(392, y + 17, act_label, size=5.8, font="DVS-B", color=INK,
                     anchor="middle"))
-            d.add(T(390, y - 22, extra, size=5.2, color=GREY, anchor="middle"))
-            d.add(L(403, y, ret_x, y, w=0.7, color=GREY, dash=[3, 2.4]))
+            d.add(T(392, y - 22, extra, size=5.0, color=GREY, anchor="middle"))
+            d.add(L(405, y, ret_x, y, w=0.6, color=GREY, dash=[3, 2.2]))
+            junction(d, ret_x, y)
         # return header vertical
-        d.add(L(ret_x, y - 12, ret_x, y, w=0.7, color=GREY))
+        d.add(L(ret_x, y - 12, ret_x, y, w=0.6, color=GREY))
 
-    # hand-pump backup note
-    d.add(T(30, 158, "Manual hand-pump backup: BOP, stripper, injector",
-            size=5.0, color=GREY))
-    d.add(T(30, 149, "chain clamping / tensioning.", size=5.0, color=GREY))
-
-    # legend
-    lx, ly, lw, lh = 28, 70, 160, 72
-    d.add(R(lx, ly, lw, lh, fill=WHITE, stroke=LINE, sw=0.8))
-    d.add(T(lx + 10, ly + lh - 12, "LEGEND", size=6.2, font="DVS-B", color=NAVY))
+    # legend (bottom-left, clear of all circuit rows)
+    lx, ly, lw, lh = 34, 108, 150, 74
+    d.add(R(lx, ly, lw, lh, fill=WHITE, stroke=LINEC, sw=0.7))
+    d.add(T(lx + 8, ly + lh - 10, "LEGEND", size=6.0, font="DVS-B", color=GREEN))
     items = [
         (sym_pump, "Pump"),
         (sym_motor, "Motor"),
@@ -290,160 +457,205 @@ def hydraulic_schematic():
     for i, (fn, label) in enumerate(items):
         col = i % 2
         row = i // 2
-        ix = lx + 16 + col * 82
-        iy = ly + lh - 26 - row * 12
+        ix = lx + 12 + col * 76
+        iy = ly + lh - 24 - row * 12
         if fn in (sym_pump, sym_motor):
             g = fn(ix, iy, r=5)
         elif fn is sym_accumulator:
             g = fn(ix, iy, r=5, label=False)
         elif fn is sym_valve:
-            g = fn(ix, iy, w=18, h=11)
+            g = fn(ix, iy, w=17, h=10)
         elif fn is sym_cylinder:
             g = fn(ix, iy, w=16, h=10)
         elif fn is sym_cooler:
-            g = fn(ix, iy, w=18, h=10)
+            g = fn(ix, iy, w=17, h=10)
         else:
-            g = fn(ix, iy, w=9, h=12)
+            g = fn(ix, iy, w=9, h=11)
         d.add(g)
-        off = 24 if fn is sym_cylinder else 12
-        d.add(T(ix + off, iy - 1.8, label, size=5.2, color=INK))
+        off = 23 if fn is sym_cylinder else 11
+        d.add(T(ix + off, iy - 1.8, label, size=5.0, color=INK))
+
+    # title block (bottom-right)
+    title_block(d, 270, 20, 244, 62,
+                "HYDRAULIC SCHEMATIC — DIESEL POWER PACK", "FX-PP-HS-001",
+                "NTS", proj="DIESEL POWER PACK")
     return d
-
-
 # =====================================================================
-# Tubing reel skid — general arrangement  (590 × 462)
+# Tubing reel package — general arrangement (CAD sheet 520 × 640)
 # =====================================================================
 def reel_layout():
-    W, H = 590, 462
+    W, H = 520, 640
     d = Drawing(W, H)
+    sheet_frame(d, W, H, cols=8, rows=5)
 
-    d.add(T(W / 2, H - 14, "TUBING REEL SKID — GENERAL ARRANGEMENT (OPEN LAYOUT)",
-            size=9.2, font="DVS-B", color=NAVY, anchor="middle"))
-    d.add(T(W / 2, H - 26, "Plan view and side elevation · dimensions in mm (inch)",
-            size=7.0, color=GREY, anchor="middle"))
-    d.add(L(30, H - 36, W - 30, H - 36, w=0.8, color=LINE))
+    # ---------------- PLAN VIEW (top-left) ----------------
+    d.add(T(34, H - 34, "PLAN VIEW", size=7.6, font="DVS-B", color=INK))
+    d.add(T(34, H - 42, "SCALE 1 : 22", size=5.2, color=GREY))
+    s = 0.046
+    sx, sy = 36, 380
+    sw, sh = 4800 * s, 2500 * s                    # 220.8 × 115
+    cx, cy = sx + sw / 2.0, sy + sh / 2.0          # 146.4 · 437.5
 
-    # ---------------- PLAN VIEW ----------------
-    d.add(T(34, H - 52, "PLAN VIEW (TOP)", size=7.4, font="DVS-B", color=NAVY))
-    sx, sy, sw, sh = 34, 234, 268.8, 140          # 4,800 × 2,500 mm @ 0.056
-    d.add(R(sx, sy, sw, sh, fill=colors.HexColor("#F8FAFB"), stroke=NAVY, sw=1.1))
-    cx, cy = sx + sw / 2.0, sy + sh / 2.0         # 168.4, 304
-
-    # reel body (flange Ø 3,429 along skid length, width 1,778 across)
-    rl, rw = 3429 * 0.056, 1778 * 0.056           # 192.0 × 99.6
-    d.add(R(cx - rl / 2, cy - rw / 2, rl, rw, fill=colors.HexColor("#E7EDF1")))
-    d.add(R(cx - 2134 * 0.056 / 2, cy - rw / 2, 2134 * 0.056, rw, fill=WHITE))
-    d.add(L(cx, cy - rw / 2, cx, cy + rw / 2, w=0.6, dash=[2, 2]))
+    d.add(R(sx, sy, sw, sh, fill=colors.HexColor("#FBFCFB"), sw=OBJ))
+    # reel: flange bars + wrap band + core band
+    rl, rw = 3429 * s, 1778 * s                    # 157.7 × 81.8
+    fl = 6.5
+    d.add(R(cx - rl / 2, cy + rw / 2 - fl, rl, fl, fill=FILL, sw=0.7))
+    d.add(R(cx - rl / 2, cy - rw / 2, rl, fl, fill=FILL, sw=0.7))
+    d.add(R(cx - rl / 2, cy - rw / 2 + fl, rl, rw - 2 * fl, fill=FILL, sw=0.7))
+    d.add(R(cx - 2134 * s / 2, cy - rw / 2 + fl, 2134 * s, rw - 2 * fl,
+            fill=WHITE, sw=0.7))
+    centreline(d, sx + 12, cy, sx + sw - 12, cy)
+    centreline(d, cx, cy - rw / 2 - 6, cx, cy + rw / 2 + 6)
 
     # drive (left side)
-    d.add(R(42, cy - 20, 24, 40, fill=LIGHT))
+    d.add(R(42, cy - 20, 24, 40, fill=LIGHT, sw=SYM))
     # guide arm (right of reel)
-    d.add(R(266, cy - 8, 32, 16, fill=LIGHT))
+    d.add(R(232, cy - 8, 30, 16, fill=LIGHT, sw=SYM))
     # skid-base strip items
-    d.add(R(44, 356, 28, 14, fill=WHITE))         # lube tank
-    d.add(T(58, 360.5, "LUBE 112 L", size=4.2, font="DVS-B", color=INK, anchor="middle"))
-    d.add(R(268, 356, 22, 14, fill=WHITE))        # quick-connect panel
-    d.add(T(279, 361, "QUICK-", size=4.0, font="DVS-B", color=INK, anchor="middle"))
-    d.add(T(279, 357, "CONNECT", size=4.0, font="DVS-B", color=INK, anchor="middle"))
-    d.add(R(120, 362, 32, 8, fill=WHITE))         # ladders
-    d.add(R(200, 362, 32, 8, fill=WHITE))
-    d.add(R(92, 240, 36, 9, fill=WHITE, dash=[2, 1.6]))    # forklift pockets
-    d.add(R(212, 240, 36, 9, fill=WHITE, dash=[2, 1.6]))
-    for (lx, ly) in ((39, 239), (298, 239), (39, 369), (298, 369)):
-        d.add(C(lx, ly, 3.5))                     # lifting lugs
+    d.add(R(42, 383, 28, 11, fill=WHITE, sw=0.7))            # lube tank
+    d.add(R(214, 383, 24, 11, fill=WHITE, sw=0.7))           # quick-connect panel
+    for lx0 in (100, 168):                                    # ladders with rungs
+        d.add(R(lx0, 486, 30, 8, fill=WHITE, sw=0.7))
+        for rx in range(1, 4):
+            d.add(L(lx0 + rx * 7.5, 486, lx0 + rx * 7.5, 494, w=0.5))
+    d.add(R(70, 383, 32, 9, fill=WHITE, sw=0.7, dash=HIDDEN_DASH))   # pockets
+    d.add(R(180, 383, 32, 9, fill=WHITE, sw=0.7, dash=HIDDEN_DASH))
+    for (bx, by) in ((40, 384), (253, 384), (40, 491), (253, 491)):
+        d.add(C(bx, by, 3.5, sw=SYM))                         # lifting lugs
 
-    # balloons — plan
-    balloon(d, 54, 266, 1, 58, 283)
-    balloon(d, 120, 304, 2)
-    balloon(d, 312, 332, 3, 297, 314)
-    balloon(d, 58, 390, 4, 58, 372)
-    balloon(d, 136, 390, 6, 136, 371)
-    balloon(d, 278, 390, 5, 278, 371)
-    balloon(d, 170, 244, 7)
-    balloon(d, 310, 386, 8, 299, 371)
+    # balloons
+    balloon(d, 54, 470, 1, 54, 458)
+    balloon(d, 120, 498, 2, 120, 479)
+    balloon(d, 284, 437, 3, 262, 437)
+    balloon(d, 46, 366, 4, 52, 382)
+    balloon(d, 100, 366, 7, 100, 382)
+    balloon(d, 248, 366, 5, 240, 382)
+    balloon(d, 183, 505, 6, 183, 495)
+    balloon(d, 262, 498, 8, 253, 491)
 
-    # plan length dimension
-    dy = 216
-    d.add(L(sx, dy, sx + sw, dy, w=0.7, color=GREY))
-    d.add(L(sx, dy - 4, sx, dy + 4, w=0.7, color=GREY))
-    d.add(L(sx + sw, dy - 4, sx + sw, dy + 4, w=0.7, color=GREY))
-    d.add(T(cx, dy + 5, "4,800 mm (15.7 ft)", size=6.2, font="DVS-B", color=NAVY,
-            anchor="middle"))
+    # dimensions
+    dim_h(d, sx, sx + sw, 356, "4,800 (15.7 ft)", sy, sy)
+    dim_v(d, sy, sy + sh, 272, "2,500 (98.4 in)", sx + sw, sx + sw)
+    dim_h(d, cx - rl / 2, cx + rl / 2, 528, "Ø 3,429 (135 in)",
+          cy + rw / 2, cy + rw / 2, size=5.4)
 
-    # ---------------- SIDE ELEVATION ----------------
-    d.add(T(380, H - 52, "SIDE ELEVATION", size=7.4, font="DVS-B", color=NAVY))
-    ex, ey, el, eh = 380, 250, 192, 140           # 4,800 × 3,500 mm @ 0.040
-    ccx, ccy = ex + el / 2.0, ey + eh / 2.0       # 476, 320
-    # skid base + drip pan
-    d.add(R(ex - 14, ey - 12, el + 28, 12, fill=LIGHT))
-    d.add(T(ccx, ey - 8, "SKID BASE — DRIP PAN WITH DRAIN PORT", size=4.6,
+    # ---------------- SIDE ELEVATION (top-right) ----------------
+    d.add(T(330, H - 34, "SIDE ELEVATION", size=7.6, font="DVS-B", color=INK))
+    d.add(T(330, H - 42, "SCALE 1 : 26", size=5.2, color=GREY))
+    e = 0.038
+    ex, ey = 304, 388
+    el, eh = 4800 * e, 3500 * e                    # 182.4 × 133
+    ccx, ccy = ex + el / 2.0, ey + eh / 2.0        # 395.2 · 454.5
+    cr = 3429 * e / 2.0                            # 65.1
+
+    # skid base with hatched end rails
+    d.add(R(ex - 14, ey - 12, el + 28, 12, fill=FILL, sw=SYM))
+    hatch(d, ex - 14, ey - 12, 26, 12)
+    hatch(d, ex + el - 12, ey - 12, 26, 12)
+    d.add(T(ccx, ey - 8.6, "SKID BASE — DRIP PAN WITH DRAIN PORT", size=4.6,
             color=INK, anchor="middle"))
-    # reel body
-    cr = 3429 * 0.040 / 2.0                       # 68.6
-    d.add(C(ccx, ccy, cr, fill=colors.HexColor("#F8FAFB")))
-    d.add(C(ccx, ccy, cr * 0.62, fill=colors.HexColor("#E7EDF1")))
-    d.add(C(ccx, ccy, cr * 0.42, fill=WHITE))
-    d.add(C(ccx, ccy, 3, fill=NAVY, stroke=NAVY))
+    # reel body: flange + wrap + core
+    d.add(C(ccx, ccy, cr, fill=colors.HexColor("#FBFCFB"), sw=OBJ))
+    d.add(C(ccx, ccy, cr * 0.62, fill=FILL, sw=0.7))
+    d.add(C(ccx, ccy, cr * 0.42, fill=WHITE, sw=0.7))
+    d.add(C(ccx, ccy, 3, fill=INK, stroke=INK, sw=0.2))
+    centreline(d, ccx - cr - 8, ccy, ccx + cr + 8, ccy)
+    centreline(d, ccx, ccy - cr - 6, ccx, ccy + cr + 10)
+    # guide arm stub (87 degrees from horizontal, near vertical)
+    d.add(L(ccx + 2, ccy + cr, ccx + 4, ccy + cr + 12, w=1.1))
+    d.add(T(ccx + 7, ccy + cr + 5, "GUIDE ARM 87°", size=4.6, color=GREY))
     # drive (left)
-    d.add(R(ccx - cr - 24, ccy - 17, 20, 34, fill=LIGHT))
-    # guide arm
-    d.add(L(ccx + cr * 0.50, ccy + cr * 0.86, ccx + cr * 0.93 + 26, ccy + cr + 10,
-            w=1.2))
-    balloon(d, ccx + 96, ccy + 86, 3)
+    d.add(R(ccx - cr - 26, ccy - 17, 22, 34, fill=LIGHT, sw=SYM))
 
-    # elevation dimensions
-    hx = 356
-    d.add(L(hx, ey, hx, ey + eh, w=0.7, color=GREY))
-    d.add(L(hx - 4, ey, hx + 4, ey, w=0.7, color=GREY))
-    d.add(L(hx - 4, ey + eh, hx + 4, ey + eh, w=0.7, color=GREY))
-    d.add(T(352, ccy + 2, "3,500 mm", size=6.2, font="DVS-B", color=NAVY,
-            anchor="end"))
-    d.add(T(352, ccy - 7, "(11.5 ft)", size=5.2, color=GREY, anchor="end"))
-    dy2 = ey - 24
-    d.add(L(ex, dy2, ex + el, dy2, w=0.7, color=GREY))
-    d.add(L(ex, dy2 - 4, ex, dy2 + 4, w=0.7, color=GREY))
-    d.add(L(ex + el, dy2 - 4, ex + el, dy2 + 4, w=0.7, color=GREY))
-    d.add(T(ccx, dy2 + 5, "4,800 mm (15.7 ft)", size=6.2, font="DVS-B", color=NAVY,
+    # labels above reel
+    d.add(T(ccx, ccy + cr + 26, "FLANGE Ø 3,429 (135 in)", size=5.8, font="DVS-B",
+            color=INK, anchor="middle"))
+    d.add(T(ccx, ccy + cr + 16, "CORE Ø 2,134 (84 in)", size=5.2, color=GREY,
             anchor="middle"))
+
+    # dimensions
+    dim_h(d, ex, ex + el, ey - 26, "4,800 (15.7 ft)", ey - 12, ey - 12)
+    dim_v(d, ey, ey + eh, 284, "3,500 (11.5 ft)", ex - 14, ex - 14)
+
+    # ---------------- SECTION B-B (skid base at forklift pocket) ----------------
+    d.add(T(34, 326, "SECTION B-B", size=7.0, font="DVS-B", color=INK))
+    d.add(T(34, 318, "SCALE 1 : 5 · SKID BASE AT FORKLIFT POCKET", size=5.0,
+            color=GREY))
+    bx, by, bw, bh = 34, 268, 180, 24
+    rail = 56
+    d.add(R(bx, by, rail, bh, fill=FILL, sw=0.7))
+    hatch(d, bx, by, rail, bh)
+    d.add(R(bx + bw - rail, by, rail, bh, fill=FILL, sw=0.7))
+    hatch(d, bx + bw - rail, by, rail, bh)
+    d.add(PolyLine([bx + rail, by + bh - 4, bx + rail + 10, by + 5,
+                    bx + bw - rail - 10, by + 5, bx + bw - rail, by + bh - 4],
+                   strokeColor=INK, strokeWidth=0.8))
+    d.add(R(bx + bw / 2 - 6, by - 6, 12, 6, fill=WHITE, sw=0.7))
+    centreline(d, bx + bw / 2, by - 10, bx + bw / 2, by + bh)
+    leader(d, bx + bw / 2 + 8, by + 9, bx + bw + 18, by + 24, "DRIP PAN", side=1)
+    leader(d, bx + bw / 2, by - 4, bx + bw + 18, by - 16, "DRAIN PORT", side=1)
+    dim_h(d, bx + rail, bx + bw - rail, by - 26, "POCKET 300 × 150",
+          by, by, size=5.2)
+    d.add(T(bx + bw + 36, by + bh / 2 + 6, "B-B", size=5.2, font="DVS-B",
+            color=GREY, anchor="middle"))
+    d.add(L(bx + bw + 32, by + bh / 2 + 12, bx + bw + 40, by + bh / 2, w=0.8))
+
+    # ---------------- NOTES (left column) ----------------
+    notes_block(d, 34, 236, [
+        "Tubing reel package supplied without coiled tubing.",
+        "Reel drive: hydraulic motor + gearbox, left side,",
+        "    with quick-connect junction panel.",
+        "Tubing guide: chain drive with hydraulic override;",
+        "    maximum elevation 87°.",
+        "Reel capacity 6,829 m of 1.50 in OD tubing.",
+        "Skid weight ≈ 8 t (excluding tubing).",
+        "Forklift pockets 300 × 150 at 1,830 mm c-c;",
+        "    lifting lugs at each corner.",
+    ], title="NOTES:", gap=8.4, size=5.4)
 
     # ---------------- KEY ----------------
-    d.add(T(34, 196, "Key:", size=6.4, font="DVS-B", color=NAVY))
-    key1 = [
+    d.add(T(264, 178, "KEY", size=6.4, font="DVS-B", color=GREEN))
+    key = [
         (1, "Hydraulic motor + gearbox (left side)"),
-        (2, "Reel body — flange Ø 3,429 · core Ø 2,134 · width 1,778"),
+        (2, "Reel body — flange Ø 3,429 · core Ø 2,134"),
         (3, "Tubing guide arm — max. elevation 87°"),
         (4, "Tubing lubrication tank 112 L"),
         (5, "Quick-connect junction panel"),
-    ]
-    key2 = [
-        (6, "Access ladders (both sides of reel)"),
+        (6, "Access ladders (both sides)"),
         (7, "Forklift pockets 300 × 150 (1,830 c-c)"),
         (8, "Lifting lugs (4 corners)"),
-        (9, "Skid base — drip pan with drain port"),
     ]
-    for i, (n, txt) in enumerate(key1):
-        yy = 184 - i * 11
-        d.add(C(40, yy + 2, 5, fill=WHITE, stroke=NAVY, sw=0.8))
-        d.add(T(40, yy - 0.2, str(n), size=5.0, font="DVS-B", color=NAVY,
+    for i, (n, txt) in enumerate(key):
+        col = 0 if i < 4 else 1
+        row = i % 4
+        xx = 264 + col * 126
+        yy = 166 - row * 10.5
+        d.add(C(xx, yy + 1.8, 4.6, fill=WHITE, stroke=INK, sw=0.7))
+        d.add(T(xx, yy - 0.1, str(n), size=4.8, font="DVS-B", color=INK,
                 anchor="middle"))
-        d.add(T(50, yy, txt, size=5.8, color=INK))
-    for i, (n, txt) in enumerate(key2):
-        yy = 184 - i * 11
-        d.add(C(306, yy + 2, 5, fill=WHITE, stroke=NAVY, sw=0.8))
-        d.add(T(306, yy - 0.2, str(n), size=5.0, font="DVS-B", color=NAVY,
-                anchor="middle"))
-        d.add(T(316, yy, txt, size=5.8, color=INK))
+        d.add(T(xx + 8, yy, txt, size=5.4, color=INK))
 
-    # notes
-    d.add(T(34, 128, "Overall dimensions 4,800 × 2,500 × 3,500 mm; weight ≈ 8 t (excluding tubing); reel capacity 1.50 in OD × 6,829 m (configured 6,100 m).",
-            size=5.8, color=INK))
-    d.add(T(34, 118, "Reel drive hydraulic motor + gearbox with quick-connect panel; lug plates with round-link chains and ratchet tensioners secure the reel for transport.",
-            size=5.8, color=INK))
+    # ---------------- REVISION TABLE ----------------
+    rx, ry, rw2, rh2 = 270, 96, 244, 26
+    d.add(R(rx, ry, rw2, rh2, sw=0.7))
+    d.add(L(rx, ry + rh2 * 0.62, rx + rw2, ry + rh2 * 0.62, w=0.6))
+    cols = [rw2 * 0.12, rw2 * 0.24, rw2 * 0.52, rw2 * 0.12]
+    hdrs = ["REV", "DATE", "DESCRIPTION", "BY"]
+    vals = ["A", "DEC 2026", "INITIAL ISSUE", "ENG"]
+    cxx = rx
+    for frac in cols[:-1]:
+        cxx += frac
+        d.add(L(cxx, ry, cxx, ry + rh2, w=0.6))
+    cxx = rx
+    for frac, hk, vk in zip(cols, hdrs, vals):
+        mid = cxx + frac / 2
+        d.add(T(mid, ry + rh2 * 0.62 + 3.4, hk, size=4.6, color=GREY, anchor="middle"))
+        d.add(T(mid, ry + rh2 * 0.62 - 9.5, vk, size=5.4, color=INK, anchor="middle"))
+        cxx += frac
 
-    # crop the empty band below the notes: shift contents down 112 pt
-    g = Group()
-    g.contents = list(d.contents)
-    g.translate(0, -112)
-    d2 = Drawing(W, H - 112)
-    d2.add(g)
-    return d2
+    # ---------------- TITLE BLOCK ----------------
+    title_block(d, 270, 20, 244, 62,
+                "TUBING REEL PACKAGE — GENERAL ARRANGEMENT", "FX-WR-GA-001",
+                "AS NOTED", proj="WORK REEL PACKAGE")
+    return d
