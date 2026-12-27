@@ -1,0 +1,2959 @@
+
+===== PAGE 1 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+1.1 
+Terms & Conditions 
+ 
+1. 
+ENTIRE AGREEMENT AND APPLICABLE LAW 
+ 
+This document together with any additional writings signed by HYDRA-RIG (hereinafter 
+referred to as “Hydra-Rig”) pertaining to the Goods (“Goods”) described on the face hereof 
+constitutes the entire Agreement (“Agreement”) between Hydra-Rig and the customer 
+named on the face hereof (“Buyer”) with respect to the Goods and supersedes all prior 
+written or oral understandings relating to the sale of the Goods by Hydra-Rig to Buyer.  The 
+Agreement formed hereby may not be modified, supplemented, waived or changed in any 
+way (whether by oral testimony, Buyer's purchase order or course of dealing) except by a 
+written instrument signed by Buyer and a corporate officer of Hydra-Rig.  Hydra-Rig’s 
+Agreement to sell the Goods to Buyer covered by this Agreement is expressly made 
+conditional on Buyer’s assent to all of the terms and conditions in this Agreement and 
+Buyer’s assent is conclusively established by Buyer's execution of the Agreement or by 
+acceptance of any Goods provided under this Agreement.  In the event Buyer offers to 
+purchase from Hydra-Rig the Goods covered by this Agreement and Hydra-Rig’s 
+acceptance, through this document, states terms additional to or different from those offered 
+by Buyer, Hydra-Rig’s acceptance is expressly made conditional on Buyer’s assent to the 
+additional and different terms contained in this document. 
+ 
+2. 
+The Agreement formed hereby is made under and shall be construed and interpreted in 
+accordance with the laws of the United Kingdom.  Any cause of action arising under or 
+related to the Agreement in any way shall be brought in England and Buyer hereby submits 
+to the jurisdiction of the courts in the United Kingdom.  
+ 
+3. 
+QUOTATIONS, PRICES AND DESIGN OF GOODS 
+ 
+All quotations, offers and prices are f.o.b. Ex Works unless otherwise noted.  Buyer shall be 
+responsible for all federal, state and local taxes and every other applicable taxes (except 
+income taxes of Hydra-Rig) applicable to the sale of the Goods whether in effect on the date 
+of this Agreement or subsequently increased, enacted or levied, irrespective of whether such 
+taxes are quoted on the face hereof.  In the event the law specifically provides that such 
+payment must be made by Hydra-Rig, Buyer agrees to promptly reimburse Hydra-Rig for 
+the amount of such tax. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 1 of 6 
+3115 Tubing Reel J14826001 
+
+===== PAGE 2 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+4. 
+DELIVERY, RISK OF LOSS, INSPECTION, REJECTION, AND ACCEPTANCE 
+ 
+ALL DELIVERY DATES GIVEN ARE APPROXIMATE.  It is recognized and agreed that 
+delivery dates may vary, depending on differences with workmen, local labor shortages, fire, 
+flood, or other casualty, government regulations or requirements, shortages or failure of raw 
+materials, supplies, fuel power or transportation, breakdown of equipment, quality control 
+checks, and numerous other causes.  Moreover, it is agreed that Hydra-Rig shall have the 
+right to apportion or allocate its production among its customers, or to assign priorities to 
+accepted orders, in such manner as Hydra-Rig may consider to be equitable.  As a result, it 
+is agreed that in no event shall hydra-rig be responsible for or liable to buyer or to any third 
+party for damages or losses of any kind whatsoever, whether direct, incidental, 
+consequential or otherwise, sustained on account of hydra-rig’s failure to meet delivery 
+dates for any reason. 
+ 
+5. 
+Hydra-Rig reserves the right to invoice and Buyer agrees to pay for any or all finished 
+material ready for delivery when delivery is held up pursuant to Buyer’s instructions for 
+reasons beyond Hydra-Rig’s control. 
+ 
+6. 
+All sales are f.o.b. Ex Works unless otherwise noted.  In the event Buyer wishes for Hydra-
+Rig to ship the Goods to Buyer and Hydra-Rig so agrees, Hydra-Rig shall ship the Goods to 
+Buyer (at Buyer’s expense) at the agreed shipping address by any commercially reasonable 
+means.  Hydra-Rig shall have the option of selecting the particular route and carrier for the 
+shipment of Goods to Buyer. 
+ 
+7. 
+The risk of loss with respect to the Goods (including transportation delays and losses) shall 
+pass to Buyer upon delivery of the Goods by Hydra-Rig to the Buyer or to a carrier for 
+transportation to Buyer.  After delivering the Goods or providing the services to Buyer, 
+Hydra-Rig shall not be liable for and Buyer assumes all liability and responsibility for all 
+death or injury to persons or injury or damage to property resulting from the handling, 
+possession or use of the Goods.  No loss, injury or destruction of the Goods subsequent to 
+their delivery to Buyer shall release Buyer from any obligation with respect to the Goods, 
+including without limitation, the obligation to pay for the Goods.  No Goods may be 
+returned for credit or adjustment without written permission from Hydra-Rig’s home office.  
+No shipments are insured by Hydra-Rig against damage or loss in transit. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 2 of 6 
+3115 Tubing Reel J14826001 
+
+===== PAGE 3 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+8. 
+PAYMENT TERMS, INTEREST RATES, SECURITY INTEREST AND INSURANCE 
+ 
+(a) Unless otherwise provided on the face hereof or on the invoice as submitted by Hydra-
+Rig to Buyer, Buyer shall pay for the Goods in cash in Pounds Sterling thirty (30) days net 
+from date of invoice.  However, if otherwise provided on the face hereof or on the invoices 
+submitted by Hydra-Rig to Buyer, then Buyer agrees to pay for the Goods as specified on 
+the face hereof or in such invoices.  All past due accounts shall bear interest at the rate of 
+one and one-half (1-1/2%) percent per month from due date until paid.  Hydra-Rig’s right to 
+charge interest under this provision is in addition to its right and remedies under this 
+Agreement and under the laws to terminate and recover damages. 
+ 
+ 
+(b) All invoices are payable in Great Yarmouth, Norfolk England. 
+ 
+9. 
+Buyer grants to Hydra-Rig as security for the payment of all sums owing and to be owing by 
+Buyer to Hydra-Rig, a security interest in all Goods and in all equipment with respect to 
+which the services are rendered under this Agreement and the proceeds and products 
+thereof.  Buyer agrees that in the event of any default in the payment of any such sums 
+owing or to be owing by Buyer to Hydra-Rig, Hydra-Rig shall have is hereby granted 
+(without limitation of other rights and remedies to which Hydra-Rig may be entitled under 
+the applicable law and under this Agreement) all the rights and remedies of a secured party. 
+Buyer agrees to execute and deliver to Hydra-Rig such financing statements as Hydra-Rig 
+deems necessary or appropriate and to take such additional actions as Hydra-Rig may 
+request to effect, maintain or realize upon such security interest.  In this connection, Buyer 
+appoints Hydra-Rig as its agent to execute any financing statements, drafts or other 
+documents on behalf of Buyer which Hydra-Rig believes to be necessary or appropriate to 
+perfect, maintain or realize such security interest.  This agency shall be considered as 
+coupled with an interest and irrevocable. 
+ 
+10. Hydra-Rig shall retain title, for security purposes only, to all Goods sold hereunder until 
+Hydra-Rig has been paid the agreed price in full and upon Buyer’s default in payment 
+hereunder Hydra-Rig may, at Hydra-Rig’s option, take possession of the Goods without 
+notice, wherever the Goods may be found, with or without judicial process, and charge 
+Buyer with any deficiencies sustained by Hydra-Rig. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 3 of 6 
+3115 Tubing Reel J14826001 
+
+===== PAGE 4 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+11. 
+WARRANTIES OF QUALITY AND TITLE 
+ 
+Hydra-Rig warrants that on the date of delivery and for twelve (12) months thereafter, the 
+Goods shall be free from defects in Hydra-Rig's materials and workmanship and shall meet 
+the additional express written statement of quality, if any, made by Hydra-Rig in connection 
+with the sale of Goods and signed by an officer of Hydra-Rig.  This Limited Express 
+Warranty of quality set forth in the immediately preceding sentence shall apply ONLY in 
+favor of Buyer and shall be subject to the following limitations: 
+ 
+(a) 
+The Limited Express Warranty of quality shall apply only if (1) the Goods have been 
+exposed to normal use and service, have been reasonably maintained and otherwise used in 
+accordance with Hydra-Rig's instructions; (2) the Goods are returned to Hydra-Rig's factory 
+in England (or such other place closer to the location of the equipment, goods or parts as 
+may be designated by Hydra-Rig) within ten (10) days after Buyer first discovers a claimed 
+defect with transportation costs prepaid by Buyer; and (3) Hydra-Rig's examination upon the 
+return of such Goods satisfies Hydra-Rig that such are in fact defective. 
+ 
+(b) 
+The Limited Express Warranty of quality shall not apply (1) to Goods which have been used 
+or rebuilt (whether by Hydra-Rig or by any other entity), or (2) to Goods not manufactured 
+entirely by Hydra-Rig (however, Hydra-Rig shall assign to Buyer, to the extent the same is 
+assignable, whatever warranty Hydra-Rig has received from the manufacture of such 
+Goods), or (3) to Goods which have been altered by any person or entity other than Hydra-
+Rig in any way so as in Hydra-Rig's judgment to affect the stability, reliability, or 
+performance of the Goods, or (4) to Goods which have been used other than in the service 
+and within the range for which they were manufactured, or (5) to Goods which have been 
+misused or which have been damaged due to the unreasonable use, negligence or accident of 
+Buyer or any other entity or (6) to Goods which have been unreasonably used by Buyer or 
+any other entity after Buyer or such entity knew or should have known of the defect in the 
+Goods.  Any advisory services and / or recommendation provided by Hydra-Rig with 
+respect to the Goods and their uses are not warranted.  Any reference by Hydra-Rig to 
+Buyer’s specifications and similar requirements are made only to describe the Goods in 
+general, and no warranties or other terms therein shall have any force or effect.  Catalogs, 
+circulars or similar pamphlets of Hydra-Rig are for general information purposes only and 
+shall not be deemed to constitute express written statements of quality. 
+ 
+12. 
+Other than the express written statements of quality made in paragraph 11 above, all express 
+warranties that might arise from representation by hydra-rig with respect to the sale of goods 
+or from engineering drawings, samples, models, or actions of hydra-rig are expressly 
+disclaimed and negated. 
+ 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 4 of 6 
+3115 Tubing Reel J14826001 
+
+===== PAGE 5 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+13. 
+All implied warranties existing under the law with respect to the sale of goods hereunder are 
+hereby expressly disclaimed and negated, particularly, hydra-rig hereby negates and 
+disclaims the implied warranty of merchantability and the implied warranty of fitness for a 
+particular purpose. 
+ 
+14. 
+In addition, all other liability that may arise with respect to the sale of goods either in 
+contract or tort, statutory or otherwise, including without limitation, strict liability and 
+liability based upon the negligence of hydra-rig, are expressly disclaimed and negated. 
+ 
+15. 
+No representative of Hydra-Rig, other than an officer of Hydra-Rig, has authority to alter or 
+increase this Limited Express Warranty in any manner whatsoever, and no attempt to repair, 
+or promise to repair, replace or improve the Goods covered by this Limited Express 
+Warranty by any representative of Hydra-Rig shall waive, change, or extend this Limited 
+Express Warranty in any manner whatsoever, unless such action, promise or other 
+representation be in writing and signed by an officer of Hydra-Rig. 
+ 
+16. 
+Buyer warrants through the purchase of the Goods that Buyer is familiar with same and the 
+proper use thereof.  Before using the Goods hereunder, Buyer shall give the Goods 
+reasonable and prudent examination and/or tests to determine the suitability of said Goods 
+for Buyer's intended use. 
+ 
+17. 
+BUYER’S REMEDY FOR FAILURE OF GOODS TO COMPLY WITH WARRANTY 
+ 
+ 
+After acceptance of the Goods, Buyer’s sole remedy and Hydra-Rig’s sole liability for any 
+failure of the Goods to conform with the Limited Express Warranty of quality or for any 
+breach by Hydra-Rig for any obligation pertaining to the quality of the Goods (even if such 
+nonconformity results from the negligence of Hydra-Rig), shall be limited to one of the 
+following at Hydra-Rig’s option: 
+ 
+(a) 
+Repairing or replacing (whichever Hydra-Rig shall elect) at Hydra-Rig’s factory in England 
+(or such other place closer to the location of the Goods as may be designated by Hydra-Rig) 
+the Goods whereby they comply with the Limited Express Warranty of quality. or 
+ 
+(b) 
+Paying Buyer an amount equal to the cost (to Buyer at the original time of sale) of the part 
+of the Goods which does not comply with the Limited Express Warranty of quality. 
+ 
+In no event shall Hydra-Rig be required to repair, replace or reimburse Buyer for more than 
+the part of the Goods that is found to be not in compliance with the Limited Express 
+Warranty of quality.  Any Goods or parts thereof that are repaired or replaced by Hydra-Rig 
+pursuant to this paragraph shall be warranted as of their date of delivery in accordance with 
+the terms and conditions of this Agreement. 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 5 of 6 
+3115 Tubing Reel J14826001 
+
+===== PAGE 6 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+18. 
+The remedies provided herein shall be the sole and exclusive remedy of buyer for hydra-
+rig’s breach of warranties or for any breach of any contractual or legal duty or obligation 
+arising out of the sale of the goods by hydra-rig to buyer.  Hydra-rig shall not under any 
+circumstances be responsible or liable to buyer or to any user or to any third party for any 
+economic loss, physical harm, incidental, consequential, punitive, or special damages 
+(including without limitation downtime, loss of profits and / or loss of business 
+opportunities) arising from any defect in the goods or services or any failure of the goods or 
+services to conform with the warranties made herein or any failure of hydra-rig to meet any 
+obligation or duty existing and applicable under the law with respect to the sale of the goods 
+whether such defect in goods or failure of the goods to conform with  the warranty or failure 
+of hydra-rig to meet its obligations or duties result in damage or harm only to the goods or 
+to other property. 
+ 
+19. 
+INDEMNIFICATION 
+ 
+Except to the extent such obligation is inconsistent with Hydra-Rig’s obligation to Buyer 
+under the terms of the Limited Express Warranty stated above in paragraph 11, Buyer agrees 
+to defend, indemnify and hold Hydra-Rig harmless from and against any and all claims, 
+liability, loss, costs (including without limitation, the cost of litigation and attorney’s fees) 
+and expense made against or incurred by Hydra-Rig on account of death or bodily injury to 
+persons or injury to property or loss, damage or expense (including without limitation, 
+subsurface damage, subsurface trespassing or damage to the well or reservoir), which relates 
+to or results from, or is in any way attributable to the sale, handling, use or operation of the 
+Goods or any devise, material or thing which the Goods are made a part or to which the 
+Goods are attached or within which the Goods are enclosed (while in Buyer’s possession or 
+subsequent to any transfer of possession to any other entity) or which related to or results 
+from, or is in any way attributable to, the Goods or services provided by Hydra-Rig to Buyer 
+hereunder. 
+ 
+20. 
+Buyer’s obligations to defend and indemnify and hold Hydra-Rig harmless shall apply and 
+be fully enforceable, irrespective of whether such death or bodily injury to persons or injury 
+to property or loss, damage or expenses is caused by or results from the sole or concurrent 
+negligence or other fault of hydra-rig or any agent or employee of hydra-rig or any 
+independent contractor who is directly responsible to hydra-rig. 
+ 
+21. 
+PRODUCT CHANGES 
+ 
+Due to a policy of continuous product improvement, Hydra-Rig reserves the right to change 
+designs, materials or specification and to discontinue products without notice. 
+ 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 6 of 6 
+3115 Tubing Reel J14826001 
+
+===== PAGE 7 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 7 of 6 
+3115 Tubing Reel J14826001 
+ 
+22. 
+RETURN ITEMS 
+ 
+ 
+To help defray the cost of restocking, there will be a charge of twenty percent (20%) on 
+items returned for credit with a minimum charge of ten and no/100 (£10.00) pounds sterling.  
+No credit will be given on items returned without prior approval and written instructions 
+accompanying the items stating the reasons for return and the name of Hydra-Rig’s 
+representative who authorized the return.  Only the Officers of Hydra-Rig may authorize 
+return of items for credit.  Hydra-Rig cannot be responsible for holding or accounting for 
+items returned without prior approval and proper written instructions being shipped with the 
+returned items.  If freight is not prepaid on the items returned for credit, the cost of freight 
+will be deducted from the credit issued.  Non-standard items which are manufactured at the 
+request of Buyer cannot be returned for credit.  Hydra-Rig cannot be responsible for items 
+which are shipped to Hydra-Rig without the above information. 
+ 
+23. 
+LIMITATION OF ACTIONS 
+ 
+An action for breach of any provision herein contained must be commenced within one year 
+after the cause of action has occurred or such cause is forever barred. 
+ 
+24. 
+MISCELLANEOUS PROVISIONS 
+ 
+All terms contained herein are separable and the invalidity of any part hereof shall not affect 
+the validity of any other part. 
+ 
+25. 
+The rights and remedies herein reserved to Hydra-Rig shall be cumulative and in addition to 
+other rights and remedies provided by law.  The failure of Hydra-Rig to insist upon strict 
+performance hereof in any one instance shall not constitute a release of its right to require 
+such performance in the future with respect to such incidence or with respect to any later 
+breach of the Agreement by Buyer. 
+ 
+26. 
+Buyer’s rights and obligations under this Agreement may not be assigned or transferred 
+without the express written consent of Hydra-Rig. 
+
+===== PAGE 8 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+1.2 
+Introduction 
+ 
+   Kalanaft 
+ 
+ 
+Hydra Rig UK  
+ 
+Description 
+  Asset No. 
+ 
+ 
+       Job No. 
+ 
+ 
+    
+ 
+        40-32-8410248004/D02               J14826001 
+ 
+ 
+  3115 Reel  
+ 
+1.2.1 Unit Specification (Tubing Base) 
+ 
+ 
+Specifications  
+Weights  
+Reel without tubing  
+3115.................................................................................................... 13,000lb (5,897kg)  
+Reel with tubing  
+3115 (1.75)………………………………………………………….  41,435Ibs (18,800kg) 
+Maximum Operating Payload............................................................. 68,000Ibs (30,345kg) 
+Capacities  
+1.25 inch tubing.....................................................................................19,000ft (5,793m) 
+1.50 inch tubing.....................................................................................12,700ft (3,659m) 
+1.75 inch tubing.....................................................................................9,500ft   (2,896m) 
+2.00 inch tubing.....................................................................................7,200ft   (2,195m)  
+2.38 inch tubing.....................................................................................5,000ft   (1,524m)  
+2.87 inch tubing.....................................................................................3,300ft   (1,006m)  
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 1 of 2 
+3115 Tubing Reel J14826001 
+
+===== PAGE 9 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 2 of 2 
+3115 Tubing Reel J14826001 
+ 
+ 
+ 
+ 
+Dimensions  
+Width……………........................................................................................................98in   (249cm)  
+Length..........................................................................................................................153in  (388cm) 
+Height ..........................................................................................................................137in. (348cm) 
+Core Diameter .............................................................................................................115in. (292cm) 
+Flange Diameter ....................................................................................................... 135in.   (343cm) 
+Inside Flange Width.................................................................................................... 70in.   (178cm) 
+ 
+1.2.2. Operational Parameters 
+ 
+ 
+ 
+Reel Speed @ 28GPM/2500 PSIG  
+Speed, Max first layer (bare reel) ...................................................................756ft/min (230m/min) 
+(Speed increases with each layer of tubing.)  
+Pulling force, max first layer (bare reel).................................................. ……….3,600lb (1,633kg)  
+Pulling force, max last layer (full reel) ................................................................ 2,300lb (1,043kg)  
+Maximum tubing size .............................................................................................................. 2.87"  
+Hydraulic Maximum Flows And Pressures  
+Levelwind override and levelwind lift circuit ............................................ 28 GPM/0 - 2500PSIG  
+Reel motor drive circuit .............................................................................. 28 GPM/0 - 2500PSIG  
+Reel motor case drain, protected by a pop-off relief valve set at: .......................................10PSIG  
+Reel motor brake, protected by a pop-off relief valve set at:.............................................500PSIG  
+
+===== PAGE 10 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+General Use 
+ 
+NOV HydraRig UK equipment was engineered for simple operation and maintenance. This 
+equipment manual provides the operator with the information necessary to learn the fundamentals 
+of successful operation. Study this manual carefully before making any attempt to operate the 
+equipment. Pay special attention to any safety instructions. During the operation or maintenance of 
+this equipment, personnel safety should always be of the utmost importance. 
+ 
+The equipment was designed and all components were carefully specified to provide maximum 
+performance and safety. Maintenance schedules outlined in this manual should be considered as 
+minimum requirements to maintain satisfactory performance. Maintenance schedules should be 
+followed as closely as possible. In the unlikely event of equipment failure or decreased 
+performance, maintenance personnel will find valuable troubleshooting, circuit analysis and 
+component information throughout the manual. 
+ 
+The abilities of operators or maintenance personnel to understand and use the system schematics are 
+vital when troubleshooting this equipment. Before operating, adjusting, or replacing any 
+components, be certain that the ramifications and consequences of those actions are clearly 
+understood by ensuring that the appropriate precautions are taken. 
+ 
+If problems cannot be readily resolved, it is strongly recommended that you contact NOV HydraRig 
+UK Service department. NOV HydraRig UK stands behind all equipment and is willing and able to 
+provide replacement parts and field service upon request. 
+ 
+NOV HydraRig UK 
+Boundary Road 
+Harfrey`s Industrial Estate 
+Great Yarmouth 
+Norfolk 
+England 
+UNITED KINGDOM 
+NR31 0LW 
+ 
+Tel: 00 44 (0) 1493 651801 
+Fax: 00 44 (0) 1493 651805 
+Web: www.hydrarig.com 
+ 
+ 
+ 
+ 
+ 
+Kala Naft Asset No. 40-32-8410248004/D02                                                                    Page 1 of 1 
+3115 Tubing Reel J14826001 
+
+===== PAGE 11 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+2.1  
+General Safety 
+ 
+The following are general safety precautions.  These precautions are not related to any 
+specific procedures and do not appear repeatedly in this publication.  Personnel must 
+understand and apply these precautions during all phases of operation and maintenance 
+of this equipment.  Specific precautions will be included in the text for certain 
+potentially hazardous operations in the form of WARNING or CAUTION or NOTE 
+statements.  Some of the warnings appear in the text of this publication but are presented 
+here for emphasis. 
+ 
+WARNING: A comment pertaining to an operation or maintenance action, 
+procedure, practice condition, or statement that, if not strictly observed, will result 
+in injury or death to personnel and/or damage to equipment. 
+ 
+CAUTION: A comment pertaining to an operation maintenance action, procedure, 
+practice condition, or statement that, if not strictly observed, can result in 
+personnel injury and/or damage to equipment. 
+ 
+NOTE: An essential comment pertaining to the highlighting of a specification, 
+procedure, practice, or condition that aids in the maintenance or operation of the 
+equipment function involved or described. 
+ 
+ 
+Qualified Personnel - Only qualified personnel should be authorised to operate and 
+perform maintenance on this equipment. 
+ 
+Personnel Protective Equipment (PPE) - Personnel operating and performing 
+maintenance on this equipment should always wear suitable protective clothing and 
+equipment around the unit. 
+ 
+Safety Practices - Overall good safety practices should be adhered to at all times when 
+starting up, operating, shutdown, and maintenance of this equipment.  It is the equipment 
+owner’s operator’s responsibility to establish good safety practices, personnel training, 
+and enforce observance of safety practices. 
+ 
+Unit Operation - Personnel should not operate the unit unless they are thoroughly 
+familiar with the equipment manual, all unit operating controls, and functions.  Reading 
+the equipment manual does not qualify any individual to operate this equipment. 
+ 
+Unauthorised Personnel - Keep unauthorised personnel away from the unit when 
+operating, servicing, or performing maintenance. 
+ 
+High Pressure - Ensure pressure in piping connected to the unit has been bled to zero (0) 
+pressure before attempting to disconnect any component. 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 1 of 2 
+3115 Tubing Reel J14826001 
+
+===== PAGE 12 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 2 of 2 
+3115 Tubing Reel J14826001 
+ 
+ 
+Unauthorised Maintenance - Do not attempt unauthorised disassembly or maintenance of 
+components.  Some components (e.g. accumulators) store fluid under pressure.  Contact 
+Weston for further information. 
+ 
+Lifting - Equipment used in lifting and moving items from the unit must be of sufficient 
+rating to handle the weights involved. 
+ 
+Use of Solvents or Paints 
+ 
+Ensure that a current Material Safety Data Sheet (MSDS) for each chemical being used is 
+available and has been reviewed by all personnel. Keep cleaning solvents or paints in 
+approved safety containers and in minimum quantities. Some solvents or paints may be 
+toxic to skin, eyes, and respiratory tract. Observe manufacturer’s WARNING labels and 
+safety directives. Use solvents, paints, and other volatile/aromatic chemicals in well 
+ventilated and authorized areas. Discard rags that have been soiled with chemicals in 
+approved disposal containers. 
+ 
+Compressed Air Usage - Use of compressed air can create an environment of propelled 
+foreign particles.  Air pressure should be reduced to less than 30 PSIG and used with 
+effective chip guarding and personal protective equipment.  Never direct compressed air 
+to the body or other personnel. 
+ 
+Moving Parts - Keep hands, hair, clothing, jewellery, rags, and tools away from moving 
+parts when the unit is in operation. 
+ 
+Visibility - Do not attempt to operate equipment with obstructed visibility.  Always 
+ensure suitable lighting provisions are available. 
+ 
+Pre-Start - Before starting the unit ensures that all operating controls are in the proper 
+position (e.g. off, on, neutral). 
+ 
+Work Areas - Keep work areas clean and clear of obstructions, hand tools and other 
+objects when operating the unit. 
+ 
+Transporting the Unit - Ensure all components are secured before transporting the unit to 
+another location. Ensure that no personnel are inside the unit and then lock the doors 
+prior to loading. 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 13 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+2.1  
+General Safety 
+ 
+2.2 
+Lubricants Safety and Health 
+ 
+Fire Hazards 
+ 
+Many petroleum products are highly volatile and flammable and must be handled with 
+extreme caution to prevent fire or explosion. These include propane, kerosene, diesel 
+fuel, and many solvents. The federal Occupational Safety and Health Administration 
+(OSHA) have classified products with flash points below 37.8°C (100°F) as 
+“flammable," and products with flash points at or above 37.8°C and below 93°C 
+(200°F) “combustible." 
+ 
+Petroleum products should not be stored or handled near sources of ignition, such as 
+heat, sparks, open flame, or any sources of static electricity, nor near strong oxidants as 
+chlorine (including swimming pool chemicals) and concentrated oxygen. Gasoline 
+should be used as a motor fuel only. It should never be used as a cleaning solvent or 
+thinner or for any other non-motor fuel use. 
+ 
+WARNING 
+EMPTY CONTAINERS RETAIN RESIDUE (LIQUID AND/OR VAPOUR) AND 
+CAN BE DANGEROUS. DO NOT PRESSURISE, CUT, WELD, BRAZE, 
+SOLDER, DRILL, GRIND OR EXPOSE SUCH CONTAINERS TO HEAT, 
+FLAME, SPARKS, STATIC ELECTRICITY, AND OTHER SOURCES OF 
+IGNITION; THEY MAY EXPLODE AND CAUSE INJURY OR DEATH. DO 
+NOT ATTEMPT TO CLEAN SINCE RESIDUE IS DIFFICULT TO REMOVE, 
+AND EVEN A TRACE OF REMAINING MATERIAL CONSTITUTES AN 
+EXPLOSIVE HAZARD. EMPTY DRUMS SHOULD BE COMPLETELY 
+DRAINED, 
+PROPERLY 
+BUNGED, 
+AND 
+RETURNED 
+TO 
+A 
+DRUM 
+RECONDITIONER. ALL OTHER CONTAINERS SHOULD BE DISPOSED OF 
+IN AN ENVIRONMENTALLY SAFE MANNER AND IN ACCORDANCE WITH 
+GOVERNMENTAL REGULATIONS. 
+ 
+Health Hazards 
+ 
+Health studies have shown that many petroleum hydrocarbons pose potential human 
+health risks that may vary from person to person. As a precaution, exposure to liquids, 
+vapours, and mists of petroleum products should be minimized. 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 1 of 3 
+3115 Tubing Reel J14826001 
+
+===== PAGE 14 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+Inhalation 
+ 
+Health specialists have established maximum concentration levels for hydrocarbon 
+vapours in air to which nearly all workers may be exposed. Where applicable, the levels 
+established for oil and grease products are indicated in Material Safety Data Sheets 
+(MSDS). Prolonged breathing of hydrocarbon vapour concentrations somewhat in 
+excess of prescribed limits may result in light-headedness, dizziness, and nausea. 
+Inhalation of higher vapour concentrations may produce dizziness, headache, respiratory 
+tract irritation, and unconsciousness. One or two breaths of high concentrations, such as 
+may occur close to tank openings of volatile products, can cause immediate 
+unconsciousness. If a person is overcome by vapour, remove the individual from the 
+exposure at once and call a physician. If breathing is irregular or has stopped, start 
+resuscitation and administer oxygen, (if available). 
+ 
+To avoid inhalation of excessive concentrations of hydrocarbons, store and handle 
+highly volatile petroleum products such as gasoline, solvents, and solvent-cutback 
+products only in open well-ventilated areas. In special case of indoor handling, e.g., 
+laboratory's products should always be handled under vented hoods powered with 
+explosion-proof motors. 
+ 
+Under certain circumstances, sulphur compounds in hot asphalt and heavy, or residual, 
+fuels may form the toxic gas hydrogen sulphide (H2S). Prolonged breathing of 50 to 100 
+ppm of H2S may produce eye and respiratory tract irritation, headache, nervousness, and 
+nausea. At higher concentrations of H2S (700 to 1000 ppm) only a few breaths of the gas 
+may lead to unconsciousness and could be fatal. To avoid breathing excessive 
+concentrations of H2S, personnel should stand upwind of tank and bulk transport 
+compartments containing asphalt or heavy fuel, insure that personnel are at least two feet 
+from compartment openings, and avoid breathing vapours when opening hatches and 
+dome covers. Use respirator equipment where necessary. 
+ 
+Ingestion 
+ 
+As a precaution, if petroleum products are ingested, keep the person calm. DO NOT 
+induce vomiting. Call the Poison Control centre (1-800-764-7661) or a physician 
+immediately, identifying the product and approximate amount swallowed. While 
+petroleum products are generally not highly toxic, fuels, solvent, and light oils with 
+viscosity’s below 20.5 Centistokes (100 SUS) at 37.8°C (100°F) pose a distinct hazard 
+of being aspirated into the lungs and causing chemical pneumonia. This is a delayed 
+effect that may not occur for a week to ten days. Because of the risk of swallowing, 
+petroleum products should never be siphoned by mouth. 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 2 of 3 
+3115 Tubing Reel J14826001 
+
+===== PAGE 15 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 3 of 3 
+3115 Tubing Reel J14826001 
+ 
+ 
+Skin Contact 
+ 
+Prolonged or repeated contact of petroleum oils, grease, solvents, or fuels with the skin 
+can cause skin irritation and dermatitis. In case of skin contact, wash skin thoroughly 
+with soap and warm water. A waterless hand cleaner and a soft skin brush can also be 
+used to help remove oils and greases. Promptly remove and launder petroleum-soaked 
+clothing before re-use. If a petroleum product contacts the eyes, flush the eyes with fresh 
+water until the irritation subsides; if irritation persists, call a physician. Avoid prolonged 
+contact with petroleum products; wear chemical-resistant gloves, apron, splash goggles, 
+and other protective clothing. 
+High-pressure injection of grease through the skin (a grease gun injury) can cause 
+serious delayed damage to soft tissues. Hydraulic oil under high pressure can cause 
+similar injury. Regardless of the size or appearance of the wound, a physician should be 
+contacted immediately. 
+ 
+Chronic Health Effects 
+ 
+Studies with laboratory animals have shown that prolonged exposure to certain 
+petroleum products can cause cancer and other chronic health effects. Some petroleum 
+oils have caused skin cancer in mice following skin painting tests over the animals’ 
+lifetime. In similar tests, used motor oil also has caused skin cancer. Prolonged and 
+repeated inhalation of concentrated gasoline vapours has caused kidney damage and 
+kidney cancer in rats and liver cancer in mice. Inhalations of the vapours of kerosene, 
+diesel fuel, and most non-aromatic solvents are known to cause kidney damage in male 
+rats. The normal hexane (n-hexane) component of hexane solvent is known to cause a 
+form of motor nerve damage called peripheral polyneuropathy in humans. 
+You can protect yourself from petroleum-related hazards by exercising care and 
+common sense in the handling of petroleum products. Appropriate engineering controls, 
+work practices, and personal protection should be used to minimize skin contact and to 
+keep exposure by inhalation as far below the recommended occupational exposure limit 
+as is reasonably practical. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 16 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+3.0 
+Full Unit Description. 
+ 
+3.1  
+General 
+ 
+Chain drive  3469mm L x 2489mm W x 3482mm H    17,700 of 1-3/4" Tubing.  
+ 
+ 
+Skid: full-length drip pan; drain tubes in each corner; reel pivot provisions;350mm x 
+150mm  forklift pockets at 2000mm centers;  "D-rings" on each corner. 
+ 
+3.2 
+Reel:  
+ 
+Double recessed drum design with continuous concave core to shaft structure; 84" 
+diameter core x 78" between flanges x 148" diameter outer flanges; two lift lugs at 
+shaft; flanges have expanded metal panels; guide arch for tubing entering the core. 
+ 
+3.3 
+Drive: 
+  
+Right angle gearbox and chain and sprocket arrangement with integral brake capable 
+of spooling 2" tubing in at 2,500 psi hydraulic pressure or less; crossover relief valve 
+protection for motor. 
+ 
+3.4 
+Levelwind:  
+ 
+Mechanically driven diamond leadscrew with adjustable clutch system; remotely 
+operated hydraulic motor to override in either direction; dual-bar crosstrack design; 
+hydraulically raised to working position; counterbalance valve to maintain elevation. 
+ 
+3.5 
+Relief valves: 
+ 
+Motor case drain and brake protected by pop-off relief valves. 
+ 
+3.6 
+Chain guards:  
+ 
+All chains have removable protection guards; levelwind chain guard has hinged 
+cover for quick changeout of sprockets and clutch adjustment. 
+ 
+3.7 
+Pipe plugs: 
+  
+Expandable neoprene plugs fully recessed in skid secured with 1/8" plastic coated 
+lanyards. 
+ 
+3.8 
+Nameplate:  
+ 
+Stainless steel identification plate attached. 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                               Page 1 of 3 
+3115 Tubing Reel J14826001 
+
+===== PAGE 17 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+ 
+3.9 
+Lift frame:  
+ 
+Removable four point lift protection frame; four ladders, one at each corner  provide 
+access to top of frame; pins attach frame to skid.Ladder rungs to be fitted with non-
+slip material. 
+ 
+3.10 
+Counter kit:  
+ 
+Hydra Rig model RC-200 tubing counter with vertical slide mount to compensate for 
+tubing pay-off angle; levelwind sprocket; manually operated tubing clamp; dressed 
+for 1-3/4" tubing, measuring in feet. 
+ 
+3.11 
+Internal plumbing: 
+ 
+SPM 2x2 valves H2S: H2S SPM integral 1502 type fittings rated at 10,000 psi; dual 
+tees for ball launching and wireline adaptation; 2x2 msi shutoff valve between 
+swivel and drum core. 
+ 
+3.12 
+Bulkhead connections: 
+ 
+Quick disconnect fittings; plastic caps/plugs.  
+ 
+3.13 
+Lubrication system:  
+ 
+30-gallon lubrication reservoir; fill cap; level gauge; 140 psi relief valve; air actuated 
+Amot valve; air regulator; air pressure drain valve; lube drain valve. 
+ 
+3.13 
+Hoses: 
+ 
+  
+ 
+Hydraulic and grease lines are standard climate rated. 
+ 
+3.14 
+Four Point Lifting System: 
+ 
+  
+ 
+Non-DNV; screw pin anchor shackles; tagged with safe working load. 
+ 
+3.15 
+Hinged bulkhead panel cover: 
+ 
+Pins securely in open or closed position. 
+ 
+3.16 
+Levelwind override controls: mounted on bulkhead panel;  
+ 
+Accessible from a standing position. 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                               Page 2 of 3 
+3115 Tubing Reel J14826001 
+
+===== PAGE 18 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                               Page 3 of 3 
+3115 Tubing Reel J14826001 
+ 
+ 
+ 
+3.17 
+Tie-downs: 
+ 
+Reel drum locked into transport position by a chain and binder system on one reel 
+flange. 
+ 
+3.18 
+Circulating swivel:  
+ 
+Hydra Rig 10,000 psi 1-1/2" bore swivel; proof- tested to 15,000 psi; suitable for 
+both H2S and non-H2S service; flange mounted with compression face seal; 
+protected by removable steel plate; components exposed to circulating fluids are 
+replaceable. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 19 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+4.0 
+Operation 
+ 
+4.1 
+General 
+ 
+The reel is an integral part of the coiled tubing unit.  The reel spool is supported on 
+spindle hubs and rotates by hydraulic motor acting a drive sprocket.  This drive 
+system has a dual function.  When uncoiling the tubing, for example, injecting into 
+the well, the motor acts as a constant-torque brake keeping the tubing tight on the 
+reel and tension between the reel assembly and injector head.  This is done by having 
+the hydraulic motor wanting to turn one way with the injector pulling it the opposite, 
+thus exerting tension on the tubing while running into the hole.  When coiling the 
+tubing, for example pulling out of the well, the motor is attempting to revolve the 
+spool at a faster rate than the injector, thus increasing coiled tubing tension as it is 
+spooled onto the drum. 
+ 
+To control the coiling process so that the tubing is correctly coiled upon itself, a 
+winding mechanism (levelwind) is synchronised with the rotation of the reel by a 
+chain drive taken from the drive assembly.  Should the spooling of the tubing not 
+correspond to the drum rotation, an override control is provided in the control cabin 
+that the operator can control.  A hydraulic drive motor is coupled to the leadscrew 
+through a friction clutch assembly.  When operated, the motor breaks the friction of 
+the clutch pads and drives the leadscrew, thus moving the levelwind assembly left or 
+right.  This levelwind equipment is contained on a levelwind arm that can be lowered 
+or raised from the cabin to ensure that the tubing is kept at a proper angle to the 
+injector head. 
+ 
+The inner end of the coiled tubing string is welded to a 2″ hammer union.  This 
+union is attached to a plumbing arrangement inside the drum of the reel, with the last 
+piece connected to the hub of the reel.  To allow the circulation of fluids and gases 
+into the tubing while running in or out of the hole, a high pressure swivel joint is 
+located on the side of the reel.  Any oil field fluid or gas, for example, acid or 
+nitrogen, can be pumped through the connecting pipework, the swivel joint and 
+down the coiled tubing unit while the reel is in motion, and to any pressure up to 
+10,000 PSI or the operational limit of the coiled tubing unit itself. 
+ 
+Usually, electrical and mechanical depth odometers, both mounted on the spooling 
+arm, are used.  Their measuring wheels are rotated by frictional contact with the 
+tubing as it passes by. 
+ 
+Finally, an oiled system operated from the cabin coats the coiled tubing with an oil-
+based corrosion inhibitor to ensure long life. 
+ 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 1 of 5 
+3115 Tubing Reel J14826001 
+
+===== PAGE 20 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+4.2 
+Reel Drive Circuit 
+ 
+The reel drive circuit receives its hydraulic power from the power pack and through 
+the control cabin.  The pumps supplies approximately 28 GPM at full engine RPM 
+and has its supply pressure limited to 2500 PSIG by a relief valve.  This relief valve 
+is remotely controlled by a smaller relief valve (round knob) located on the control 
+panel. 
+ 
+Flow to the reel is directed through the 4-way valve in the panel.  This 4-way valve 
+can be part of a multiple valve stack or may be mounted as an individual valve.  
+Depending on the system involved, this valve may have an open centre.  Refer to 
+your schematic for the centre condition of your valve.  Though this valve has three 
+positions, the only time the valve is in the centre position is when the unit is not 
+running.  The valve is manually set to “reel in” and remains in this position during 
+normal operation.  Pay out position is seldom used. 
+ 
+CAUTION 
+ 
+SETTING THE VALVE TO THE PAY OUT POSITION WILL RESULT IN LOSS 
+OF TENSION ON THE TUBING AND IT WILL “BIRD NEST”. 
+ 
+Operation of the reel is for the tubing to be stripped from the reel by the injector.  
+The reel’s resistance (controlled from the console) maintains a constant tension on 
+the tubing. 
+ 
+A dual crossover relief valve set at 2800 PSIG is installed in the reel motor lines to 
+prevent high inertial shock if the 4-way is shifted into neutral while the reel is still 
+rotating. 
+ 
+The tension of the tubing is constant while being injected into the well.  This allows 
+the injector to smoothly pull the tubing off the reel.  The tension on the tubing is 
+increased when it is removed from the well, allowing the reel to maintain a tight 
+wrap while the injector is pulling the tubing. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 2 of 5 
+3115 Tubing Reel J14826001 
+
+===== PAGE 21 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+4.2 
+Reel Brake Circuit  (Refer to Hydraulic Schematic) 
+ 
+The reel brake circuit receives its pressure from the control cabin. 
+ 
+The reel brake located on the reel drive motor is spring applied/hydraulically 
+released type.  The brake is fully released at 200 PSIG.  Without pressure directed to 
+the brake, its springs extend the pistons and frictionally lock the brake pads against 
+the reel and drive motor shaft.  This secures the reel when the valve is shifted to the 
+“on” position.  Reel brake slip torque is pre-set manually to prevent over-tension 
+between the reel and injector head. 
+ 
+WARNING 
+ 
+DO NOT ATTEMPT TO STOP THE TUBING REEL WITH THE BRAKE 
+DURING A TUBING RUNAWAY EMERGENCY. 
+ 
+ 
+4.3 
+Levelwind Raise/Lower Circuit – (Refer to Hydraulic Schematic) 
+ 
+The levelwind raise/lower circuit is supplied with 2,500 PSIG from the levelwind 
+power pack circuit.  Pressure is directed to the “B” bank of a 4-way, 3-way valve.  
+From there it is directed to either end of the lifting cylinders (depending on raise or 
+lower selection).  A counterbalance valve at the rear of the skid holds the levelwind 
+in position in case of hydraulic power loss. 
+ 
+ 
+4.4 
+Levelwind Override Circuit – (Refer to Hydraulic Schematic) 
+ 
+The levelwind override circuit receives its power from the power pack levelwind 
+circuit.  The maximum pressure from the pump is 2500 PSIG and the maximum flow 
+is 28 GPM.  The pressure is preset on the relief valve mounted on the power pack.  
+The levelwind motor is used by the operator to correct the track of the tubing when it 
+is not winding correctly on the reel.  When the override circuit is made active, the 
+override motor overpowers the levelwind clutch and takes over the levelwind control 
+to drive the levelwind arm to the required position. 
+ 
+Pressure is diverted to the tank while the levelwind valve is in the neutral position.  
+When actuated, it delivers flow to the levelwind motor on the end of the levelwind 
+leadscrew.  The motor receives flow and drives a sprocket connected by chain to 
+leadscrew, overriding the continuous drive at the slip clutch mounted at the opposite 
+end of the levelwind leadscrew for the hydraulic motor. 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 3 of 5 
+3115 Tubing Reel J14826001 
+
+===== PAGE 22 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+4.5 
+Levelwind Timing System 
+ 
+The lateral movement of the Levelwind Counter Head must operate at different 
+timing speeds for various tubing sizes.  Since the tubing size of the reel may be 
+changed out the timing of the levelwind must also be changeable accordingly.  
+Sprocket change system was devised for this purpose.  Each sprocket changes the 
+drive ratio that, when installed into place, gives the proper timing to the counter 
+head.  The sprockets are interchanged as follows:  
+ 
+1. 
+Remove guard on levelwind arm to expose torque limiter and sprocket. 
+2. 
+Slacken chain by releasing idle chain tensioners. 
+3. 
+Loosen the 3 x 3/8″ bolts on the torque limiter. 
+4. 
+Unscrew the clamping ring and remove retaining plate and Belleville springs. 
+5. 
+Remove chain and remove sprocket. 
+6. 
+Fit new timing sprocket; ensure brass wear bush is installed. 
+7. 
+Refit Belleville spring, retaining plate and clamping ring. 
+8. 
+Adjust 3 x 3/8″ bolts to original position. 
+9. 
+Refit chain, adjust slack and refit guards. 
+10. 
+Check and adjust if necessary tension on torque limiter, by adjusting 3 x 3/8″ 
+bolts evenly. 
+ 
+4.6 
+Tubing Oiler Circuit – (Refer to Hydraulic Schematic) 
+ 
+The tubing oiler system supplies a thin coat of corrosion fighting oil to tubing being 
+returned to the reel.  It started remotely by a 3-way valve on the control console.  Air 
+pressure inside the lube tank is maintained at about 25 PSIG.  A needle valve 
+mounted on the lube tank controls the amount of oil pumped in the oiler. 
+ 
+The oiler is as split box construction with brushes / guide rings and heavy duty 
+sponge wicking as the applicator.  The sponge wicking should be replaced 
+periodically (refer to system maintenance in this manual).  It is important to maintain 
+a coat of coil on the tubing; however too much oil flow to the oiler can cause 
+unnecessary dripping from the oiler onto the reel (refer to Reel Specifications, 
+Recommended Greases and Fluids). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4.7 
+Indicators 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 4 of 5 
+3115 Tubing Reel J14826001 
+
+===== PAGE 23 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 5 of 5 
+3115 Tubing Reel J14826001 
+4.7.1 Reel Control and Indicators 
+ 
+ 
+Most controls and indicators required to control the reel are located in the cabin.  The 
+labels and function of the controls are listed below. 
+ 
+ 
+Console Indicators 
+ 
+ 
+Circulating Pressure – This indicates circulating pressure measured inside the 
+tubing at the external plumbing just before the swivel. 
+ 
+ 
+Well Head Pressure – This indicator displays the pressure at the wellhead. 
+ 
+ 
+Weight Indicator – A gauge indicating the tubing weight. 
+ 
+4.7.2 Tubing Reel Controls and Indicators 
+ 
+ 
+Reel Pressure Adjust – A remote relief valve is used to adjust the hydraulic 
+pressure to the tubing reel drive motors.  This valve allows the operator to remotely 
+adjust the tension the reel applies to the tubing. 
+ 
+ 
+Reel Pressure – A gauge that indicates the hydraulic pressure to the reel drive 
+motor. 
+ 
+ 
+Reel Brake – A 3-way on/off valve in directing hydraulic fluid to the reel brake to 
+release the brake. 
+ 
+ 
+Reel Brake Pressure – A gauge that indicates pressure in the reel brake. 
+ 
+ 
+Levelwind Overdrive – A 4-way valve that will override the mechanical levelwind. 
+ 
+ 
+Levelwind Arm – A 4-way valve that raises and lowers the levelwind arm. 
+ 
+ 
+Reel Control – A 4-way valve that is used to select the direction of the tubing reel in 
+forward or reverse. 
+ 
+ 
+Reel Tubing Lubrication – A valve that meters lubrication to the oiler. 
+ 
+4.8 
+Couplings 
+ 
+ 
+ 
+Refer to Hose Register in volume 1.  
+ 
+ 
+
+===== PAGE 24 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+5.1 
+Maintenance General 
+ 
+Periodic Schedule of Maintenance and Lubrication 
+ 
+The following schedules are for guidelines only.  The frequency of maintenance and 
+service operation depends on the operating environment, and age and condition of 
+the unit. 
+ 
+NOTE Clean off grease zerks before greasing in order to prevent entrapment of dirt 
+or other contaminants. 
+ 
+When greasing bearings that are provided with a grease zerk, take care not to force 
+too much grease into the bearing too quickly which often blows out the grease seal.  
+(Refer to “Recommended Greases and Fluids” section of the manual for grease zerk, 
+lube tube, and gearbox oil plug locations). 
+ 
+WARNING 
+ 
+OPENING OF THE GEAR DRIVE SYSTEM BY ANYONE OTHER THAN A 
+HYDRA RIG SERVICE TECHNICIAN SHALL VOID ALL WARRANTIES. 
+EXCEPTIONS MAY BE GRANTED (IN WRITING) BY HYDRA RIG 
+SERVICE ON AN EMERGENCY BASIS. 
+ 
+5.2 
+Reel Assembly 
+ 
+Daily (Before Operation) 
+ 
+Check fluid level in the tubing lube tank often.  Fill when needed. 
+Check that all reel controls are in the safe start-up position. 
+Check that all quick-disconnects are properly connected. 
+ 
+Daily (After Starting) 
+ 
+Check for leaks in hydraulic and air systems. 
+Check that all reel controls function properly. 
+Check oil coverage through tubing oiler.  Adjust the needle valve on the 
+tubing lube tank if necessary. 
+ 
+Daily (Every 10 Hours Operation) 
+ 
+Check the fluid level in the tubing tank often.  Fill when needed. 
+Check oil coverage through the tubing oiler.  Adjust the needle valve on the 
+tubing lube tank if necessary. 
+Ensure that the chains on the main drive have a good coating of grease. 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 1 of 10 
+3115 Tubing Reel J14826001 
+
+===== PAGE 25 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+ 
+NOTE The meshing action and position of the sprockets tends to purge the lubricant; 
+for this reason, grease the sprockets frequently with a small amount of 
+lubricant. 
+ 
+WARNING 
+ 
+DO NOT APPLY GREASE WHILE REEL IS ROTATING. 
+ 
+ 
+Check every two or three hours during each job to ensure that adequate 
+lubrication is maintained. 
+ 
+Check that leadscrew and all other exposed lubricated surfaces are coated 
+with grease,  (See “Recommended Greases and Fluids” section of the manual 
+for grease zerk, lube zone and gearbox oil plug locations). 
+ 
+Grease the swivel bearings. 
+ 
+Daily (After Operation) 
+ 
+ 
+Fill tubing lube tank. 
+ 
+Check for evidence of hydraulic leaks.  Tighten fittings and/or replace O-
+rings. 
+ 
+Weekly (Every 60 Hours of Operation) 
+ 
+NOTE Clean off grease zerks before greasing in order to prevent entrapment of dirt 
+or other contaminants. 
+ 
+When greasing bearings that are provided with a grease zerk, take care not to force 
+too much grease into the bearing too quickly which often blows out the grease seal.  
+(Refer to “Recommended Greases and Fluids” section of the manual for grease zerk, 
+lube tube, and gearbox oil plug locations). 
+ 
+Clean and grease the leadscrew and leadscrew pawl. 
+Grease the leadscrew bearings. 
+Grease the levelwind trolley rollers (four places). 
+Check the oil levels in the gearbox (See “Recommended Grease and Fluids” 
+section of the manual for grease zerk, lube zone and gearbox oil plug 
+locations).  If low, fill to proper level with heavy-duty gear lube. 
+ 
+NOTE Always watch for oil leakage around the base of the gearbox. 
+ 
+Tighten setscrews on all bearings, set collars and sprockets. 
+Check levelwind leadscrew and leadscrew pawl for fatigue. 
+Check wicking in the tubing oiler for wear.  Replace if necessary. 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 2 of 10 
+3115 Tubing Reel J14826001 
+
+===== PAGE 26 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Monthly (Every 200 Hours of Operation) 
+ 
+Spread a good coating of grease on all of the levelwind drive chains located 
+within the levelwind arms. 
+ 
+WARNING 
+ 
+DO NOT GREASE CHAINS WHILE MACHINE IS OPERATING. 
+ 
+Grease the levelwind arm pivot.  The grease zerk is located within the 
+levelwind arm at the pivot point.  Continue adding grease until it can be seen 
+discharging out all around the pivot bearing. 
+Apply a spray lubricant on all hinges, pins, etc. 
+Check all levelwind shafts and counter rollers that have permanently 
+lubricated bearings for grease seal leakage, excessive looseness, and/or non-
+smooth rolling. 
+Replace bearings if needed. 
+Clean circulating pressure sending bladder. 
+ 
+Every Six Months (1000 Hours of Operation) 
+ 
+ 
+Check the gear lube in the gearbox by draining a sample. 
+ 
+NOTES 
+ 
+  1. 
+If there is no discolouration or contamination, there is no need to change oil. 
+ 
+  2. 
+Oil becomes black when operating at temperatures above 200°F for extended 
+amounts of time. 
+ 
+ 
+Change oil if it is no longer its natural colour (for example, milky yellow).  
+This is a sign of water contamination. 
+ 
+Every Year (2000 Hours of Operation) 
+ 
+ 
+Change the gear lube oil in the gearbox.  
+ 
+If Reel Is Not In Use for Extensive Length Of Time 
+ 
+CAUTION 
+ 
+DO NOT neglect the reel if it is to be idle for some time. 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 3 of 10 
+3115 Tubing Reel J14826001 
+
+===== PAGE 27 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+For the reason that grease dries out, reapply a protective coating of grease on 
+all exposed lubrication surfaces every six months even if the machine is not 
+used during that time. 
+ 
+ 
+ 
+“Breathing”, due to temperature changes can cause condensation within the 
+turntable bearings.  Even if not used, grease each bearing every six months. 
+ 
+NOTE Always rotate the bearing a few turns to coat all surfaces with grease. 
+ 
+5.3 
+Reel Swivel Assembly 
+ 
+The design of the Hydra Rig swivel assembly allows the swivel to be a low 
+maintenance component.  Follow the instructions below. 
+ 
+Grease the bearings every 10 hours of operation 
+Tear down the swivel every 750 hours of operation and watch for leakage from the 
+weep hole. 
+Replace visibly worn internal parts. 
+Tighten hammer union nuts after every job. 
+When rebuilding the swivel, replace face seals in the hammer unions. 
+When pumping acids use an inhibiter.  Use a neutraliser when possible. 
+Always drain the swivel after completing the job to reduce the chances of pitting. 
+When rebuilding the swivel, change the grease zerk.  Inspect every month to ensure 
+it has not been damaged. 
+ 
+Inspection of Internal Moving and Pressure-Containing Parts 
+ 
+Mandrel 
+ 
+ 
+Inspect for cracks (visual). 
+Inspect coated surface for wear. 
+Inspect bore for pitting. 
+Seal area of front reel shaft seal. 
+Look for excessive wear on mandrel. 
+ 
+Packing Housing 
+ 
+Inspect the seal bore area. 
+Look for corrosion inside fluid path. 
+Inspect face of 1502 union (type) and its threads. 
+Weep hole. 
+Inspect any abnormal wear. 
+Inspect backup ring. 
+Remove 1502 union pair for complete inspection. 
+Check for abnormal conditions, such as fluid cutting and pitting. 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 4 of 10 
+3115 Tubing Reel J14826001 
+
+===== PAGE 28 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Bearing Housing 
+ 
+Inspect bearing area. 
+Inspect grease seal area. 
+Inspect area for wear where the O-ring from the extrusion ring seals. 
+Inspect general appearance and check for pitting. 
+ 
+Bearing, Extrusion Ring and Mandrel Retainer 
+ 
+Inspect for excessive movement in bearings (side to side movement). 
+Check overall appearance and check for corrosion. 
+Check the O-ring in the extrusion ring for grooves. 
+Check the O-ring in the mandrel retainer for grooves. 
+Look for polished surfaces on both extrusion ring and mandrel retainer that can be 
+signs of wear. 
+ 
+5.4 
+Swivel Disassembly (10K PSI Bore Swivel) 
+ 
+5.4.1 Removal of Swivel from Coiled Tubing Unit 
+ 
+1. 
+Remove plumbing from input side of swivel. 
+2. 
+Remove flange mounting nuts from output of swivel. 
+3. 
+Remove swivel from reel. 
+4. 
+Take to a clean dry place to continue. 
+5. 
+Discard face seal installed in shaft of tubing reel. 
+ 
+5.4.2 Disassembly of Swivel (10K PSI Bore Swivel) 
+ 
+1. 
+Clamp swivel in vice. 
+2. 
+Remove setscrew from body of swivel. 
+3. 
+Remove grease zerk. 
+4. 
+Remove bearing housing from item 1 (swivel packing housing) by turning 
+counter clockwise. 
+ 
+WARNING 
+ 
+ENSURE ALL SYSTEM PRESSURE HAS BEEN BLED TO ZERO BEFORE 
+ATTEMPTING REMOVAL OF SWIVEL. 
+ 
+5. 
+Remove item 5 (backup ring) and item 11 (packing seal) from item 1 (swivel 
+housing). 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 5 of 10 
+3115 Tubing Reel J14826001 
+
+===== PAGE 29 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+6. 
+Remove item 3 (extrusion ring) from item 2 (mandrel). 
+7. 
+Remove item 8 (O-ring) from item 4 (mandrel retainer). 
+8. 
+Remove item 4 (mandrel retainer) two pieces (split assembly) from item 2 
+(mandrel). 
+9. 
+Remove item 2 (mandrel) from bearing housing. 
+ 
+ 
+10. 
+Remove item 6 (bearings) from housing. 
+11. 
+Remove item 7 (seal) from bearing housing. 
+12. 
+Clean all parts in a petroleum cleaning solvent.  Remove all grease and oil 
+from all parts. 
+ 
+5.4.3 Assembly of Swivel (10K PSI Bore Swivel) 
+ 
+NOTE Before installing the packing into the housing, measure the stack-up and ensure the 
+dimension is 2.150±0.01 inch. 
+ 
+ 
+The temperature rating of the swivel packing is 350°F. 
+ 
+Once all replacement parts are obtained and before assembly, use a light film of 
+multi-purpose grease to lubricate all internal parts before assembly.  Use a light coat 
+of high pressure marine grease between and all around each piece of packing before 
+installing and ensure that you restack the packing in the proper order (see Fig.). 
+ 
+Ensure the packing stacks in the following order with the point on the “V” packing 
+point up. 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 6 of 10 
+3115 Tubing Reel J14826001 
+
+===== PAGE 30 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+The male adapter always goes into the bottom of the packing housing and sits on the 
+back-up ring. 
+ 
+After cleaning and inspection of the swivel and all bad parts have been replaced, use 
+the following steps to reassemble the swivel. 
+ 
+See swivel schematic for packing arrangement. 
+ 
+1. 
+Insert item 7 (grease seal) into bearing housing. 
+2. 
+Insert items 6 (bearings) into bearings housing. 
+3. 
+Insert item 2 (mandrel) into bearing housing. 
+4. 
+Install item 4 (mandrel retainer) onto item 2 (mandrel) and install item 8 (O-
+ring) onto item 4 to hold it in place. 
+5. 
+Install items 9 and 10 (O-rings) onto item 3 (extrusion ring). 
+6. 
+Install item 5 with items 9 and 10 place onto item 2 (mandrel) and push into 
+place inside bearing housing. 
+7. 
+Install item 5 (backup ring) into item 1 (swivel housing) and ensure it has 
+gone all the way to the bottom by tapping it down gently. 
+8. 
+Install item 11 (packing seal) into item 1 (packing housing) ensuring it has 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 7 of 10 
+3115 Tubing Reel J14826001 
+
+===== PAGE 31 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+bottomed out completely. 
+ 
+ 
+9. 
+Install bearing house assembly. 
+10. 
+Turn this assembly clockwise by hand until it sops. 
+11. 
+Measure the gap between the two mating surfaces.  This gap should be 
+between 0.150 and 0.197 to ensure the packing compression is correct. 
+12. 
+Once proper measurement has obtained, complete reassembly by turning the 
+bearing housing assembly until the setscrew hold is aligned for setscrew 
+installation.  At this point, the packing compression is complete. 
+13. 
+Install item 12 (set screw) into items 1 (bearing housing) and install item 13 
+(grease zerk).  Fill with grease until grease starts to come through item (grease 
+seal). 
+14. 
+Refer to the test procedure to ensure the rebuilding process has been completed 
+properly. 
+ 
+Swivel Torque Specification 
+ 
+Torque 
+ 
+Hex nuts for flange mounting  
+ 
+ 
+ 
+  60ft-lb. 
+ 
+ 
+5.5 
+Counter 
+ 
+ 
+Lubrication 
+ 
+ 
+ 
+Grease the guide wheel ball bearings. 
+Coat all threaded bolts and rods with antiseize. 
+Lubricate all hinge pins with spray lubricant. 
+Lubricate chain drive with 90 weight gear oil. 
+ 
+NOTE It should be emphasised that cleaning all parts or components prior to inspection will 
+make the job easier and reduce the chance of hydraulic contamination. 
+ 
+Inspection 
+ 
+Check all sealed-for-life bearings for grease seal leakage. 
+Check all bushings for excessive wear. 
+Check all couplings for loose set screws. 
+Check drive rubber in Lovejoy couplings. 
+Check counter wheel for grooving. 
+Check spring tension on counter wheel to ensure it is making good tubing contact. 
+Check all attaching hardware (such as nuts, bolts) for tightness.  Tighten as 
+necessary but do not over tighten. 
+Ensure all snap rings are in place. 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 8 of 10 
+3115 Tubing Reel J14826001 
+
+===== PAGE 32 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+ 
+5.6 
+Cleaning the System 
+ 
+Precautions 
+ 
+Precautions related to cleaning the system and its components should be followed.  Specific 
+precautions that accompany cleaning or solvents shall be followed.  The following 
+precautions are standard to the system and should be observed always when cleaning is 
+required. 
+ 
+a. 
+Wear appropriate safety equipment when using cleaning solutions, solvents 
+and compressed air. 
+ 
+b. 
+Always follow specific warnings that apply to soaps and solvents. 
+ 
+c. 
+Provide adequate ventilation when using solvents.  Avoid prolonged breathing 
+of vapours and contact to skin.  Know what to do if any personnel because 
+over exposed to solvents. 
+ 
+d. 
+When using solvents, always keep these items away from source of flame, 
+sparks or heat.  Do not leave any containers open.  These substances can ignite 
+or form harmful gases when heated. 
+ 
+Procedures 
+ 
+Cleaning the system and its components may require different methods depending on the 
+type of part and the degree of contamination.  Various components and cleaning methods 
+are as follows: 
+ 
+a. 
+System – General cleaning of the system should be with a mild soap.  Clean, 
+using standard cleaning methods.  After washing, thoroughly rinse all affected 
+areas with water.  Allow to air dry and wipe clean and with a clean lint free 
+cloth. 
+ 
+b. 
+Electrical Parts – Clean electrical components using a wire brush and dry 
+compressed air.  In some circumstances, contacts may require using a light 
+grade of sandpaper to remove corrosion. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 9 of 10 
+3115 Tubing Reel J14826001 
+
+===== PAGE 33 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5.7 
+Trouble Shooting 
+ 
+In many instances a component or system may develop a problem for which there is no 
+immediate clear cause.  Sometimes a change may have been made (for example, valve 
+handle was moved) and it was not communicated to the next operator.  It is recommended, 
+to avoid needless disassembly, that the following procedures to be taken to try to isolate the 
+portion of the circuit where the problem exists.  In doing this, you may be able to locate and 
+solve the problem.  Review the safety summary section of this manual before 
+troubleshooting.  These procedures are as follows: 
+ 
+ 
+1. 
+Operate the system or circuit to ensure the problem exists. 
+ 
+2. 
+Check the oil level in the hydraulic reservoir to ensure that it is full of fluid 
+and the filters are not clogged. 
+ 
+3. 
+Check the circuit or component for evidence of leaks, binding, linkage and 
+obvious damage (such as bent/broken parts, pinched hoses). 
+ 
+4. 
+Check the operation of all valves levers and adjusting knobs. 
+ 
+5. 
+Check to see that all hoses are properly rigged up to the power unit.  When 
+making this check, also check to ensure the quick disconnects are not plugged 
+in.  This is a common occurrence with hose connections that contain built-in 
+check valves.  Often this can be the cause for a system or component to appear 
+not to be receiving hydraulic flow. 
+ 
+NOTE It should be emphasised that cleaning all parts or components prior to inspection will 
+make the job easier and reduce the chance of hydraulic contamination. 
+ 
+ 
+ 
+If the above procedures have not provided an answer, the next step will probably be to 
+determine if the power unit or the external circuit is at fault.  This is generally a good 
+approach when a loss of pressure and/or flow is being investigated.  Continue by 
+disconnecting the hoses for that system from the power unit and see if a dead-head pressure 
+can be built up across the relief valve on the power unit.  If it can, the problem is most likely 
+external to the power unit. 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 10 of 10 
+3115 Tubing Reel J14826001 
+
+===== PAGE 34 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                              Page 11 of 10 
+3115 Tubing Reel J14826001 
+ 
+
+===== PAGE 35 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+6.1 
+Lubricants for Powerpack and Reel 
+ 
+6.1 
+Petroleum-Based Oils 
+ 
+For the majority of lubricant applications, petroleum-based oils provide satisfactory 
+service at low cost. For severe service, very low and very high temperature 
+operations, long-life and some specialty applications, synthetic lubricants can be the 
+answer to cost-effective lubrication. 
+ 
+ 
+6.2 
+Synthetic Lubricant 
+ 
+A properly formulated synthetic lubricant can be very cost-effective, considering 
+unit down-time, maintenance and the expense of regulatory compliance. In an 
+atmosphere of increasingly stringent equipment manufacturers' specifications and 
+environmentally driven state, federal and international regulatory constraints, the 
+role of synthetic lubricants will increase. 
+ 
+One of the main assets of synthetic lubricant use is to extend drain and service 
+intervals. Also, operating temperature extremes, energy efficiency, and pressure 
+requirements all combine to enhance the value of using synthetics. 
+ 
+• Remember, synthetics generally offer: 
+ 
+• Utility over wide temperatures 
+ 
+• Excellent stability 
+ 
+• Long service life 
+ 
+• Unique performance traits 
+ 
+• Longer equipment life 
+ 
+• Less maintenance cost 
+ 
+Always make certain that synthetic lubricants meet or exceed equipment 
+manufacturers’ recommendations and warranty requirements. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 1 of 7 
+3115 Tubing Reel J14826001 
+
+===== PAGE 36 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+6.3 
+Compressor Oils 
+ 
+There are a variety of petroleum-based and synthetic-based compressor oils 
+available. Consult the equipment manufacturer’s operating manual for the required 
+specifications, then order the desired product by specification from a reliable 
+lubricant's supplier. 
+ 
+ 
+NOTE Laboratory Analysis Of Lubricants, Equipment, And Operating Conditions 
+Will Allow Service Intervals To Be Extended. The Manufacturers’ 
+Equipment Recommendations Never Should Be Compromised. 
+ 
+ 
+Seal Compatibility With Petroleum And Synthetic-Based Products Must Be 
+Investigated. Most Equipment Manufacturers’ Operating Manuals Cover 
+This Subject. 
+ 
+ 
+6.4 
+General Product 
+ 
+CATEGORY 
+ 
+ 
+LYONDELL 
+EXXON 
+MOBIL 
+SHELL 
+TEXACO 
+GREASE 
+General Purpose 
+Lithium Complex 
+NLGI-2 
+Lithium Complex 
+w/3% Moly, 
+Litholine Complex 
+EX-2 
+Litholine Molyplex 
+EX-2 
+Unirex EP-2 
+Ronex Extra- 
+Duty Moly-2 
+Mobil grease 
+HP-2 
+Mobil grease 
+CM-P-2 
+Retinax LC-2 
+Retinax AM-2 
+Starplex 2 
+Starplex Moly 
+MPGM-2 
+GEAR OILS 
+(Extreme Pressure) 
+SAE 40 
+SAE 80 
+SAE 90 
+SAE 140
+Pennant NL 68 
+Pennant 220 
+Pennant 460 
+Spartan EP68 
+Spartan EP220
+Spartan EP460
+Mobilgear 626 
+Mobilgear 630 
+Mobilgear 634
+Tellus 40 
+Omela 68 
+Omela 220 
+Omela 460
+Meropa 68 
+Meropa 220 
+Meropa 460
+HYDRAULIC 
+ (with Anti-Wear) 
+ 
+SAE 10 
+SAE 10 
+SAE 20 
+SAE 20 
+Duro AW 32 
+Duro AW 46 
+Pennant 220 
+Pennant 460 
+NUTO H32 
+NUTO H46 
+SPARtan 
+EP220 
+SPARtan 
+EP460
+DTE 24 
+Mobilgear 630 
+Mobilgear 634 
+Tellus 32 
+Tellus 46 
+Omela 220 
+Omela 460 
+Rando HD 32 
+Rando HD 46 
+Meropa 220 
+Meropa 460 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 2 of 7 
+3115 Tubing Reel J14826001 
+
+===== PAGE 37 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+6.5 
+Synthetic Product 
+ 
+CATEGORY 
+ 
+ 
+LYONDELL EXXON 
+MOBIL 
+SHELL 
+TEXACO 
+GREASE 
+General Purpose 
+Synthetic Base 
+Lithium-Complex 
+NLGI-2 
+N/A 
+Unirex S-2 
+Mobilith SHC-220 Royal On- 
+Guard LC-460 
+Starfak 2202 
+GEAR OILS 
+ 
+N/A 
+SGO-75w90. 
+SGO-80w140 
+Mobilube SHC 
+75w/90. 
+Mobilube SHC 
+80w/90 
+Spirax S 
+75w90. 
+Spirax S 
+80w/140 
+Syn-Star GL 
+75w/90 
+Syn-Star GL 
+80w/140 
+HYDRAULIC OILS 
+SAE 10 
+SAE 20 
+SAE 20 
+N/A 
+Univis N 32 
+Univis N46 
+Univis N68 
+Mobil SHC-525- 
+32 
+Mobil SHC-525- 
+46 
+Mobil SHC-525- 
+68
+Royco 700-32 
+Royco700-46 
+Royco700-68 
+Hydra 32 
+Hydra 46 
+Syn-Star 
+DE-68 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 3 of 7 
+3115 Tubing Reel J14826001 
+
+===== PAGE 38 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+6.6 
+Viscosity Ranges for AGMA Lubricants 
+ 
+Viscosity ranges for AGMA lubricant numbers are identical to those of ASTM 
+system D 2422. 
+ 
+Use extreme pressure (EP) lubricants only when recommended by the gear drive 
+manufacture. 
+ 
+ISO Viscosity grade and range (100° F) is for reference only - not included in 
+AGMA specifications. Viscosity systems for industrial fluid lubricants ASTM D 
+2422. Also British Standards Institute B. S. 4231. 
+ 
+AGMA LUBRICANT 
+METRIC EQUIVALENT
+VISCOSITY RANGE, 
+R & O GEAR EP GEAR 
+cSt at 37.8°C (100°F 
+OILS 
+LUBRICANT 
+ISO 
+VISCOSITY
+GRADE 
+VISCOSITY RANGE
+SUS AT 100°F 
+MINIMUM 
+MAXIMUM 
+MINIMUM MAXIMUM 
+1 
+- 
+46 
+193 
+235 
+41.4 
+50.6 
+2 
+2EP 
+68 
+284 
+347 
+61.2 
+74.8 
+3 
+3EP 
+100 
+417 
+510 
+90 
+110 
+4 
+4EP 
+150 
+626 
+765 
+135 
+165 
+5 
+5EP 
+220 
+918 
+1122 
+198 
+242 
+6 
+6EP 
+320 
+1335 
+1623 
+288 
+352 
+7 COMP 
+7EP 
+460 
+1919 
+2346 
+414 
+506 
+8 COMP 
+8EP 
+680 
+2837 
+3467 
+612 
+748 
+8A COMP 
+- 
+1000 
+4171 
+5090 
+900 
+1100 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 4 of 7 
+3115 Tubing Reel J14826001 
+
+===== PAGE 39 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ 
+ 
+ 
+6.7 
+ISO Viscosity Classification System 
+ 
+Industrial oils are graded and approved according to the International Standards 
+Organization (ISO) Viscosity Classification System. The ISO system is based on 
+viscosity at only one temperature, 40°C. ISO viscosity ranges are summarized in the 
+table below: 
+ 
+VISCOSITY RANGES 
+cSt @ 40°C 
+ISO 
+VISCOSITY 
+GRADES 
+MID-POINT 
+cSt @ 
+40°C 
+MINIMUM 
+MAXIMUM 
+2 
+2.2 
+1.98 
+2.42 
+3 
+3.2 
+2.88 
+.3.53 
+5 
+4.6 
+4.14 
+5.06 
+7 
+6.8 
+6.12 
+7.48 
+10 
+10 
+9.00 
+11.0 
+15 
+15 
+13.5 
+16.6 
+22 
+22 
+19.8 
+24.2 
+32 
+32 
+28.8 
+35.2 
+46 
+46 
+41.4 
+50.6 
+68 
+68 
+61.2 
+74.8 
+100 
+100 
+90.0 
+110 
+150 
+150 
+135 
+165 
+220 
+220 
+198 
+242 
+320 
+320 
+288 
+352 
+460 
+460 
+414 
+506 
+680 
+680 
+612 
+748 
+1000 
+1000 
+900 
+1100 
+1500 
+1500 
+1350 
+1650 
+ 
+Notice from the table above that the grades above 68 are multiples of 10 or 100 of 
+the grades from 10 through 68. 
+ 
+Beginning with ISO viscosity grade 10, each viscosity grade range is from 10% 
+below to 10% above the respective grade number. In the third and fourth columns of 
+the table viscosity ranges are not continuous from one grade to another. There is a 
+gab between the maximum of one grade and the minimum of the next higher grade. 
+For products with viscosity’s between ISO ranges, the grade number indicates the 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 5 of 7 
+3115 Tubing Reel J14826001 
+
+===== PAGE 40 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+approximate kinematics viscosity at 40°C. 
+ 
+ 
+6.8 
+Consistency Grades (ASTM D 217) 
+ 
+NLGI 
+GRADE 
+WORKED PENETRATION RANGE 
+@ 25°C (77°F) MM/10 
+000 
+445 to 474 
+00 
+400 to 430 
+0 
+355 to 385 
+1 
+310 to 340 
+2 
+265 to 295 
+3 
+220 to 250 
+4 
+175 to 205 
+5 
+130 to 160 
+6 
+85 to 115 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 6 of 7 
+3115 Tubing Reel J14826001 
+
+===== PAGE 41 =====
+ 
+ 
+OP 740 Iss. 001 
+ 
+3115 Tubing Reel  
+ 
+Operation & Maintenance Volume 1 
+ 
+ 
+ Kala Naft Asset No. 40-32-8410248004/D02                                                                Page 7 of 7 
+3115 Tubing Reel J14826001 
+ 
+ 
+ 
+6.9 
+Binary Grease Mixtures Compatibility Chart 
+ 
+ 
+ 
+ 
+BARIUM                  CALCIUM 
+COMPLEX
+COMPLEX
+LITHIUM
+POLYUREA
+ 
+LITHIUM
+COMPLEX
+POLYUREA
+SODIUM
+INCOMPATIBLE 
+CALCIUM 
+COMPLEX
+BORDERLINE
+CALCIUM 
+BARIUM 
+COMPLEX 
+AL 
+COMPLEX 
+AL                                                                       LITHIUM 
+COMPLEX            CALCIUM            CLAY             COMPLEX           SODIUM 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+This chart is only to serve as a guideline for determining compatibility. For the purposes of 
+changing products in the field, the compatibility of the greases in question should be 
+determined by laboratory testing. 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+
+===== PAGE 42 =====
+
+===== PAGE 43 =====
+
+===== PAGE 44 =====
+HOSE REGISTER J14826001
+WF 168 Iss 3
+ITEM
+HOSE TYPE/ SIZE
+QTY
+LENGTH
+HOSE ROUTING DESCRIPTION FROM -TO
+POSITION
+1
+3/4 3K
+45
+90
+1
+38½"
+BH # 46 'REEL IN' TO CROSSOVER RELIEF VALVE
+2
+3/4 3K
+45
+90
+1
+42"
+BH # 45 'REEL IN' TO CROSSOVER RELIEF VALVE
+3
+3/4 3K
+ST
+ST
+1
+17"
+CROSSOVER RELIEF VALVE TO MAIN MOTOR
+4
+3/4 3K
+ST
+ST
+1
+17"
+CROSSOVER RELIEF VALVE TO MAIN MOTOR
+5
+1/2 3K
+45
+ST
+1
+28½"
+MOTOR CASE DRAIN TO RELIEF VALVE
+6
+1/2 3K
+ST
+ST
+1
+58½"
+CASE DRAIN RELIEF VALVE TO BH # 85 CASE DRAIN
+7
+3/8 3K
+ST
+ST
+1
+52"
+MOTOR BRAKE TO RELIEF VALVE
+8
+3/8 3K
+ST
+ST
+1
+51"
+BH # 40 'REEL BRAKE' TO RELIEF VALVE
+9
+3/8 3K
+90
+ST
+1
+30"
+BH # 90 'LEVEL WIND RAISE' TO COUNTER BALANCE VALVE PORT 'V'
+10
+3/8 3K
+45
+90
+1
+32½"
+BH # 89 'LEVELWIND LOWER' TO COUNTER BALANCE VALVE PORT 'P'
+11
+3/8 3K
+90
+ST
+1
+144"
+BH # 89 'LEVELWIND LOWER' TO CHAIN SIDE RAM 'TOP'
+12
+3/8 3K
+ST
+ST
+1
+150"
+COUNTER BALANCE VALVE PORT 'C' TO CHAIN SIDE RAM 'BOTTOM'
+13
+3/8 3K
+ST
+ST
+1
+168½"
+COUNTER BALANCE VALVE PORT 'P' TO IRON SIDE RAM 'TOP'
+14
+3/8 3K
+ST
+ST
+1
+161"
+COUNTER BALANCE VALVE PORT 'C' TO IRON SIDE RAM 'BOTTOM'
+15
+1/4 3K
+ST
+ST
+1
+238"
+GREASE NIPPLE BH 'BOTTOM' TO CHAIN SIDE MAIN BEARING
+16
+1/4 3K
+45
+ST
+1
+264"
+GREASE NIPPLE BH '2ND UP' TO CHAIN SIDE LEVEL ARM PIVOT
+17
+1/4 3K
+90
+ST
+1
+85"
+GREASE NIPPLE BH 'TOP' TO IRON SIDE MAIN LEVEL ARM PIVOT
+18
+1/4 3K
+45
+ST
+1
+81"
+GREASE NIPPLE BH '2ND DOWN' TO IRON SIDE MAIN BEARING
+19
+1/4 3K
+ST
+ST
+1
+315"
+BH # 66 'REEL LUBE PILOT' TO OIL TANK 3 WAY VALVE PILOT
+20
+3/8 3K
+ST
+90
+1
+297"
+BH # 68 'AIR SUPPLY TO OIL TANK REGULATOR
+21
+1/2 3K
+45
+ST
+1
+279"
+BH # 42 'OVERIDE FORWARD' TO OVERIDE MOTOR
+22
+1/2 3K
+ST
+ST
+1
+280"
+BH # 43 'OVERIDE REVERSE' TO OUTSIDE MOTOR
+23
+1/4 3K
+90
+ST
+1
+277"
+OIL TANK 3 WAY VALVE TO OILER BH ON LEVEL ARM
+24
+1/4 3K
+ST
+ST
+1
+86"
+OIL TANK 3 WAY VALVE TO WAND
+25
+1/4 6K
+ST
+ST
+1
+162"
+DE-BOOSTER TO BH CIRCULATION PRESSURE
+HOSE ENDS
+
+===== PAGE 45 =====
+TREATING IRON COMPONENT REGISTER J 14826001
+WF 261 Iss 1
+PART NUMBER
+DESCRIPTION
+SERIAL NUMBER
+2PTE00001
+ELL UNION FIG 1502 L.R 2.00
+80820VAS15-5
+2PTE00001
+ELL UNION FIG 1502 L.R 2.00
+80820VAS15-4
+2PTE00001
+ELL UNION FIG 1502 L.R 2.00
+80820VAS15-3
+2PTT00001
+TEE UNION FIG 1502 2.00
+80809VAS17-11
+2PTT00001
+TEE UNION FIG 1502 2.00
+80809VAS17-10
+2PTV00001
+VALVE PLUG 2.00 1502
+80818VAS06-9
+2PTV00001
+VALVE PLUG 2.00 1502
+80818VAS06-6
+2PTV00001
+VALVE PLUG 2.00 1502
+80818VAS06-7
+2PTP00001
+PLUGBULL 2.00 1502
+80929VAS02-6
+2PTP00001
+PLUGBULL 2.00 1502
+80929VAS02-2
+2PTP00001
+PLUGBULL 2.00 1502
+80929VAS02-8
+2PTP00001
+PLUGBULL 2.00 1502
+80929VAS02-4
+External Plumbing Drawing 2CD420001
+Internal Plumbing Drawing 2CB420001

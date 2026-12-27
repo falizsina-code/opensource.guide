@@ -1,0 +1,2969 @@
+
+===== PAGE 1 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+ 
+3.1 
+DEFINITIONS OF TECHNICAL TERMS 
+ 
+NOTE Definitions listed relate to the context in which these terms are used in this manual.  
+A more general definition of terms is given in the “Glossary of Terms for Fluid 
+Power NFPA Recommended Standard T2.70.1”. 
+ 
+ABSOLUTE  -  A measure having as its zero point or base the complete absence of the 
+entity being measured. 
+ 
+ABSOLUTE PRESSURE  -  The pressure above zero absolute, i.e., the sum of atmospheric 
+and gage pressure.  In vacuum related work it is usually expressed in millimetres of mercury 
+(mm Hg). 
+ 
+ACCUMULATOR  -  A container in which fluid is stored under pressure as a source of 
+fluid power. 
+ 
+ACTUATOR  -  A device for converting hydraulic energy into mechanical energy.  A motor 
+or cylinder. 
+ 
+AERATION  -  Air in the hydraulic fluid.  Excessive aeration causes the fluid to appear 
+milky and components to operate erratically because of the compressibility of the air trapped 
+in the fluid. 
+ 
+AMPLIFIER  -  A device for amplifying the error signal sufficiently to cause actuation of 
+the stroke control.  Several types of servo amplifiers are used at the present time: electronic 
+(DC, AC, phase sensitive, and magnetic) and mechanical. 
+ 
+AMPLITUDE OF SOUND  -  The loudness of a sound. 
+ 
+ANNULAR AREA  -  A ring shaped area - often refers to the net effective area of the rod 
+side of a cylinder piston, i.e., the piston area minus the cross-sectional area of the rod. 
+ 
+ATMOSPHERE (ONE)  -  A pressure measure equal to 14.7 psi. 
+ 
+ATMOSPHERIC PRESSURE  -  Pressure exerted by the atmosphere at any specific 
+location.  (Sea level pressure is approximately 14.7 pounds per square inch absolute). 
+ 
+BACK CONNECTED  -  A condition where pipe connections are on normally unexposed 
+surfaces of hydraulic equipment.  (Gasket mounted units are back connected). 
+ 
+BACK PRESSURE  -  A pressure in series.  Usually refers to pressure existing on the 
+discharge side of a load.  It adds to the pressure required to move the load. 
+ 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                  Page 1 of 11 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 2 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+BAFFLE -  A device, usually a plate, installed in a reservoir to separate the pump inlet from 
+return lines. 
+ 
+BLEED-OFF  -  To divert a specific controllable portion of pump delivery directly to 
+reservoir. 
+ 
+BREATHER  -  A device which permits air to move in and out of a container or component 
+to maintain atmospheric pressure. 
+ 
+BY-PASS  -  A secondary passage for fluid flow. 
+ 
+CARTRIDGE   
+ 
+1. 
+The replaceable element of a fluid filter. 
+ 
+2. 
+The pumping unit from a vane pump composed of the rotor, ring, vanes and 
+one or both side plates. 
+ 
+CAVITATION  -  A localised gaseous condition within a liquid stream which occurs where 
+the pressure is reduced to the vapour pressure. 
+ 
+CHAMBER  -  A compartment within a hydraulic unit.  May contain elements to aid in 
+operation or control of a unit.  Examples:  spring chamber, drain chamber, etc. 
+ 
+CHARGE  (supercharge) 
+ 
+1. 
+To replenish a hydraulic system above atmospheric pressure. 
+ 
+2. 
+To fill an accumulator with fluid under pressure (see pre-charge pressure). 
+ 
+CHARGE PRESSURE  -  The pressure at which replenishing fluid is forced into the 
+hydraulic system (above atmospheric pressure). 
+ 
+CHECK VALVE  -  A valve which permits flow of fluid in one direction only. 
+ 
+CHOKE  -  A restriction, the length of which is large with respect to its cross-sectional 
+dimension. 
+ 
+CIRCUIT  -  An arrangement of components interconnected to perform a specific function 
+within a system. 
+ 
+CLOSED CENTRE VALVE  -  One in which all ports are blocked in the centre or neutral 
+position. 
+ 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                  Page 2 of 11 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 3 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+CLOSED CENTRE CIRCUIT  -  One in which flow through the system is blocked in 
+neutral and pressure is maintained at the maximum pressure control setting. 
+ 
+CLOSED LOOP  -  A system in which the output of one or more elements is compared to 
+some other signal to provide an actuating signal to control the output of the loop. 
+COMMAND SIGNAL (or input signal)  -  An external signal to which the servo must 
+respond. 
+ 
+COMPENSATOR CONTROL  -  A displacement control for variable pumps and motors 
+which alters displacement in response to pressure changes in the system as related to its 
+adjusted pressure setting. 
+ 
+COMPONENT  -  A single hydraulic unit. 
+ 
+COMPRESSIBILITY  -  The change in volume of a unit volume of a fluid when it is 
+subjected to a unit change in pressure. 
+ 
+CONTROL  -  A device used to regulate the function of a unit (see Hydraulic Control, 
+Manual Control, Mechanical Control, and Compensator Control). 
+ 
+COOLER  -  A heat exchanger used to remove heat from the hydraulic fluid. 
+ 
+COUNTERBALANCE VALVE  -  A pressure control valve which maintains back pressure 
+to prevent a load from falling. 
+ 
+CRACKING PRESSURE  -  The pressure at which a pressure actuated valve begins to pass 
+fluid. 
+ 
+CUSHION  -  A device sometimes built into the ends of a hydraulic cylinder which restricts 
+the flow of fluid at the outlet port, thereby arresting the motion of the piston rod. 
+ 
+CYLINDER  -  A device which converts fluid power into linear mechanical force and 
+motion.  It usually consists of a movable element such as a piston and piston rod, plunger 
+rod, plunger ram, operating within a cylindrical bore. 
+ 
+DEADBAND  -  The region or band of no response where an error signal will not cause a 
+corresponding actuation of the controlled variable. 
+ 
+DECOMPRESSION  -  The slow release of confined fluid to gradually reduce pressure on 
+the fluid. 
+ 
+DELIVERY  -  The volume of fluid discharged by a pump in a given time, usually 
+expressed in gallons per minute (gpm). 
+ 
+DE-VENT  -  To close the vent connection of a pressure control valve permitting the valve 
+to function at its adjusted pressure setting. 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                  Page 3 of 11 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 4 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+DIFFERENTIAL CURRENT  -  The algebraic summation of the current in the torque 
+motor; measured in MA (milliamperes). 
+   
+DIFFERENTIAL CYLINDER  -  Any cylinder in which the two opposed piston areas are 
+not equal. 
+DIRECTIONAL VALVE  -  A valve which selectively directs or prevents fluid flow to 
+desired channels. 
+ 
+DISPLACEMENT  -  The quantity of fluid which can pass through a pump, motor or 
+cylinder in a single revolution or stroke. 
+ 
+DITHER  -  A low amplitude, relatively high frequency periodic electrical signal, sometimes 
+superimposed on the servo valve input to improve system resolution.  Dither is expressed by 
+the dither frequency (Hz) and the peak-to-peak dither current amplitude (ma). 
+ 
+DOUBLE ACTING CYLINDER  -  A cylinder in which fluid force can be applied to the 
+movable element in either direction. 
+ 
+DRAIN  -  A passage in, or a line from, a hydraulic component which returns leakage fluid 
+independently to reservoir or to a vented manifold. 
+ 
+EFFICIENCY  -  The ratio of output to input.  Volumetric efficiency of a pump is the actual 
+output in gpm divided by the theoretical or design output.  The overall efficiency of a 
+hydraulic system is the output power divided by the input power.  Efficiency is usually 
+expressed as a percent. 
+ 
+ELECTRO-HYDRAULIC SERVO VALVE  -  A directional type valve which receives a 
+variable or controlled electrical signal and which controls or meters hydraulic flow. 
+ 
+ENERGY  -  The ability or capacity to do work.  Measured in units of work. 
+ 
+ENCLOSURE  -  A rectangle drawn around a graphical component or components to 
+indicate the limits of an assembly. 
+ 
+ERROR (signal)  -  The signal which is the algebraic summation of an input signal and a 
+feedback signal. 
+ 
+FEEDBACK (or feedback signal)  -  The output signal from a feedback element. 
+ 
+FEEDBACK LOOP  -  Any closed circuit consisting of one or more forward elements and 
+one or more feedback elements. 
+ 
+FILTER  -  A device whose primary function is the retention by a porous media of insoluble 
+contaminants from a fluid. 
+ 
+FLOODED  -  A condition where the pump inlet is charged by placing the reservoir oil level 
+above the pump inlet port. 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                  Page 4 of 11 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 5 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+FLOW CONTROL VALVE  -  A valve which controls the rate of oil flow. 
+ 
+FLOW RATE  -  The volume, mass, or weight of a fluid passing through any conductor per 
+unit of time. 
+ 
+FLUID 
+ 
+1. 
+A liquid or gas. 
+ 
+2. 
+A liquid that is specially compounded for use as a power-transmitting medium 
+in a hydraulic system. 
+ 
+FOLLOW VALVE  -  A control valve which ports oil to an actuator so the resulting output 
+motion is proportional to the input motion to the valve. 
+ 
+FORCE  -  Any push or pull measured in unit weight.  In hydraulics, total force is expressed 
+by the product P (force per unit area) and the area of the surface on which the pressure is 
+applied.  F = P x A. 
+ 
+FOUR-WAY VALVE  -  A directional valve having four flow paths. 
+ 
+FREQUENCY  -  The number of times an action occurs in a unit of time.  Frequency is the 
+basis of all sound.  A pump or motor’s basic frequency is equal to its speed in revolutions 
+per second multiplied by the number of pumping chambers. 
+ 
+FRONT CONNECTED  -  A condition wherein piping connections are on normally exposed 
+surfaces of hydraulic components. 
+ 
+FULL FLOW  -  In a filter, the condition where all the fluid must pass through the filter 
+element or medium. 
+ 
+GAUGE PRESSURE  -  A pressure scale which ignores atmospheric pressure.  Its zero 
+point is 14.7 psi absolute. 
+ 
+HEAD  -  The height of a column or body of fluid above a given point expressed in linear 
+unit.  Head is often used to indicate gage pressure.  Pressure is equal to the height times the 
+density of the fluid. 
+ 
+HEAT  -  The form of energy that has the capacity to create warmth or to increase the 
+temperature of a substance.  Any energy that is wasted or used to overcome friction is 
+converted to heat.  Heat is measured in calories or British Thermal Units (BTU’s).  One 
+BTU is the amount of heat required to raise the temperature of one pound of water one 
+degree Fahrenheit. 
+ 
+HEAT EXCHANGER  -  A device which transfers heat through a conducting wall from one 
+fluid to another. 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                  Page 5 of 11 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 6 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+HORSEPOWER  -  (HP)  -  The power required to lift 550 pounds one foot in one second or 
+33,000 pounds one foot in one minute.  A horsepower is equal to 746 watts or to 42.4 British 
+Thermal Units per minute. 
+ 
+HYDRAULIC BALANCE  -  A condition of equally opposed hydraulic forces acting on a 
+part in a hydraulic component. 
+ 
+HYDRAULIC CONTROL  -  A control which is actuated by hydraulically induced forces. 
+ 
+HYDRAULICS  -  Engineering science pertaining to liquid pressure and flow. 
+ 
+HYDRODYNAMICS  -  Engineering science pertaining to the energy of liquid flow and 
+pressure. 
+ 
+HYDROSTATICS  -  Engineering science pertaining to the energy of liquids at rest. 
+ 
+KINETIC ENERGY  -  Energy that a substance or body has by virtue of its mass (weight) 
+and velocity. 
+ 
+LAMINAR (FLOW)  -  A condition where the fluid particles move in continuous parallel 
+paths.  Streamline flow. 
+ 
+LEVERAGE  -  A gain in output force over input force by sacrificing the distance moved.  
+Mechanical advantage or force multiplication. 
+ 
+LIFT  -  The height a body or column of fluid is raised; for instance, from the reservoir to 
+the pump inlet.  Lift is sometimes used to express a negative pressure or vacuum.  The 
+opposite of head. 
+ 
+LINE  -  A tube, pipe or hose which acts as a conductor of hydraulic fluid. 
+ 
+LINEAR ACTUATOR  -  A device for converting hydraulic energy into linear motion - a 
+cylinder or ram. 
+ 
+MANIFOLD  -  A fluid conductor which provides multiple connection ports. 
+ 
+MANUAL CONTROL  -  A control actuated by the operator, regardless of the means of 
+actuation.  Example:  Lever or foot pedal control for directional valves. 
+ 
+MANUAL OVERRIDE  -  A means of manually actuating an automatically-controlled 
+device. 
+ 
+MAXIMUM PRESSURE VALVE  -  See relief valve. 
+ 
+MECHANICAL CONTROL  -  Any control actuated by linkages, gears, screws, cams or 
+other mechanical elements. 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                  Page 6 of 11 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 7 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+METER  -  To regulate the amount or rate of fluid flow. 
+ 
+METER-IN  -  To regulate the amount of fluid flow into an actuator or system. 
+ 
+METER-OUT  -  To regulate the flow of the discharge fluid from an actuator or system. 
+ 
+MICRON  -  One millionth of a meter or about .00004 inch. 
+ 
+MICRON RATING  -  The size of the particles a filter will remove. 
+ 
+MOTOR  -  A device which converts hydraulic fluid power into mechanical force and 
+motion.  It usually provides rotary mechanical motion. 
+ 
+OPEN CENTRE CIRCUIT  -  One in which pump delivery flows freely through the system 
+and back to the reservoir in neutral. 
+ 
+OPEN CENTRE VALVE  -  One in which all ports are interconnected and open to each 
+other in the centre or neutral position. 
+ 
+ORIFICE  -  A restriction, the length of which is small in respect to its cross-sectional 
+dimensions. 
+ 
+PASSAGE  -  A machined or cored fluid conducting path which lies within or passes 
+through a component. 
+ 
+PILOT PRESSURE  -  Auxiliary pressure used to actuate or control hydraulic components. 
+ 
+PILOT VALVE  -  An auxiliary valve used to control the operation of another valve.  The 
+controlling stage of a 2-stage valve. 
+ 
+PISTON  -  A cylindrically shaped part which fits within a cylinder and transmits or receives 
+motion by means of a connecting rod. 
+ 
+PLUNGER  -  A cylindrically shaped part which has only one diameter and is used to 
+transmit thrust.  A ram. 
+ 
+POPPET  -  That part of certain valves which prevents flow when it closes against a seat. 
+ 
+PORT  -  An internal or external terminus of a passage in a component. 
+ 
+POSITIVE DISPLACEMENT  -  A characteristic of a pump or motor which has the inlet 
+positively sealed from the outlet so that fluid cannot recirculate in the component. 
+ 
+POTENTIOMETER  -  A control element in the servo system which measures and controls 
+electrical potential. 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                  Page 7 of 11 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 8 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+POWER  -  Work per unit of time.  Measured in horsepower (hp) or watts. 
+ 
+POWER PACK  -  An integral power supply unit usually containing a pump, reservoir, 
+relief valve and directional control. 
+ 
+PRECHARGE PRESSURE  -  The pressure of compressed gas in an accumulator prior to 
+the admission of liquid. 
+ 
+PRESSURE  -  Force per unit area; usually expressed in pounds per square inch (psi). 
+ 
+PRESSURE DROP  -  The difference in pressure between any two points of a system or a 
+component. 
+ 
+PRESSURE LINE  -  The line carrying the fluid from the pump outlet to the pressurised port 
+of the actuator. 
+ 
+PRESSURE OVERRIDE  -  The difference between the cracking pressure of a valve and the 
+pressure reached when the valve is passing full flow. 
+ 
+PRESSURE PLATE  -  A side plate in a vane pump or motor cartridge on the pressure port 
+side. 
+ 
+PRESSURE REDUCING VALVE  -  A valve which limits the maximum pressure at its 
+outlet regardless of the inlet pressure. 
+ 
+PRESSURE SWITCH  -  An electric switch operated by fluid pressure. 
+ 
+PROPORTIONAL FLOW  -  In a filter, the condition where part of the flow passes through 
+the filter element in proportion to pressure drop. 
+ 
+PUMP  -  A device which converts mechanical force and motion into hydraulic fluid power. 
+ 
+RAM  -  A single-acting cylinder with a single diameter plunger rather than a piston and rod.  
+The plunger in a ram-type cylinder. 
+ 
+RECIPROCATION  -  Back-and-forth straight line motion or oscillation. 
+ 
+REGENERATIVE CIRCUIT  -  A piping arrangement for a differential type cylinder in 
+which discharge fluid from the rod end combines with pump delivery to be directed into the 
+head end. 
+ 
+RELIEF VALVE  -  A pressure operated valve which by-passes pump delivery to the 
+reservoir, limiting system pressure to a predetermined maximum value. 
+ 
+REPLENISH  -  To add fluid to maintain a full hydraulic system. 
+ 
+RESERVOIR  -  A container for storage of liquid in a fluid power system. 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                  Page 8 of 11 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 9 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+RESTRICTION  -  A reduced cross-sectional area in a line or passage which produces a 
+pressure drop. 
+ 
+RETURN LINE  -  A line used to carry exhaust fluid from the actuator back to sump. 
+ 
+REVERSING VALVE  -  A four-way directional valve used to reverse a double-acting 
+cylinder or reversible motor. 
+ 
+ROTARY ACTUATOR  -  A device for converting hydraulic energy into rotary motion - a 
+hydraulic motor. 
+ 
+SEQUENCE 
+ 
+1. 
+The order of a series of operations or movements. 
+ 
+2. 
+To divert flow to accomplish a subsequent operation or movement. 
+ 
+SEQUENCE VALVE  -  A pressure operated valve which, at its setting, diverts flow to a 
+secondary line while holding a predetermined minimum pressure in the primary line. 
+ 
+SERVO MECHANISM (servo)  -  A mechanism subjected to the action of a controlling 
+device which will operate as if it were directly actuated by the controlling device, but 
+capable of supplying power output many times that of the controlling device, this power 
+being derived from an external and independent source. 
+ 
+SERVO VALVE 
+ 
+1. 
+A valve which modulates output as a function of an input command. 
+ 
+2. 
+A follow valve. 
+ 
+SIGNAL  -  A command or indication of a desired position or velocity. 
+ 
+SINGLE ACTING CYLINDER  -  A cylinder in which hydraulic energy can produce thrust 
+or motion in only one direction.  (May be mechanical or gravity returned). 
+ 
+SLIP  -  Internal leakage of hydraulic fluid. 
+ 
+SPOOL  -  A term loosely applied to almost any moving cylindrically shaped part of a 
+hydraulic component which moves to direct flow through the component. 
+ 
+STRAINER  -  A coarse filter. 
+ 
+STREAMLINE FLOW  -  (see laminar flow). 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                  Page 9 of 11 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 10 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+STROKE   
+ 
+1. 
+The length of travel of a piston or plunger. 
+2. 
+To change the displacement of a variable displacement pump or motor. 
+ 
+SUB-PLATE  -  An auxiliary mounting for a hydraulic component providing a means of 
+connecting piping to the component. 
+ 
+SUCTION LINE  -  The hydraulic line connecting the pump inlet to the reservoir or sump. 
+ 
+SUMP  -  A reservoir. 
+ 
+SUPERCHARGE  -  (see charge). 
+ 
+SURGE  -  A transient rise of pressure or flow. 
+ 
+SWASH PLATE  -  A stationary canted plate in an axial type piston pump which causes the 
+pistons to reciprocate as the cylinder barrel rotates. 
+ 
+SYNCHRO  -  A rotary electromagnetic device generally used as an AC feedback signal 
+generator which indicates position.  It can also be used as a reference signal generator. 
+ 
+TACHOMETER  -  (AC) (DC)  -  A device which generates an AC or DC signal 
+proportional to the speed at which it is rotated and the polarity of which is dependent on the 
+direction of rotation of the rotor. 
+ 
+TANK  -  The reservoir or sump. 
+ 
+THROTTLE  -  To permit passing of a restricted flow.  May control flow rate or create a 
+deliberate pressure drop. 
+ 
+TORQUE  -  A rotary thrust.  The turning effort of a fluid motor usually expressed in inch 
+pounds. 
+ 
+TORQUE CONVERTER  -  A rotary fluid coupling that is capable of multiplying torque. 
+ 
+TORQUE MOTOR  -  A type of electromechanical transducer having rotary motion used in 
+the input stages of servo valves. 
+ 
+TRANSDUCER (or feedback transducer)  -  An element which measures the results at the 
+load and sends a signal back to the amplifier. 
+ 
+TURBULENT FLOW (TURBULENCE)  -  A condition where the fluid particles move in 
+random paths rather than in continuous parallel paths. 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                  Page 10 of 11 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 11 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                  Page 11 of 11 
+Hydraulic Powerpack J14824001 
+TURBINE  -  A rotary device that is actuated by the impact of a moving fluid against blades 
+or vanes. 
+ 
+TWO-WAY VALVE  -  A directional control valve with two flow paths. 
+ 
+UNLOAD  -  To release flow (usually directly to the reservoir), to prevent pressure being  
+imposed on the system or portion of the system. 
+ 
+UNLOADING VALVE  -  A valve which by-passes flow to tank when a set pressure is 
+maintained on its pilot port. 
+ 
+VACUUM  -  Pressure less than atmospheric pressure.  It is usually expressed in inches of 
+mercury (in. Hg) as referred to the existing atmospheric pressure. 
+ 
+VALVE  -  A device which controls fluid flow direction, pressure, or flow rate. 
+ 
+VELOCITY 
+ 
+1. 
+The speed of flow through a hydraulic line.  Expressed in feet per second (fps) 
+or inches per second (ips). 
+ 
+2. 
+The speed of a rotating component measured in revolutions per minute (rpm). 
+ 
+VENT 
+ 
+1. 
+To permit opening of a pressure control valve by opening its pilot port (vent 
+connection) to atmospheric pressure. 
+ 
+2. 
+An air breathing device on a fluid reservoir. 
+ 
+VISCOSITY  -  A measure of the internal friction or the resistance of a fluid to flow. 
+ 
+VISCOSITY INDEX  -  A measure of the viscosity-temperature characteristics of a fluid as 
+referred to that of two arbitrary reference fluids. 
+ 
+VOLUME 
+ 
+1. 
+The size of a space or chamber in cubic units. 
+ 
+2. 
+Loosely applied to the output of a pump in gallons per minute (gpm). 
+WOBBLE PLATE  -  A rotating canted plate in an axial type piston pump which pushes the 
+pistons into their bores as it “wobbles”. 
+ 
+WORK  -  Exerting a force through a definite distance.  Work is measured in units of force 
+multiplied by distance. For example, pound-foot. 
+
+===== PAGE 12 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HYDRAULIC POWER PACK 
+(Part of the CTU package) 
+SERIAL NUMBER J14824001 
+ 
+ 
+ 
+KALA NAFT 
+ 
+ASSET NUMBER – 40-32-8410248004/D02 
+ 
+VOLUME 1 – OPERATION AND MAINTENANCE 
+ 
+SECTION 4.0  
+UNIT SPECIFICATIONS- 
+
+===== PAGE 13 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+4.1 Unit Specifications 
+ 
+Specification for coiled tubing unit control cabin 
+Hydra Rig Ref: 005831 REV E 
+ 
+High pressure open loop power pack 
+ 
+The power pack is based on the high pressure open loop design. 
+Skid dimensions are approximately 2500mm  W  x 2500mm H x 3000mm L and weighs 
+8,000Kg. 
+ 
+Power package will be compatible with the control cabin as described below. 
+ 
+The power pack has a Low Pollution Detroit Series 60 (400 BHP) engine with a three pad 
+pump drive mounted directly to the flywheel housing. The engine oil filler and dipstick will 
+be of the screw type. The exhaust system will be constructed of stainless steel 
+  
+The power pack is skid mounted and has a four point lift protective frame. This frame 
+completely surrounds the power pack and is welded in place. The frame is manufactured 
+from 80mm x 80mm steel box section. 
+ 
+A stainless steel local control panel with stainless steel lift up door is mounted on the power 
+pack skid, the door lifts up to above horizontal for extra head clearance and is supported on 
+gas struts. One strut also has a mechanical lock to prevent accidental closing of the door. 
+ 
+Throttle system for engine speed control with remote or local control select. 
+Engine stop. 
+ 
+Air operated emergency engine air shutoff. 
+ 
+Oil pressure gauge, water temperature gauge, air pressure gauge, engine tachometer and 
+voltmeter. 
+ 
+Tubing reel circuit control valve and pressure gauge. 
+ 
+Levelwind circuit control valve and pressure gauge. 
+ 
+Priority circuit drain valve and pressure gauge. 
+ 
+BOP circuit drain valve and pressure gauge. 
+ 
+Auxiliary circuit control valve, pressure control valve and pressure gauge. 
+Engine shutdown system for high water temperature and loss of oil pressure built into the 
+engine management system.  
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 1 of 3 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 14 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+ 
+Air starter and air reservoir tank with 150 litres of volume to start the unit. The reservoir has 
+a drain valve, isolation valve, associated filter/regulator and pressure relief valve. 
+Ingersoll Rand air starter and air reservoir tank with 150 litres of volume to start the unit.  
+ 
+The reservoir has a drain valve, isolation valve, associated filter/regulator and pressure relief 
+valve. 
+ 
+The engine has a battery and 12 volt belt driven alternator system for powering the 
+electronic controls for the engine management system. The alternator is mounted on the 
+front of the engine and driven off the cam tower. A guard prevents accidental contact.  
+An engine driven air compressor supplies control air at 115 psi. An external air supply line 
+with a 1” npt thread and pressure bleed off is located at the side of the skid. A separate air 
+connection is provided for rig purge air. 
+ 
+A heavy duty, solder dipped radiator has been fitted and sized for 60° Celsius ambient. 
+Hydraulic cooling system is designed for 60° Celsius. 
+ 
+4 x 10 US gallon accumulators for BOP system rated at 3,000 psi are mounted on the 
+control cabin skid. Sufficient to supply the correct volume of oil plus 25% excess as per API 
+requirements. 1x 2.5 US gallon accumulator for Priority system rated at 3000 psi. All 
+accumulators are PED approved. 
+ 
+The injector drive system will be a Denison P16 hydraulic pump and a Hydra-Rig control 
+manifold. A closed loop hydraulic system can also be supplied if preferred. Customer to 
+advise. 
+ 
+An air to oil heat exchanger is mounted separate from the engine radiator with a hydraulic 
+fan. 
+ 
+Fuel tank manufactured from steel complete with screw filler and flame trap breather. 
+Capacity for 380 litres of diesel fuel. Tanks have drain and isolation valves.  The level 
+indicators on tanks are mounted so as to be protected. The fuel tank and filler are positioned 
+to allow re-fuelling from the ground. 
+ 
+A hydraulic oil reservoir with 240 gallons capacity has inlet suction strainers and accessible 
+clean out covers. The reservoir is provided with drain and isolation valves integral to the 
+filters on the suction sides and a visible level indicator mounted in-board.  The tank is fitted 
+with a temperature gauge and drain valve. 
+ 
+Drain hoses with valve and plugs are provided to ease the draining of fluids. 
+ 
+Check valves are installed between all tanks or reservoirs and filters to facilitate easy filter 
+changes. 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 2 of 3 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 15 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 3 of 3 
+Hydraulic Powerpack J14824001 
+ 
+ 
+Relief valve pilot dump controls and gauges are easily accessible for engine start up. 
+Forklift pockets on power pack skid base are provided to move skid. Fork lift pocket size is 
+350mm x 150mm external on 1500mm centres. 
+ 
+Hydraulically powered hose reel with 1.50” injector power hoses 125’ long with controls. 
+ 
+Hydraulic oil, engine oil and fuel filters will be mounted together in easy accessible areas to 
+facilitate the changing of filters. 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 16 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+ 
+4.2 
+System Outline 
+ 
+Coiled tubing is a method by which continuous small (0.75″ - 3.5″ OD) diameter pipe can be 
+run into a well to enable temporary or permanent circulation systems to be set up.   
+ 
+Below is a list of circuits that may be on a coiled tubing unit. 
+ 
+4.2.1 
+Injector Circuit – (High Pressure Open Loop) 
+ 
+a. 
+The injector circuit is effected by a P-16 open loop pressure compensated 
+pump with load sensing, the pump’s pressure is remotely controlled via its vent 
+port a the remote valve. 
+ 
+b. 
+Directional control and flow control of the injector is effected by cabin control 
+pressure which shifts the 4-way valve to the “in” or “out” hole position and 
+then controls the pressure to open or close the speed control valve through 
+lines 12 or 50. 
+ 
+c. 
+Load sensing is an automatic function which requires the pump pressure to 
+maintain a 250 psi differential between the discharge pressure and the pressure 
+at the injector motors.  This operation maximises usable horsepower by 
+reducing pressure drops and reduces the heat load. 
+ 
+d. 
+When the injector is placed in neutral, the load-sense lowers the stand-by or 
+pressure compensated pressure to 440 psi approximately. 
+ 
+e. 
+The intake of the pump is closed to the reservoir during normal operations. 
+The pump’s full volume can be passed through the heat exchanger along with 
+an excess volume of approximately 30 gpm.  The excess 30 gpm passes over a 
+low-pressure relief back to tank but assures a constant pressure – volume to the 
+pump’s intake. 
+ 
+4.2.2 
+Reel Circuit 
+ 
+A 29 gpm  @ 1800RPM pump, set by the relief valve to operate at 2500 psi, powers 
+the reel.  This pump is a constant displacement vane type.  
+ 
+4.2.3 
+Levelwind   
+ 
+The levelwind is powered by a 14 gpm @ 1800RPM vane pump controlled by a 
+relief valve to operate at 2500 psi. 
+ 
+4.2.4 
+Fan  
+ 
+The fan circuit is powered by a 14gpm @ 2000RPM and is controlled by a relief 
+valve operated at 2500psi. 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 1 of 2 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 17 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 2 of 2 
+Hydraulic Powerpack J14824001 
+ 
+4.2.5 
+Hose Connections 
+ 
+Refer to appropriate schematic and hose register in Volume 1. 
+ 
+4.2.6 
+BOP Circuit 
+ 
+The BOP circuit receives its power from the 14 gpm @ 1800RPM stage of the 
+tandem pump which, in turn, is controlled by an unloader valve set at 3000 psi.  
+Once the BOP accumulators (4 off 10 gallon) are filled and have reached the pre-set 
+pressure the unloader valve dumps the pump flow back to the reservoir. 
+ 
+4.2.7 
+Hose Reel or Auxiliary Circuit 
+ 
+A 29gpm @ 1800RPM pump supplies these circuits.  A diverter valve that allows 
+flow to one circuit at a time separates the circuit.  The pressure is limited to 2500 psi 
+by the relief valve and variable control achieved via the valve mounted in the control  
+panel. 
+ 
+4.2.8 
+Priority Circuit 
+ 
+This circuit is supplied by the last stage of the tandem pump.  This section charges a 
+2.5 gallon accumulator at a rate of 14 gmp @ 1800 RPM at 3000 psi.  Once the 
+pressure of 3000 psi is reached, the flow is dumped to the reservoir by the unloader 
+valve.   
+ 
+4.2.9 
+BOP Safety Isolation Valve 
+ 
+a. 
+A needle valve is also associated with the isolation valve.  This valve also 
+vents the accumulators, but DOES NOT isolate the accumulators from the 
+pump. 
+ 
+b. 
+Refer to the appropriate power pack hydraulic schematic for the BOP safety 
+isolation valve’s relative position in the circuit. 
+ 
+WARNING 
+ 
+BEFORE BREAKING ANY LINES IN THE CIRCUIT, REFER TO THE BOP PRESSURE GAUGE 
+LOCATED IN THE POWER PACK AND INSURE THERE IS ZERO (0) PRESSURE IN THE CIRCUIT. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 18 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+4.3 
+Hydraulic Circuit – Ref. Drawing 2CE190033 
+ 
+The hydraulic circuit power is provided by of a series of hydraulic pumps driven by the 
+Detriot Diesel 8V/92 series diesel engine via a 3 pad splitter box.  
+ 
+A. 
+Left hand segment 
+ 
+This section consists of a single outlet pump with a double outlet pump mounted on its 
+rear. 
+ 
+The three sections provide hydraulic power to the following circuits: 
+ 
+Segment 1   - 32 USGPM @ 2500 PSI @ 2100 RPM  
+ 
+ 
+Reel Circuit hydraulic pressure – see 4.2.2 
+ 
+Segment 2 – 19  USGPM @2500 PSI @ 2100 RPM 
+ 
+Levelwind override hydraulic pressure – see 4.2.3 
+ 
+Segment 3 – 15 USGPM @ 3000 PSI @ 2100 RPM 
+ 
+Priority circuit hydraulic pressure – see 4.2.8 
+ 
+B.  
+Right hand segment 
+ 
+This section consists of a single outlet pump with a double outlet pump mounted on its 
+rear. 
+ 
+The three sections provide hydraulic power to the following circuits: 
+ 
+Segment 1 – 15 USGPM Set to give 2100 RPM Fan Speed 
+ 
+Radiator Cooling Fan – see 4.2.4 
+ 
+Segment 2 – 32 USGPM @ 2500 PSI @ 2100 RPM 
+ 
+Auxiliary Pressure – see 4.2.7. 
+ 
+Segment 3 – 15 USGPM @ 3000 PSI @ 2100 RPM 
+ 
+BOP Hydraulic Pressure – see 4.2.6 
+ 
+C. 
+Central Segment  
+ 
+Main Injector Motor pressure – see 4.2.1. 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 1 of 1 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 19 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+ 
+4.4 
+Control Panel Layout  
+ 
+ 
+ 
+The control panel houses all the controls and indicators for both the hydraulic systems 8v 
+Series 92 Detroit Diesel engine and is described as follows: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1. 
+Control Panel – control panel with assembled instrumentation. 
+ 
+2. 
+Reel Pressure Gauge – a gauge showing reel drive circuit pressure. 
+ 
+3. 
+Auxiliary Pressure Gauge – a gauge showing pressure in priority circuit. 
+ 
+4. 
+Levelwind Pressure Gauge – a gauge showing pressure to the levelwind. 
+ 
+ 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 1 of 2 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 20 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 2 of 2 
+Hydraulic Powerpack J14824001 
+ 
+ 
+5. 
+Reel Valve (On / Off) – controls tubing Reel Brake. 
+ 
+6. 
+Auxiliary Pressure Valve (On / Off) – selects / control pressure in priority circuit 
+ 
+7. 
+Levelwind Valve (On / Off) – controls levelwind. 
+ 
+8. 
+Priority Pressure Gauge – a gauge showing hydraulic pressure to the priority 
+circuit 
+ 
+9. 
+Auxiliary Pressure Adjust – adjust auxiliary pump pressure. 
+ 
+10. 
+BOP Pressure Gauge – a gauge showing pressure to the BOP circuit. 
+ 
+11. 
+Priority Bleed – Drains pressure in priority circuit. 
+ 
+12. 
+Injector In-Hole Pressure Gauge – displays pre-set pressure for in hole direction. 
+ 
+13. 
+Charge Pressure Gauge – a gauge showing the charge pressure in the pump charge 
+manifold. 
+ 
+14. 
+BOP Bleed – Drain pressure in BOP circuit. 
+ 
+15. 
+Hydraulic Oil Temperature – a gauge showing the temperature of the hydraulic oil. 
+ 
+16. 
+Injector Out Hole Pressure Gauge – displays pre-set pressure for out hole 
+direction. 
+ 
+17. 
+Air Pressure Gauge – a gauge showing the pressure in the pneumatic system. 
+ 
+18. 
+In Auxiliary Out Hose Reel – Diverter valve for auxiliary supply. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 21 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HYDRAULIC POWER PACK 
+(Part of the CTU package) 
+SERIAL NUMBER J14824001 
+ 
+ 
+ 
+KALA NAFT 
+ 
+ASSET NUMBER – 40-32-8410248004/D02 
+ 
+VOLUME 1 – OPERATION AND MAINTENANCE 
+ 
+SECTION 5.0  
+UNIT OPERATION 
+
+===== PAGE 22 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+ 
+5.0 
+UNIT PREPARATION, OPERATION & SHUTDOWN 
+ 
+ 
+5.1 
+Unit Preparation For Starting Engine The First Time 
+ 
+Refer to the Detroit Diesel Operators Guide for full details which can be found in Volume 2 
+– Engine and Control Data. 
+ 
+Preparations for Starting the Engine the First Time  
+ 
+When preparing to start a new or newly overhauled engine or an engine which has been in 
+storage, perform all of the operations listed below. Failure to follow these instructions may 
+result in serious engine damage. Before a routine start (at each shift), see Daily Operations 
+in the Lubrication and Preventive Maintenance Chart  
+ 
+Cooling System  
+ 
+1. Make sure all the drain cocks in the cooling system are installed (drain cocks are 
+often removed for shipping) and are closed tightly. 
+2. Open the cooling system vents, if the engine is equipped with them.  
+3. On marine engines, loosen the water return line near the top of the turbocharger (if 
+used).  
+4. Remove the radiator or heat exchanger pressure control cap and fill with clean, soft, 
+properly inhibited water. If the engine will be exposed to freezing temperatures, fill 
+with an ethylene glycol base antifreeze solution. Refer to Coolant for Detroit Diesel 
+Engines, form 7SE 298, available from Detroit Diesel Distributors. Keep the coolant 
+level about two (2) inches below the filler neck to allow for fluid expansion. 
+5. After filling the cooling system, close the vents (if used). 
+6. On marine units, tighten the turbocharger water supply and return lines, prime the 
+raw water pump, and open any sea cocks in the raw water pump intake line. Prime 
+the raw water pump by removing the pipe plug or electrode provided in the pump 
+outlet elbow and pouring water into the pump. Replace the plug or electrode.  
+Failure to prime the raw water pump may result in damage to the pump impeller and 
+engine overheating. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 1 of 3 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 23 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+ Lubrication System  
+ 
+The lubricating oil film on the rotating parts and bearings of a new or overhauled engine, or 
+one which has been in storage may be insufficient for proper lubrication when the engine is 
+started for the first time. Insufficient lubrication at start up can cause serious damage to 
+engine components. To ensure an immediate flow of oil to all bearing surfaces at initial 
+engine start up, the engine lubrication system should be charged with a commercially 
+available pressure pre-lubricator or rocker covers should be removed and clean lubricating 
+oil should be poured over the rocker arms. The oil should be the same weight and viscosity 
+as is used in the crankcase.  
+ 
+ 
+Air Cleaner 
+ 
+If the engine is equipped with an oil bath air cleaner, make sure air cleaner oil cups are filled 
+to the proper level with clean engine oil. Do not overfill. 
+ 
+Transmission 
+ 
+Make sure the transmission case, marine gear, or torque converter supply tank are filled to 
+the proper level with fluid recommended by the gear manufacturer. 
+ 
+Fuel System 
+ 
+Fill the tank with the recommended fuel. Refer to Lubricating and Fuel Oil for Detroit 
+Diesel Engines, form 7SE270 available from Detroit Diesel Distributors. Make sure fuel 
+supply shutoff valves (if used) are open. 
+To ensure prompt starting and even running, the fuel system must be purged of air and full 
+of fuel from the supply tank to the restricted fitting at the fuel return line. Priming is 
+accomplished by connecting a manual or electric priming pump to the secondary fuel filter. 
+Authorised Detroit Diesel service outlets are properly equipped to perform this service. 
+Priming is not always necessary if the filter elements are filled with fuel when installed and 
+the manifolds in the head are not drained of fuel. 
+ 
+NOTICE: Prolonged use of the starter motor and engine fuel pump to prime the system can 
+result in damage to the starter, fuel pump, and injectors, and cause erratic running of the 
+engine due to the amount of air in the lines and filters from the supply tank to the cylinder 
+head. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 2 of 3 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 24 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 3 of 3 
+Hydraulic Powerpack J14824001 
+ 
+ 
+Engines equipped with starting devices dependent on compressed air or gas reservoirs 
+should always be primed before initial start up. Otherwise, reserve pressure can be 
+exhausted and injectors can be damaged from lack of lubrication and cooling. 
+ 
+NOTICE: Under no circumstances should a starting aid such as ether be used to run the 
+engine until the fuel system is primed. Injector damage will occur if this method is used. The 
+heat generated by the external fuel source will cause the injector tips to be damaged when 
+the fuel cools them. The plunger and bushing can be scored from running without 
+lubrication. 
+ 
+Drive Belts 
+ 
+Check drive belts to make sure they are in good condition (not cracked, torn, worn, or 
+glazed) and properly adjusted. 
+ 
+Storage Battery  
+ 
+Make sure cable connections to the battery are clean and tight. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 25 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+ 
+5.0 
+UNIT PREPARATION, OPERATION & SHUTDOWN 
+ 
+ 
+ 
+5.2   Starting  
+ 
+Before starting the engine the first time, perform the operations listed under Preparation for 
+Starting the Engine First Time. 
+ 
+Before a routine start, see Daily Operations in the Lubrication and preventive Maintenance 
+Chart. 
+ 
+If the engine has a manual or automatic shutdown system, make sure the control is set in the 
+open position before starting the engine. The blower will be seriously damaged if operated 
+with the air shutdown in the closed position. On units with dual air shutdown housings, both 
+air shutoff valves must be in the open position before starting the engine.  
+If the unit is located in a closed room, start the room ventilating fan or open the windows, as 
+weather conditions permit, so ample air is available for the engine. 
+The engine may require the use of a cold weather starting aid if the ambient temperature is 
+below 40 F ( 4 C). 
+ 
+Caution: Starting fluid used in capsules is highly flammable, toxic, and possesses sleep-
+inducing properties. 
+ 
+Initial Engine Start (Electric) 
+ 
+Start an engine equipped with an electric starting motor as follows: 
+ 
+1. Set the speed control lever at part throttle, then bring it back to the desired no-
+load speed. In addition, make sure the stop lever on the cover of mechanical 
+governors is in the run position. On hydraulic governors, make sure the stop 
+knob is pushed all the way in. 
+2. Press the starter switch firmly. 
+NOTICE: To prevent serious starting motor damage, do not press the starter 
+switch again after the engine has started. 
+3. If the engine fails to start within 30 seconds, release the starter switch and allow 
+the starting motor to cool a few minutes before trying again. If the engine fails to 
+start after four attempts, an inspection should be made to determine the cause. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 1 of 3 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 26 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+ 
+5.2 
+Initial Engine Start (Air Starter) 
+ 
+Because of the limited volume of most storage tanks and the relatively short duration of the 
+cranking cycle, it is important to make sure the engine is ready to start before activating the 
+air starter. Start an engine equipped with an air starter as follows: 
+ 
+1. Check the pressure in the air storage tank. If necessary, add air to bring the 
+pressure up to at least the recommended minimum for starting. 
+2. Press the starter button firmly and hold until the engine starts. 
+ 
+ 
+5.2.5  Running  
+ 
+Oil Pressure 
+ 
+Observe the oil pressure gauge immediately after starting the engine. If there is no oil 
+pressure indicated within 10 to 15 seconds, stop the engine and have the engine lubricating 
+oil system checked. 
+The minimum oil pressure should be at least 25 psi (172 kPa) at 1200 rpm or 30 psi (207 
+kPa) at 2100 rpm. The oil pressure at normal operating speed should be 50-70 psi  (345-483 
+kPa). 
+ 
+Warm-Up 
+ 
+Run the engine at part throttle and no load for about five (5) minutes to allow it to warm up 
+before applying a load.  
+ 
+Inspection  
+ 
+While the engine is running at operating temperature, check for coolant fuel, or lubricating 
+oil leaks. If any are found, shut down the engine immediately and have connections 
+retightened after the engine has cooled. 
+ 
+Engine Temperature  
+ 
+In general, the normal engine operating temperature is 160 -185 F (71-85 C) for off-highway 
+units, 170-195 F (77-90 C) for on-highway units, or 170-187 F  (77-86 C)  for certain Series 
+53 turbocharged industrial units. For exact operating temperature range, contact a Detroit 
+Diesel distributor. Provide him with engine model and serial number. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 2 of 3 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 27 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 3 of 3 
+Hydraulic Powerpack J14824001 
+ 
+ 
+Crankcase  
+ 
+If the engine crankcase was refilled, stop the engine after normal operating temperature has 
+been reached. Allow the oil to drain back into the crankcase for approximately twenty (20) 
+minutes, and check the oil level. Add oil, if necessary, to bring it to the proper level on the 
+dipstick. 
+Use only the heavy duty oils specified in the Lubrication and Preventive Maintenance 
+section of Volume 2. 
+ 
+Cooling System 
+ 
+The radiator or heat exchanger pressure control cap may be removed to check the coolant 
+level after the engine has cooled. 
+ 
+Caution: Do not remove the pressure control cap from the radiator or heat exchanger or 
+attempt to drain the coolant until the engine has cooled. Once the engine has cooled, use 
+extreme care when removing the cap. 
+ 
+The sudden release of pressure from a heated cooling system can result in a loss of coolant 
+and possible personal injury (scalding) from the hot liquid. 
+ 
+The coolant level should be near the top of the opening. If necessary, add clean, soft 
+inhibited water or an ethylene glycol base antifreeze solution. 
+ 
+Turbocharger 
+ 
+Make a visual inspection of the turbocharger for oil leaks (and coolant leaks on marine 
+engines) and excessive noise or vibration. Stop the engine immediately if a leak or unusual 
+vibration or noise is detected. Do not restart the engine until the cause of the concern has 
+been corrected. Authorised Detroit Diesel distributors are properly equipped to perform this 
+service. 
+ 
+Avoid Unnecessary Idling 
+ 
+During long engine operating periods, the engine coolant temperature will fall below the 
+normal operating range. The incomplete combustion of fuel in a cold engine will cause 
+crankcase dilution, formation of lacquer or gummy deposits on the valves, pistons, and 
+rings, and rapid accumulation of sludge in the engine. When prolonged engine idling is 
+necessary maintain at least 800 rpm. 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 28 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+ 
+5.0 
+UNIT PREPARATION, OPERATION & SHUTDOWN 
+ 
+Unit Preparation For Shutting down or Stopping Engine  
+ 
+Refer to the Detroit Diesel Operators Guide for full details which can be found in Volume 2 
+– Engine and Control Data. 
+ 
+5.3 
+Stopping  
+ 
+Normal Stopping  
+ 
+Release the load and decrease the engine speed. Put all shift levers in the neutral position. 
+ 
+Allow the engine to run at idle with no load for four (4) or five (5) minutes (to allow the 
+engine to cool) then move the stop lever to the stop position to shut down the engine. 
+ 
+ 
+ 
+5.3.5 Emergency Stopping 
+ 
+NOTICE: Never use the emergency shutdown system, except in an emergency. Use of the 
+emergency shutdown can cause oil to be sucked past the oil seals and into the blower 
+housing. 
+ 
+To stop an engine equipped with the spring-loaded, one screw design injector control tube, 
+pull the governor stop lever to the stop position. This control cuts off the fuel to the engine. 
+Do not try to restart again until the cause of the malfunction has been corrected. 
+ 
+The air shutoff valve, located on the blower air inlet housing, must be reset by hand and the 
+‘emergency stop’ knob pushed in before the engine is ready to start again. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 1 of 1 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 29 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HYDRAULIC POWER PACK 
+(Part of the CTU package) 
+SERIAL NUMBER J14824001 
+ 
+ 
+ 
+KALA NAFT 
+ 
+ASSET NUMBER – 40-32-8410248004/D02 
+ 
+VOLUME 1 – OPERATION AND MAINTENANCE 
+ 
+SECTION 6.0  
+MAINTENANCE & TROUBLESHOOTING 
+
+===== PAGE 30 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+ 
+NOTE: 
+ 
+REFER TO THE SERVICE MANUAL OF THE DIESEL ENGINE FOR ALL 
+MAINTENANCE AND TROUBLESHOOTING ON THIS UNIT.   
+ 
+6.1 
+Introduction 
+       
+This section contains Inspection, Maintenance, Cleaning, and Troubleshooting.  Only 
+qualified personnel should be authorised to perform maintenance on this system.  
+ 
+6.1.1 Inspection 
+ 
+ 
+Periodic inspection should be performed as presented in maintenance – see 4.4.3.  Operator 
+and maintenance personnel must be aware of any discrepancies and these shall be corrected 
+before the system is put into operation.  During these inspections, check the following: 
+ 
+a. 
+CLEANLINESS.  Inspect all components for cleanliness.  Remove all forms of foreign 
+material and contaminants from equipment.  Special attention should be given to couplings 
+to ensure that no contamination or foreign materials can enter the nitrogen system. 
+ 
+b. 
+CORROSION.  Inspect entire system for any forms of corrosion.  Clean and inspect 
+corrosion area.  Repair as required.  Take preventative measures to inhibit future corrosion. 
+ 
+c. 
+WELDMENTS.  Inspect all welded parts for evidence of cracked or broken welds.  
+Determine cause and take measures to prevent future failures.  Repair as required. 
+ 
+d. 
+GLASS.  Inspect all glass components for cracks or breaks.  Rework and repair as required. 
+ 
+e. 
+VALVES.  Check all valves for general condition, missing parts, and signs of leakage.  
+Operations of the system inspect valves for ease of operation and positive seating.  Note 
+problem areas and make repairs as soon as conditions permit. 
+ 
+f. 
+LEAKAGE.  Inspect all fittings and tubing for looseness and signs of leakage.  Repair as 
+required 
+ 
+g. 
+HOSES.  Inspect hoses for excessive wear.  Inspect fitting for wear or physical damage.  
+Remove and repair as required 
+  
+h. 
+ATTACHING HARDWARE.  Inspect entire system for loose or missing hardware  
+(E.g. nuts, bolts, etc.) Repair and re-torque as required. 
+ 
+ 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 1 of 1 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 31 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+ 
+ 
+NOTE: 
+ 
+REFER TO THE SERVICE MANUAL OF THE DIESEL ENGINE FOR ALL 
+MAINTENANCE AND TROUBLESHOOTING ON THIS UNIT.   
+ 
+6.2 
+Maintenance – excluding Pyroban system 
+ 
+The following schedules are guidelines only.  The frequency of any particular maintenance 
+or service is dependent on the operational conditions, environment, and age or condition of 
+the system. 
+Refer to Operation and Maintenance Manual 8V / 92 Petroleum engine for full details of 
+maintenance and schedule. 
+Below is a summary of the Maintenance requirements & Frequency. 
+ 
+6.2.1 Maintenance Interval Schedule 
+ 
+Ensure that all safety information, warnings and instructions are read and understood before 
+any operation or any maintenance procedures are performed. 
+ 
+The user is responsible for the performance of maintenance, including all adjustments, the 
+use of the proper lubricants, fluids, filters, and the replacement of components due to normal 
+wear and aging. Failure to adhere to proper maintenance intervals and procedures may result 
+in diminished performance of the product and/or accelerated wear of components. 
+ 
+Use mileage, fuel consumption, service hours, or calendar time, WHICH EVER OCCURS 
+FIRST, in order to determine the maintenance intervals. Products that operate in severe 
+operating conditions may require more frequent maintenance. 
+ 
+Note: Before each consecutive interval is performed, all maintenance from the previous 
+interval must be performed. 
+ 
+When required 
+ 
+Battery or Battery Cable – Disconnect 
+Engine Air Cleaner Element (Dual Element) – Clean/Replace 
+Engine Air Cleaner Element (Single Element) – Clean/Replace 
+Engine Storage Procedure – Check 
+Fuel System – Prime 
+Severe Service Application – Check 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 1 of 2 
+Hydraulic Powerpack J14824001 
+
+===== PAGE 32 =====
+ 
+ 
+OP 738 Iss. 001 
+ 
+Kalanaft Hydraulic Powerpack 
+ 
+Operation & Maintenance Manual Volume 1 
+ 
+ 
+Kalanaft Asset No. 40-32-8410248004/D02                                                                     Page 2 of 2 
+Hydraulic Powerpack J14824001 
+6.2.2 Maintenance Interval Schedule Table 
+ 
+MAINTENANCE TIME INTERVALS  
+HRS OF OPERATION 
+  
+DAILY
+8 
+50
+100
+150
+200 300 500 700
+1,000
+2,000
+1. Lubricator Oil 
+X 
+  
+  
+  
+X 
+  
+  
+  
+  
+  
+  
+2. Fuel & Fuel Tank  
+X 
+  
+  
+  
+  
+  
+  
+X 
+X 
+  
+  
+3. Fuel Lines & Flexible Hoses 
+X 
+  
+  
+  
+  
+  
+  
+X 
+  
+X 
+  
+4. Cooling System  
+X 
+  
+  
+  
+  
+  
+  
+  
+X 
+X 
+  
+5. Turbocharger 
+X 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+6. Battery 
+  
+  
+  
+X 
+  
+  
+  
+  
+  
+  
+  
+7. Tachometer Drive 
+  
+  
+  
+X 
+  
+  
+  
+  
+  
+  
+  
+8. Air Cleaners 
+  
+X 
+  
+  
+  
+  
+  
+X 
+  
+  
+  
+9. Drive Belts  
+  
+X 
+  
+  
+  
+X 
+  
+  
+  
+  
+  
+10. Air Compressor 
+  
+  
+  
+  
+X 
+  
+  
+  
+X 
+  
+  
+11. Throttle & Clutch Controls 
+  
+  
+  
+  
+  
+X 
+  
+  
+  
+  
+  
+12. Lubricating Oil Filter 
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+X 
+  
+13. Fuel Strainer & Filter 
+  
+  
+  
+  
+  
+  
+X 
+  
+  
+  
+  
+14. Coolant Filter & Water 
+Pump 
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+  
+  
+15. Air System 
+  
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+  
+16. Exhaust System 
+  
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+  
+17. Air Box Drain Tube 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+18. Emergency Shutdown  
+  
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+  
+19. Radiator 
+  
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+  
+20. Sutter Operation  
+  
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+  
+21. Oil Pressure  
+  
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+  
+22. Overspeed Governor  
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+  
+  
+23. Throttle Delay  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+24. Battery-charging Alternator 
+  
+  
+  
+  
+  
+X 
+  
+  
+  
+  
+  
+25. Engine & Transmission 
+Mounts 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+X 
+26. Crankcase Pressure 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+X 
+27. Air Box Check Valves  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+28. Fan Hub 
+  
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+  
+29. Thermostats & Seals 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+30. Blower Screen 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+31. Crankcase Breather 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+32. Engine Tune-Up 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+33. Heat Exchanger Electrodes 
+  
+  
+  
+  
+  
+  
+  
+X 
+  
+X 
+  
+34. Raw Water Pump 
+X 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+ 
+
+===== PAGE 33 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HYDRAULIC POWER PACK 
+(Part of the CTU package) 
+SERIAL NUMBER J14824001 
+ 
+ 
+ 
+KALA NAFT 
+ASSET NUMBER – 40-32-8410248004/D02 
+ 
+VOLUME 1 – OPERATION AND MAINTENANCE 
+ 
+SECTION 7.0 DRAWINGS AND SCHEMATICS- 
+
+===== PAGE 34 =====
+
+===== PAGE 35 =====
+
+===== PAGE 36 =====
+
+===== PAGE 37 =====
+
+===== PAGE 38 =====
+
+===== PAGE 39 =====
+
+===== PAGE 40 =====
+
+===== PAGE 41 =====
+
+===== PAGE 42 =====
+
+===== PAGE 43 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HYDRAULIC POWER PACK 
+ 
+SERIAL NUMBER J14824001 
+ 
+ 
+ 
+KALA NAFT 
+ 
+ASSET NUMBER – 40-32-8410248004/D02 
+ 
+VOLUME 1 – OPERATION AND MAINTENANCE 
+ 
+SECTION 8.0  
+HOSE REGISTER 
+
+===== PAGE 44 =====
+HOSE REGISTER J14824001
+ITEM
+HOSE TYPE/ SIZE
+QTY
+LENGTH
+HOSE ROUTING DESCRIPTION FROM -TO
+POSITION
+1
+24G5K 1½"
+90
+90
+1
+91
+High pressure hose P16 to Phoenix
+12+12
+2
+32G1 2"
+ST
+ST
+1
+68
+Return manifold tank to Fulflo on P16 manifold
+3
+32G1 2"
+90
+ST
+1
+31
+Phoenix T1 manifold to 'IN' port on return filter 
+4
+32G1 2"
+90
+ST
+1
+41
+Fulflo on P16 manifold to upper 'T' on return fulflo
+5
+32G1 2"
+ST
+ST
+1
+73
+Return fulflo 'T' to oil thermostat port '1'
+6
+32G1 2"
+90
+ST
+1
+70
+Return manifold check valve 'T' to oil thermostat port '2' 
+7
+24G1H 1½"
+ST
+ST
+1
+59
+Return manifold check valve 'T' to lower oil cooler (Lower Part)
+8
+24G1H 1½"
+ST
+ST
+1
+104
+Return manifold check valve 'T' to upper oil cooler (Lower Part)
+9
+24G1H 1½"
+ST
+ST
+1
+131
+Oil thermostat port '3' 'T' to upper oil cooler (Upper Part)
+10
+24G1H 1½"
+ST
+ST
+1
+79
+Oil thermostat port '3' 'T' to lower oil cooler 
+11
+20G1H 1¼"
+90
+90
+1
+19
+Lub filter to Starter motor 
+12+3
+12
+20G1H 1¼"
+45
+ST
+1
+172
+Air Receiver to lub filter 
+13
+1" 3K
+90
+ST
+1
+200
+Air Receiver to rig air 
+14
+1" 3K
+ST
+45
+1
+103
+( Injector case drain ) Bulkhead 3 to top hyd tank 
+15
+20G1H 1¼"
+ST
+45
+1
+52
+( P16 case drain ) top of hyd tank 
+16
+1" 3K
+ST
+45
+1
+69
+( Aux return ) Bulkhead 81 to fulflo on return manifold on tank
+17
+1" 3K 
+ST
+90
+1
+51
+( Pri return ) to hyd tank manifold
+18
+1" 3K 
+ST
+ST
+1
+73
+( Aux return ) to hyd tank manifold fulflo
+19
+1" 3K 
+90
+90
+1
+65
+( BOP RV return ) to hyd tank manifold 
+12+2
+20
+1" 3K 
+45
+ST
+1
+67
+( LW RV return ) to hyd tank manifold 
+21
+1" 3K 
+45
+45
+1
+68
+BH '38' to hyd tank manifold main return
+12+9
+22
+½" 3K
+ST
+90
+1
+143
+Dryer to check valve (compressor)
+23
+½" 3K
+ST
+90
+1
+181
+Dryer to air receiver 
+24
+¼" 3K
+ST
+90
+1
+154
+Governor compressor to dryer
+25
+¼" 3K
+ST
+ST
+1
+277
+Governor compressor to air receiver
+26
+½" 3K
+ST
+ST
+1
+194
+Air receiver to regulator filter air 
+27
+1" 3k
+ST
+ST
+1
+26
+Fan RV return to check valve
+28
+¾" 3K 
+ST
+45
+1
+31
+Reel RV pressure to bulkhead
+12+12
+HOSE ENDS
+
+===== PAGE 45 =====
+HOSE REGISTER J14824001
+ITEM
+HOSE TYPE/ SIZE
+QTY
+LENGTH
+HOSE ROUTING DESCRIPTION FROM -TO
+POSITION
+HOSE ENDS
+29
+1" 3k 
+ST
+90
+1
+68
+Fan RV return to hyd tank manifold 
+30
+¾" 3K 
+45
+ST
+1
+43
+LW pressure to bulkhead 37
+31
+¾" 3K 
+ST
+90
+1
+78
+Priority to rego valve
+32
+¾" 3K 
+ST
+90
+1
+118
+Rego valve to tank-priority
+33
+¾" 3K 
+ST
+90
+1
+107
+Rego valve to tank-BOP
+34
+¾" 3K 
+ST
+90
+1
+60
+BOP to rego valve
+35
+3/8" 6G6K
+90
+ST
+1
+64
+Load sense to P16
+36
+¾" 3K 
+ST
+ST
+1
+237
+Bottom fan to fan return 
+37
+¾" 3K 
+ST
+ST
+1
+287
+Top fan to fan return 
+38
+¾" 3K 
+ST
+ST
+1
+158
+Fan RV pressure to Bottom fan 
+39
+¾" 3K 
+ST
+ST
+1
+203
+Fan RV pressure to top fan 
+40
+½" 3k 
+90
+90
+1
+46½
+Fan case drain link pipe
+12+12
+41
+½" 3k 
+90
+ST
+1
+243
+Fan case drain to tank 
+42
+¾" 3K 
+90
+L90
+1
+51
+Aux press to push me / pull me valve
+12+12
+43
+¼" 6K
+ST
+90
+1
+37
+System press (port PG) at phoenix to gauge 
+44
+¼" 3K
+ST
+90
+1
+66
+BOP press to gauge
+45
+¼" 3K
+ST
+90
+1
+98
+Level wind RV to level wind whitey valve
+46
+¼" 3K
+ST
+90
+1
+82
+Priority press to gauge
+47
+¼" 3K
+90
+90
+1
+91
+Reel RV to reel whitey valve
+12+6
+48
+½" 3k 
+ST
+90
+1
+97
+Panel return manifold to bottom of hyd tank 
+49
+1" 3K
+ST
+90
+1
+53
+Reel return from pump to 'T2' manifold on phoenix
+50
+¾" 3K 
+ST
+45
+1
+93½
+Panel aux 'push/pull' to bulkhead 80 (aux pressure)
+51
+¾" 3K 
+ST
+45
+1
+63
+Phoenix 'T2' manifold to bulkhead 80  (reel return)
+52
+½" 3k 
+90
+45
+1
+29
+Bulkhead 6 to priority RV 'T'
+12+6
+53
+½" 3k 
+45
+ST
+1
+47
+Bulkhead 36 to BOP RV 'T'
+54
+½" 3k 
+ST
+ST
+1
+81
+Priority acc bottle to priority RV 'T'
+55
+½" 3k 
+45
+ST
+1
+83
+Bulkhead to air regulator 
+56
+½" 3k 
+45
+ST
+1
+149
+Bulkhead 85 to top of hyd tank (red case drain) 
+
+===== PAGE 46 =====
+HOSE REGISTER J14824001
+ITEM
+HOSE TYPE/ SIZE
+QTY
+LENGTH
+HOSE ROUTING DESCRIPTION FROM -TO
+POSITION
+HOSE ENDS
+57
+3/8" 3K
+90
+ST
+1
+78
+Bulkhead 15 to return manifold at hyd tank ( hose reel return)
+58
+3/8" 3K
+45
+ST
+1
+90
+Bulkhead 4 to panel aux 'push/pull' (hose reel pressure)
+59
+3/8" 3K
+45
+ST
+1
+102
+Bulkhead 50 to phoenix port 'PA' ( Injector Reverse )
+60
+3/8" 3K
+45
+ST
+1
+105
+Bulkhead 12 to phoenix port 'PB' ( Injector forward )
+61
+¾" 3K 
+NPT
+ST
+1
+63
+Coolant drain 
+62
+¾" 3K 
+NPTST
+ST
+1
+82
+Engine oil drain 
+63
+¾" 3K 
+NPT
+ST
+1
+70
+Splitter box drain 
+64
+¼" 3K
+45
+ST
+1
+43
+Bulkhead 44 to reel RVT ( Reel tension control )
+65
+¼" 3K
+45
+ST
+1
+64
+Bulkhead 75 to P16 ( charge pressure )
+66
+¼" 6K
+45
+ST
+1
+74
+Bulkhead 23 to P16 ( Injector pressure adjust )
+67
+¼" 3K
+90
+ST
+3
+8
+Panel whitey valve to gauge ( L.W, aux, reel ) 
+68
+¼" 3K
+ST
+90
+1
+80
+Aux RV to aux adjust ( R1E Valve ) in panel 
+69
+¼" 3K
+ST
+90
+1
+44
+Reel whitey valve in panel to panel return manifold
+70
+¼" 3K
+ST
+90
+1
+12
+Starter motor to solenoid
+71
+¼" 3K
+ST
+90
+1
+41½
+Aux whitey valve in panel to panel return manifold
+72
+¼" 3K
+ST
+ST
+1
+42½
+L.W whitey valve in panel to panel retun manifold
+73
+¼" 3K
+ST
+ST
+1
+18
+Aux whitey valve in panel to aux adjust ( R1E valve )
+74
+3/8" 3K
+ST
+90
+1
+40½
+Aux adjust ( R1E valve ) to panel return manifold 
+75
+¼" 3K
+ST
+90
+1
+83
+P16 to panel guage ( charge pressure ) 
+76
+FC234  
+ST
+ST
+1
+150
+Fuel tank to primary fuel filter on engine (fuel in) 
+77
+FC235
+ST
+90
+1
+116
+Fuel tank to union reel of engine ( fuel return ) 
+78
+¼" 3K
+ST
+45
+1
+67
+Engine thermostat housing to top of radiator 
+79
+¼" 3K
+ST
+ST
+1
+47
+valve (port '2') behind elec panel to air intake shut/stop flap
+80
+¼" 3K
+ST
+90
+1
+73
+Elec panel to starter motor
+81
+¼" 3K
+ST
+ST
+1
+35
+Elec panel to ( port '3' ) valve behind panel
+82
+¼" 3K
+ST
+ST
+1
+31
+elec panel to 'T' on sair regulator
+83
+¼" 3K
+ST
+90
+1
+12
+3/2 valve to 3/2 solenoid behind panel
+84
+¼" 3K
+ST
+ST
+1
+16
+3/2 solenoid to regulator air
+
+===== PAGE 47 =====
+HOSE REGISTER J14824001
+ITEM
+HOSE TYPE/ SIZE
+QTY
+LENGTH
+HOSE ROUTING DESCRIPTION FROM -TO
+POSITION
+HOSE ENDS
+85
+¼" 3K
+ST
+90
+1
+51
+Air regulator T on inlet to guage in panel
+
+===== PAGE 48 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HYDRAULIC POWER PACK 
+(Part of the CTU package) 
+SERIAL NUMBER J14824001 
+ 
+ 
+ 
+KALA NAFT 
+ 
+ASSET NUMBER – 40-32-8410248004/D02 
+ 
+VOLUME 1 – OPERATION AND MAINTENANCE 
+ 
+SECTION 9.0 PARTS IDENTIFICATION 

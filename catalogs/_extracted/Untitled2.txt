@@ -1,0 +1,9959 @@
+
+===== PAGE 1 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 5 - 
+Installation Using Murphy External Float Chamber 
+1. Install the Murphy float chamber 15051098 or 
+15051168 on the outside wall of the pressure vessel 
+using 1” NPT piping or use the mounting surface 
+with a bracket. Position the 2” NPT threaded 
+connection at the height where you want the level 
+switch to operate. The 2” NPT threaded connection 
+must be positioned away from the tank wall. 
+2. A tee and bleed valve are typically installed at the 
+bottom of the lower 1 inch pipe riser to allow draining 
+of the float chamber for servicing or replacement.  
+NOTE: A typical installation with blocking 
+and bleed valves is shown at right. 
+3. Install the LS200 or LS200N/NDVO/NDVOR in the 
+2” NPT connection of the float chamber. BE SURE 
+float travel is not restricted and that the float is tight 
+onto the float shaft. 
+4. To complete installation and wiring, follow the instructions for mounting directly into 
+wall of the vessel and for wiring. 
+Installation and Adjustment for Pneumatic Models  
+1. All pneumatic models operate on the vent 
+principle.  
+The pneumatic signal source must be 
+clean and dry “Instrument Quality” air or 
+natural gas.  
+The input pneumatic signal must be 
+regulated between 30 and 70 psi (207-483 
+kPa) [2 -4.83 bar].  If produced gas is used 
+as the signal source, it should be taken after 
+gas passes through the final scrubber.  A 
+suitable filter must be positioned before the 
+LS200NDVO to prevent liquids and/or 
+particulates from entering the dump valve 
+operator.  
+NOTE: Check filter periodically for wear and tear and elements that 
+hamper the flow of the pneumatic signal. 
+2. All pressure connections must be tight and maintained tight so as not to leak air/gas. 
+
+===== PAGE 2 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 6 - 
+3. Valve seat adjustment can be made if air/gas begins to leak. Care should be taken 
+when adjusting as only slight movement is necessary to stop the leakage; excessive 
+force will bind the seating mechanism. See the instruction below for adjustment. 
+ 
+CAUTION:  Avoid excessive Teflon tape which may inhibit proper 
+operation. 
+ 
+Trip Cam Operating Lever Orientation 
+The LS200 series level switches are shipped with the trip cam orientation set for normal 
+operation, or vent on rising level.  If the application requires a vent on falling level, the trip cam 
+operating lever can be moved to the alternate position as indicated in the diagram below.  
+Gently depress the cam and rotate to the other lever position. Make sure the cam returns to 
+the full height position with the cam lever resting fully in the grove. 
+ 
+
+===== PAGE 3 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 7 - 
+Replacing and Installing the DVO Assembly 
+NOTE:  When replacing/installing the DVO assembly, tubing and fitting 
+modifications may be required.  We suggest removing the 
+LS200NDVO/DVOR from the vessel.  Relieve pressure from the vessel or 
+use block valves before removing the LS200NDVO/DVOR. 
+Models LS200NDVO & LS200NDVOR 
+NOTE:  Clean, dry instrument-quality gas should be used.  Use and 
+regular maintenance of filters will improve service life and reliability. 
+Tools Needed 
+• Strap or pipe wrench 
+• 9/16” Hex wrench 
+• Tubing cutters and benders 
+ 
+CAUTION:  LS200 series parts are not interchangeable with the L1200 
+Series. 
+ 
+ 
+
+===== PAGE 4 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 8 - 
+Instructions 
+1. Block off and bleed the instrument gas pressure supply to the LS200NDVO/DVOR. 
+2. Remove the tubing between the LS200NDVO/DVOR and the scrubber dump valve, 
+and remove the supply gas tubing (regulator [-R-] if used). 
+3. Remove the LS200NDVO/DVOR from the vessel (optional). 
+4. If the LS200NDVO/DVOR was removed from the vessel, mount it in a suitable vise on 
+a work bench (if possible). 
+5. Using the proper tools, disconnect the Inlet, Outlet, and Exhaust fittings from the existing 
+DVO.  See Figure 1.  You will re-connect these to the new DVO in a later step. 
+NOTE:  The following steps must be done with the DVO in the upright position (on top of the 
+LS200NDVO). 
+6. Remove the LS200NDVO/DVOR cover.  The use of a strap wrench or a pipe wrench 
+may be needed. 
+7. With a 9/16” hex wrench, loosen the hex head bolt on top of the DVO and remove the 
+existing DVO from the body. 
+8. Ensure that the adjustable orifice is fully raised up so that the actuator arm is not bent 
+when inserted into the body.  See Figure 2. 
+9. Insert the new DVO onto the body.  The DVO manual valve operator must face away 
+from the vessel.  See Figure 3. 
+Figure 1 - DVO 
+Figure 2 – Adjustable Orifice 
+
+===== PAGE 5 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 9 - 
+ 
+CAUTION:  Ensure that the actuator arm is not bent during reassembly. 
+ 
+ 
+14. Connect to the inlet, outlet, and exhaust fittings according to installation drawings. 
+10. With the DVO aligned over the hex on the LS200NDVO body, tighten the valve using 
+the 9/16” hex wrench.  You may need to hold the DVO while tightening to keep it from 
+rotating.  
+11. The pneumatic input signal should be regulated between 30 and 70 psi for proper 
+setting of the adjustable orifice.  With the float in the down position adjust the 
+adjustable orifice down until it touches the seat.  See Figure 4. 
+ 
+If the DVO is still leaking make slight adjustments (1/32 turn).  Excessive adjustments 
+will lock up mechanisms.  After adjusting make sure float moves freely up and down. 
+12. Replace the LS200NDVO/DVOR cover. 
+13. Using the appropriate tools re-install the inlet, outlet, and exhaust fittings to the new 
+DVO.  
+NOTE:  Thread sealant is recommended although care should be used to 
+not allow excess to enter valve. 
+ 
+Figure 3 – DVO manual valve operator 
+ 
+Figure 4 – Orifice Adjustment with float in 
+down position 
+
+===== PAGE 6 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 10 - 
+Electrical 
+ 
+Replacement Parts 
+CAUTION:  LS200 Series parts are not interchangeable with other 
+Murphy liquid level products.  Damage caused by the above 
+mentioned is not covered by our Limited Warranty. 
+ 
+Order by part number designation. 
+LS200 
+15000479:  Stainless Steel float for LS200 (not interchangeable with L1200) 
+15000124:  SPDT snap switch assembly 
+15010268:  LS200 counter balance assembly 
+15000478:  Float shaft extension (not interchangeable with L1200) 
+LS200N 
+15000479:  Stainless steel float for LS200N (not interchangeable with L1200) 
+15051133:  Valve stem 
+LS200NDVO and LS200NDVOR 
+55050621:  Regulator only 
+05706499:  20BPG-D-75 Pressure MURPHYGAGE® 
+                   0-75 psi (517 kPa) [5.17 bar] 
+15010267:  Assembly (LS200N DVO Assembly) 
+
+===== PAGE 7 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 11 - 
+L1100 
+15000893:  BUOYGLAS™ float 
+15000937:  Stainless steel float 
+15000124:  SPDT snaps switch assembly 
+15000892:  Float shaft extension 
+ 
+Accessories 
+15050375:  Weld Collar 
+ 
+Operating Pressure:  2000 psi (13.8 MPa) [138 bar]. 
+Operating Temperature:  400°F (204°C). 
+ 
+55050617:  DVU150/DVU175 Adapter Bushing 
+Order by part number designation 
+ 
+
+===== PAGE 8 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 12 - 
+15051098:  External Float Chamber 
+ 
+Operating pressure:  2000 psi (13.8 MPa) [138 bar] 
+Operating temperature:  400°F (204°C). 
+15051168:  Series 100 External Float Chamber 
+ 
+Operating pressure:  2000 psi (13.8 MPa) [138 bar] 
+Operating temperature:  400°F (204°C). 
+ 
+
+===== PAGE 9 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 13 - 
+15000478:  Float Shaft Extension for the LS200 
+ 
+CAUTION:  For use on LS200 only.  Not interchangeable with L1200 
+parts. 
+ 
+15000892:  Float Shaft Extension for the L1100 
+ 
+
+===== PAGE 10 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 14 - 
+The Murphy Gas Compressor Scrubber Level System (SLS) 
+ 
+ 
+
+===== PAGE 11 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 15 - 
+Specifications 
+All Models 
+• Body:  Nickel plated steel; optional 316 stainless steel (meets NACE standard MR-01-75 for direct exposure to H2S service) 
+• Float:  304 stainless steel to operate in 0.5 specific gravity or heavier fluids  
+• Pressure rating:  2000 psig (13.8 MPa) [138 bar] (LS200 models only) 
+• O-ring:  Viton 
+LS200 
+• Process connection:  2” NPT 
+• Temperature rating:  -20 to 300°F (-29 to 149°C) 
+• Electrical:  SPDT std. (see “Electrical” section for configuration/rating. 
+• Wiring:  18 AWG x 36 in. (1.0 mm
+2
+ x 916 mm) 
+LS200NDVOR 
+• Process connection:  2” NPT 
+• DVO valve:  3 way N.C. w/manual operator, all connections 1/8” NPT (minimum 30 psig required) 
+• Filter/pressure regulator set: 
+• Regulator:  0 to 75 psig (0 to 517 kPa) [0 to 5.17 bar] range 
+• Maximum input pressure:  300 psig (2.07 MPa) [20.7 bar] 
+LS200NDVO 
+• Process connection:  2” NPT 
+• DVO valve:  3 way N.C. w/manual operator; all connections 1/8” NPT 
+LS200 N 
+• Process connection:  2” NPT 
+• Vent valve:  2 way N.C. snap action w/ 1/16in. (2mm) orifice and Viton seat; Inlet:  1/8” NPT; outlet 3/8” NPT 
+L1100 
+• Process connection:  1-1/2” NPT 
+• Pressure rating:  1500 psig (10.3 MPa) [103.2 bar] 
+• Float:  BUOYGLAS™ operates to 0.5 specific gravity; 
+Optional stainless steel to operate in 0.65 specific gravity 
+• Electrical:  SPDT switch 
+Approximate Shipping Weights and Dimensions 
+All models:  6 lb. 10 oz. (3 kg); 
+ 14 x 5 x 3-1/2 in. (356 x 127 x 89 mm) 
+ 
+
+===== PAGE 12 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 16 - 
+
+===== PAGE 13 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 17 - 
+
+===== PAGE 14 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 18 - 
+ 
+
+===== PAGE 15 =====
+Section 15 
+ 
+00-02-0614 
+04-26-06 
+- 19 - 
+MURPHY, the Murphy logo, and Liquid level Switches (LS) are registered and/or common law trademarks of 
+Murphy Industries, Inc.  This document, including textual matter and illustrations, is copyright protected by Murphy 
+Industries, Inc., with all rights reserved. (c) 2005 Murphy Industries, Inc.  Other third party product or trade names 
+referenced herein are the property of their respective owners and are used for identification purposes only. 
+
+===== PAGE 16 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 17 =====
+Broadland Radiators & Heat Exchangers Ltd. 
+Radiator & Heat Exchanger, Design, Manufacture & Repair. (ISO 9002 Registered) 
+ 
+Burton Road,   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Telephone No. +44 (0)1603 413050  
+St. Faiths Industrial Estate,   
+ 
+ 
+ 
+ 
+ 
+Fax. Number  +44 (0) 1603 413066 
+Norwich, Norfolk, NR6 6AT.  United Kingdom. 
+         www.broadlandradiators.co.uk `E-mail`sales@broadlandradiators.co.uk  
+ 
+Diesel Engine Cooling System Operation & Maintenance. 
+ 
+Diesel engine cooling systems generally perform better when the correct coolant mixture is used.  
+Antifreeze / corrosion inhibitor should be used year-round, to protect against damage from frost and corrosion 
+and to create a stable environment for seals and hoses. 
+Use only engine manufacturers recommended antifreeze/corrosion inhibitor solution. 
+ 
+A cooling system properly maintained and protected by good quality antifreeze / coolant inhibitor, can be 
+operated for up to two years, after which time, the system should be drained and re-filled with correct mixture, in 
+accordance with the engine manufacturers recommendations. 
+ 
+Failure to use and maintain coolant and inhibitor mixture at sufficient concentration levels can result in damage 
+to the cooling system and related components. Conversely, over concentration of antifreeze and/or inhibitor can 
+result in engine overheat, additive drop-out, or both. Always maintain concentrations at engine manufacturers 
+recommended levels, for the operating climatic conditions. 
+ 
+Recommendations.
+• Check coolant levels daily. 
+• Do not over fill system. 
+• Cooling system must be pressurised to prevent localised boiling of the coolant. 
+• Do not mix different based inhibitor packages. 
+• Check system regularly for leaks, paying special attention to condition of hoses and clamps. 
+• Keep radiator clear of dust/debris and ensure any engine oil leaks are rectified immediately, as oil build 
+up on the radiator core will trap dust and aggressive elements, which can cause over-heating and may 
+eventually corrode both the tubes and fins and cause leaks. 
+• Filler caps and necks should be inspected regularly for damage. If the rubber seal on the cap is damaged 
+or missing, the cap should be replaced immediately. 
+ 
+Oil coolers. 
+ 
+Oil coolers should be checked regularly for leaks and repaired / replaced as necessary.  
+ 
+An un-repaired leak will allow oil to contaminate the radiator and potentially cause overheating or leaks in the 
+engine cooling system. 
+ 
+Broadland Radiators patented ‘HPS’ coolers can be repaired quickly and easily, usually without removing the oil 
+cooler from the machine. Although it is recommended that a Broadland operative is used to repair / replace tubes, 
+this is not always practical. Seals should only be re-used if replacements are not readily available on site. 
+ 
+See instruction sheet T004 for further information.
+
+===== PAGE 18 =====
+ 
+
+===== PAGE 19 =====
+
+===== PAGE 20 =====
+COMBINED SCREW-WASHER
+COVER
+VISUAL
+ELECTRICAL
+INDICATOR
+OPTIONS
+INSERT
+HIGH EFFICIENCY 
+ELEMENT WITH HIGH 
+DIRT HOLDING CAPACITY
+O-RING
+PRE FILTRATION
+MAGNET
+BYPASS SPRING
+PRESSURE ALUMINIUM
+DIE CAST
+New 
+absolute filter elements
+independently tested 
+in the following Institutes:
+MPH
+MPH and MPI series filters are designed for return-
+line applications and provide various installation
+applications. The filters are installed semi-
+immersed (MPH) or totally immersed into a reser-
+voir (MPI). The filtration flow is from inside to out-
+side of the filter element which ensures that all the
+contaminant is collected inside the element itself
+avoiding contact with the reservoir oil during ele-
+ment change. The combination of magnetic pre-fil-
+tration and high filtration efficiency results in a cost
+effective and versatile filtration series.
+The high flow rapid response bypass valves are a
+standard feature with this range of filters. 
+The MPH 100 series are available with an option of
+an air breather.
+The MPH-MPI 250, 630, 850 series can be speci-
+fied with dual inlet ports.
+MPH-MPI filters within this range are suitable for
+flow rates up to 2000 l/min.
+MPH-MPI series are specifically designed for
+heavy duty mobile machinery and process plant
+applications.
+D e s c r i p t i o n
+MPH MPI 02050/6.99/UK Reply 3.98
+2
+UNI EN ISO 9001
+N° 037/98 
+O-RING
+È
+TANK SEAL
+MPH-MPI STEEL 
+DIFFUSER
+ELECTRICAL
+
+===== PAGE 21 =====
+End caps:
+Nylon
+Support tube:
+Galvanized steel
+Support frames:
+Coated wire mesh
+Materials
+MP Filtri - Filtration technology
+3
+Element material
+Nominal filtration
+Resin - impregnated paper
+P Series
+Square wire mesh (filtration degree is defined in
+microns by the maximum diameter of a sphere 
+corresponding to the mesh size)
+M Series
+Filtering area
+Filter elements
+Values in cm2
+Type MR
+P10/P25
+M25
+M60
+M90
+100-1
+1300
+620
+620
+620
+100-2
+1800
+820
+820
+820
+100-3
+2640
+1255
+1255
+1255
+100-4
+3800
+1830
+1830
+1830
+250-1
+3500
+1135
+1135
+1135
+250-2
+4800
+1575
+1575
+1575
+250-3
+6600
+2191
+2191
+2191
+250-4
+11900
+4000
+4000
+4000
+Values in cm2
+Type MR
+P10/P25
+M25
+M60
+M90
+630-1
+6700
+2228
+2228
+2228
+630-2
+9400
+3124
+3124
+3124
+630-3
+12600
+4244
+4244
+4244
+630-4
+15500
+5230
+5230
+5230
+850-1
+22190
+6630
+6630
+6630
+850-2
+37260
+11100
+11100
+11100
+850-3
+56020
+16300
+16300
+16300
+850-4
+74520
+22215
+22215
+22215
+Inorganic microfibre with acrilic support
+A Series
+Contamination retention
+as per ISO 4572: Multi-pass test.
+Element material
+Absolute filtration
+New improved ß ≥200
+filter elements with
+greater efficiency and
+increased dirt holding 
+capacity
+∆P
+(bar)
+ß ≥2
+(50%)
+ß ≥20
+(95%)
+ß ≥75
+(98,7%)
+ß2
+ß10
+ß20
+ß ≥200
+(99,5%)
+Dimensions for
+ß(µm) values
+Filter
+elements
+A06
+A10
+A25
+–
+3
+13
+3
+6
+19
+4,6
+7,8
+22
+6
+10
+25
+> 2.000
+≥
+200
+>
+1,5
+>10.000
+>10.000
+>
+35
+7
+7
+7
+8
+1,5
+–
+Filtration ratios
+N.B. Other materials giving different degrees of filtration are available on request.
+Filtering area 
+Filter elements 
+Values in cm2
+Type MR
+A06
+A10/A25
+100-1
+840
+840
+100-2
+1255
+1255
+100-3
+1710
+1710
+100-4
+2620
+2620
+250-1
+2800
+2800
+250-2
+3900
+3900
+250-3
+5450
+5450
+250-4
+10000
+10000
+Values in cm2
+Type MR
+A06
+A10/A25
+630-1
+5550
+5550
+630-2
+7810
+7810
+630-3
+10650
+10650
+630-4
+13100
+13100
+850-1
+18400
+18400
+850-2
+30800
+30800
+850-3
+46500
+46500
+850-4
+61700
+61700
+ISO 2941 - Verification of collapse/burst resistance.
+ISO 2942 - Verification of fabrication integrity and determination
+of the first bubble point.
+ISO 2943 - Verification of material compatibility with fluids.
+ISO 3723 - Method for end load test.
+ISO 3724 - Verification of flow fatigue characteristics.
+ISO 3968 - Evaluation of pressure drop versus flow characteristics.
+ISO 4572 - Multi-pass method for evaluating filtration performance.
+MP Filter elements - Conform to the following 
+ISO standards
+External wire mesh
+Microfibre filtration media
+Internal wire mesh 
+Inner support
+tube
+External support media
+Internal support media
+A Series
+Inorganic microfibre
+Filter element:
+
+===== PAGE 22 =====
+Bypass valve
+Seals
+A Series: Nitrile (Buna-N)
+V Series: Viton
+Collapse pressure
+filter elements
+M P F i l t r i - S p e c i f i c a t i o n
+10 bar
+From -25 to +110°C
+For temperatures outside this range, please 
+consult our Sales Network Organization
+Working
+temperature
+Fatigue test: a filter body subjected to 
+pressure impulses from 0 to 10 bar will 
+withstand 1.000.000 cycles
+Pressure filter
+body
+Maximum working pressure up to 10 bar
+Test pressure: 15 bar
+Minimum burst pressure: 30 bar
+B: 0.8 bar ± 10%
+C: 1.75 bar ± 10%
+Bypass valve, differential opening pressure:
+Bypass valve
+Calibration pressure
+at a pressure of 1.3 bar ± 10%
+(with bypass 1.75 bar setting)
+at a pressure of 0.6 bar ± 10%
+(with bypass 0.8 bar setting)
+Description:
+MPH series filters are fitted with 
+indicators switching
+Types of indicators
+Materials
+Pressure die cast aluminium
+Cover
+MPH 100      
+Nylon
+MPH 250-630
+Aluminium
+MPH 850
+Steel
+Steel
+Head
+Brass
+Steel
+Diffuser
+Indicator
+Electrical indicator
+Operational information:
+Max voltage: 48 Vac 50÷60 Hz
+Max current: 0.5 A resistive, 0.2 A inductive.
+With bypass 0.8 bar
+EQ Series: Pressure switch with N.O. contacts
+EB Series: Pressure switch with N.C. contacts
+With bypass 1.75 bar
+ER Series: Pressure switch with N.O. contacts
+EC Series: Pressure switch with N.C. contacts
+VT Series for filter with bypass 0.8 bar
+VR Series for filter with bypass 1.75 bar
+V1 Series for filter with bypass 1,75 bar (MPH 850, only)
+Visual indicator
+Colour coded pressure gauge scale 0÷3 bar
+Colour coded pressure gauge scale 0÷6 bar
+Filter head and bowls
+compatible for use with:
+• mineral oils 
+(types HH-HL-HM-HR-HV-HG as per ISO 6743/4)
+• water-based emulsions
+(types HFAE-HFAS as per ISO 6743/4)
+• synthetic fluids
+(types HS-HFDR-HFDS-HFDU as per ISO 6743/4)
+• water-glycol
+(types HFC as per ISO 6743/4)
+Ask for anodized version 
+Compatibility
+with fluids
+water - glycol 
+(types HFC as per ISO 6743/4)
+V Series
+Viton compatible with synthetic fluids
+(types HS-HFDR-HFDS-HFDU as per ISO 6743/4) 
+Seals
+A Series
+Nitrile (Buna-N) compatible with mineral oils
+(types HH-HL-HM-HR-HV-HG as per ISO 6743/4)
+water - based emulsions
+(types HFAE-HFAS as per ISO 6743/4)
+Filter elements
+As per ISO 2943; suitable for mineral oils
+(types HH-HL-HM-HR-HV-HG as per ISO 6743/4) 
+synthetic fluids (A and M series only)
+(types HS-HFDR-HFDS-HFDU as per ISO 6743/4)
+For water-based emulsions (types HFAE-HFAS 
+as per ISO 6743/4) and fluids other than 
+those mentioned, please consult our Sales 
+Network Organization.
+4
+Filter body:
+
+===== PAGE 23 =====
+S e l e c t i o n
+& i n s t a l l a t i o n i n f o r m a t i o n
+Filter elements
+types
+A Series
+P Series
+Nominal cellulose impregnated
+paper media, available in 10 
+and 25 micron.
+Example - P10 or P25
+M Series
+Metal mesh media, available in
+25, 60, and 90 micron.
+Example - M25, M60 or M90.
+Please refer to individual pressure drop curves to obtain filter assembly pressure drop information
+The following filter sizing recommendations are based using a mineral oil fluid at 30 mm2/s (cSt) with a maximum total filter assembly
+(housing and filter element) pressure drop of 30% of the filter condition indicator (0.4 bar bypass type C)
+MPH SERIES 100 SIZE
+5
+Thread
+connections
+0,20
+0,15
+0,10
+0,05
+0,00
+0
+40
+80
+120
+160
+200
+240
+∆p bar
+Housing pressure drop curves
+Flow rate l/min
+3/4”
+1”
+1 1/4”
+68
+INDICATOR PORT
+77
+26
+Ø 86
+Ø 72
+Ø 9
+Ø 88 min
+Holes on the tank
+VR - VT
+EQ - EB - ER - EC
+Only with air breather
+With air breather
+Without air breather
+Ø 90 max
+108
+59
+M8
+71
+54
+A
+116
+116
+Ø 20
+R 11.5
+Ø 80
+D VERSION
+O VERSION
+Ø 111
+H4
+97
+H1
+H2
+H3
+FILTER ELEMENT LENGTH
+12
+80
+32
+40
+MPH 100 
+Type
+G1
+G2
+G3
+G4
+G5
+G6
+G7
+G8
+G9
+A
+3/4” BSP
+1” BSP
+1 1/4” BSP
+3/4” NPT
+1” NPT
+1 1/4” NPT
+SAE 12 - 1 1/6” - 12 UN
+SAE 16 - 1 5/16” - 12 UN
+SAE 20 - 1 5/8” - 12 UN
+** Flow rates with 30 mm2/s fluid viscosity
+** Weight including filter element and diffuser
+Filter
+assembly
+Flow rate
+l/min
+*
+Bowl
+length
+Port size
+BSP/NPT/SAE
+Weight
+kg
+**
+A06
+A10
+A25
+P10
+A06
+A10
+A25
+P10
+A06
+A10
+A25
+P10
+A06
+A10
+A25
+P10
+27
+38
+110
+100
+40
+60
+150
+120
+65
+75
+200
+180
+75
+110
+270
+260
+1
+2
+3
+4
+3/4”
+3/4”
+1”
+1  1/4”
+1,0
+1,2
+1,3
+1,5
+G
+1/8” BSP
+1/8” BSP
+1/8” BSP
+1/8” NPT
+1/8” NPT
+1/8” NPT
+1/8” NPT
+1/8” NPT
+1/8” NPT
+Type
+1
+2
+3
+4
+H1
+178
+178
+228
+328
+H2
+106
+150
+200
+300
+H3
+128
+172
+222
+322
+H4
+190
+230
+280
+380
+Lengths
+Absolute inorganic microfibre
+filtration media, available in
+6, 10 and 25 micron
+Example - A06, A10 or A25
+G
+31
+56
+Pg 7
+ø 30
+43
+34
+ø 40
+A/F.24
+A/F.14
+1/8” BSP
+1/8” BSP
+
+===== PAGE 24 =====
+S e l e c t i o n
+& i n s t a l l a t i o n i n f o r m a t i o n
+6
+MPH SERIES 250 SIZE
+MPH 250 
+** Flow rates with 30 mm2/s fluid viscosity
+** Weight including filter element and diffuser
+Filter
+assembly
+Flow rate
+l/min
+*
+Bowl
+length
+Port size
+BSP/NPT/SAE
+Weight
+kg
+**
+A06
+A10
+A25
+P10
+A06
+A10
+A25
+P10
+A06
+A10
+A25
+P10
+A06
+A10
+A25
+P10
+110
+130
+250
+230
+140
+100
+300
+330
+200
+250
+320
+400
+350
+440
+500
+500
+1
+2
+3
+4
+1  1/2”
+1  1/2”
+1  1/2”
+1  1/2”
+3,9
+1 port
+4,3
+2 ports
+4,1
+1 port
+4,5
+2 ports
+4,6
+1 port
+5,0
+2 ports
+4,8
+1 port
+5,2
+2 ports
+Please refer to individual pressure drop curves to obtain filter assembly pressure drop information
+The following filter sizing recommendations are based using a mineral oil fluid at 30 mm2/s (cSt) with a maximum total filter assembly
+(housing and filter element) pressure drop of 30% of the filter condition indicator (0.4 bar bypass type C)
+0,20
+0,15
+0,10
+0,05
+0,00
+0
+100
+200
+300
+400
+500
+600
+∆p bar
+Housing pressure drop curve
+Flow rate l/min
+Thread
+connections
+Flange
+connections
+(1 port)
+Flange
+connections
+(2 ports)
+FILTER ELEMENT LENGTH
+H3
+H2
+H
+42
+12
+H4
+110
+90
+G
+Ø 132
+Ø 130
+Ø 106
+150
+1 1/2”
+150
+90°
+Ø 11
+Ø 175
+Ø 134,50 +0,5
+M 10
+Ø 175
+PORT B
+PORT A
+D VERSION
+O VERSION
+90
+150
+150
+A
+90
+Type
+G1
+G2
+G3
+G4
+G5
+G6
+G7
+G8
+Port A
+1 1/2” BSP
+1 1/2” BSP
+Not available
+1 1/2” NPT
+1 1/2” NPT
+Not available
+SAE 24 - 1 7/8” - 12 UN
+SAE 24 - 1 7/8” - 12 UN
+Port B
+Not available
+1 1/4” BSP
+--------
+Not available
+1 1/4” NPT
+--------
+Not available
+SAE 20 - 1 5/8” - 12 UN
+G
+1/8” BSP
+1/8” BSP
+--------
+1/8” NPT
+1/8” NPT
+--------
+1/8” NPT
+1/8” NPT
+Type
+F1
+F3
+A
+1 1/2” SAE - 3000 PSI/M
+1 1/2” SAE - 3000 PSI/UNC
+E
+M12
+1/2” UNC
+D
+35,71
+35,71
+C
+69,95
+69,85
+Type
+F2
+F4
+Port A/B
+A:1 1/2” SAE - 3000 PSI/M
+B:1 1/4” SAE - 3000 PSI/M
+A:1 1/2” SAE - 3000 PSI/UNC
+B:1 1/4” SAE - 3000 PSI/UNC
+E
+M 12
+M 10
+1/2” UNC
+3/8” UNC
+D
+35,71
+30,18
+35,71
+30,18
+C
+69,85
+58,72
+69,85
+58,72
+Type
+1
+2
+3
+4
+H1
+240
+240
+310
+515
+H2
+140
+190
+260
+465
+H3
+175
+225
+295
+500
+H4
+260
+310
+380
+580
+Lengths
+*
+31
+56
+Pg 7
+ø 30
+43
+34
+ø 40
+A/F.24
+A/F.14
+1/8” BSP
+1/8” BSP
+Holes on the tank
+E
+C
+D
+EQ - EB - ER - EC
+VR - VT
+INDICATOR PORT
+
+===== PAGE 25 =====
+S e l e c t i o n
+& i n s t a l l a t i o n i n f o r m a t i o n
+7
+Type
+H1
+H2
+H3
+H4
+1
+210
+290
+390
+2
+3
+478
+280
+360
+460
+550
+260
+340
+440
+530
+350
+430
+530
+620
+4
+Lengths
+Filter
+assembly
+Flow rate
+l/min
+*
+Bowl
+length
+Port size
+BSP/NPT/SAE
+Weight
+kg
+**
+1
+2 1/2”
+2 1/2”
+2 1/2”
+2 1/2”
+2
+3
+4
+9,5
+9,0
+8,7
+8,2
+** Flow rates with 30 mm2/s fluid viscosity
+** Weight including filter element and diffuser
+MPH SERIES 630 SIZE
+MPH 630 
+Please refer to individual pressure drop curves to obtain filter assembly pressure drop information
+The following filter sizing recommendations are based using a mineral oil fluid at 30 mm2/s (cSt) with a maximum total filter assembly
+(housing and filter element) pressure drop of 30% of the filter condition indicator (0.4 bar bypass type C)
+0,20
+0,15
+0,10
+0,05
+0,00
+∆p bar
+Flow rate l/min
+FILTER ELEMENT LENGTH
+H3
+H2
+H1
+55
+14
+H4
+140
+110
+Ø 165
+Ø 163
+Ø 126
+182
+Ø 11
+Ø 215
+PORT B
+PORT A
+D VERSION
+O VERSION
+110
+182
+110
+Flange connections (1 port)
+Flange connections (2 ports)
+Type
+F1
+F3
+A
+2 1/2” SAE - 3000 PSI/M
+2 1/2” SAE - 3000 PSI/UNC
+E
+M 12
+1/2” UNC
+D
+50,80
+50,80
+C
+88,90
+88,90
+Type
+F2
+F4
+Port A/B
+A: 2 1/2” SAE - 3000 PSI/M
+B: 2” SAE - 3000 PSI/M
+A: 2 1/2” SAE - 3000 PSI/UNC
+B: 2” SAE - 3000 PSI/UNC
+E
+M 12
+M 12
+1/2” UNC
+1/2” UNC
+G
+1/8” BSP
+1/8” NPT
+G
+1/8” BSP
+1/8” NPT
+D
+50,80
+42,90
+50,80
+42,90
+C
+88,90
+77,80
+88,90
+77,80
+G
+200
+300
+440
+420
+290
+400
+700
+580
+320
+480
+960
+800
+360
+520
+1050
+900
+A06
+A10
+A25
+P10
+A06
+A10
+A25
+P10
+A06
+A10
+A25
+P10
+A06
+A10
+A25
+P10
+0
+200
+400
+600
+800
+1000
+1200
+2 1/2”
+Housing pressure drop curve
+182
+182
+A
+90°
+Ø 215
+Ø 166,50 +0,5
+M 10
+31
+56
+Pg 7
+ø 30
+43
+34
+ø 40
+A/F.24
+A/F.14
+1/8” BSP
+1/8” BSP
+Holes on the tank
+E
+C
+D
+EQ - EB - ER - EC
+VR - VT
+INDICATOR PORT
+
+===== PAGE 26 =====
+PORT B
+3” SAE 3000 PSI
+S e l e c t i o n
+& i n s t a l l a t i o n i n f o r m a t i o n
+8
+Type
+H1
+H2
+H3
+H4
+1
+330
+545
+825
+2
+3
+1090
+420
+635
+915
+1180
+388
+603
+883
+1148
+520
+740
+1020
+1290
+H5
+150
+150
+250
+250
+4
+Lengths
+Filter
+assembly
+Flow rate
+l/min
+*
+Bowl
+length
+Port size
+BSP/NPT/SAE
+Weight
+kg
+**
+550
+800
+1350
+1150
+900
+1320
+1800
+1400
+900
+1400
+2100
+2000
+1100
+1500
+2400
+2300
+A06
+A10
+A25
+P10
+A06
+A10
+A25
+P10
+A06
+A10
+A25
+P10
+A06
+A10
+A25
+P10
+1
+4”
+4”
+4”
+4”
+2
+3
+4
+41,0
+37,0
+34,0
+30,0
+** Flow rates with 30 mm2/s fluid viscosity
+** Weight including filter element and diffuser
+MPH SERIES 850 SIZE
+MPH 850 
+Please refer to individual pressure drop curves to obtain filter assembly pressure drop information
+The following filter sizing recommendations are based using a mineral oil fluid at 30 mm2/s (cSt) with a maximum total filter assembly
+(housing and filter element) pressure drop of 30% of the filter condition indicator (0.4 bar bypass type C)
+Type
+Port A/B
+E
+G
+1/8” BSP
+1/8” NPT
+F1
+M 16
+D
+61,93
+C
+106,38
+B: 3” SAE - 3000 PSI/M
+A: DN 100 PN 10/16
+F3
+5/8” UNC
+61,93
+106,38
+B: 3” SAE - 3000 PSI/UNC
+A: DN 100 PN 10/16
+D VERSION
+210
+Ø 247
+Ø 250
+C
+D
+E
+Ø 320
+Ø 251,50+0,5
+G
+Ø 203
+Ø 295
+45°
+22° 30’
+Ø 180
+Ø 18
+Ø 220
+Ø 100
+45°
+22° 30’
+M 12
+210
+H4
+76
+15
+H3
+H1
+PORT B
+PORT A
+DN 100 PN 10/16
+UNI 2223
+PORT A
+184
+H5
+H2
+FILTER ELEMENT LENGTH
+0,20
+0,15
+0,10
+0,05
+0,00
+∆p bar
+Housing pressure drop curve
+Flow rate l/min
+Flange connections
+O VERSION
+0
+350
+700
+1050
+1400
+1750
+2100
+4”
+Holes on the tank
+26
+ø 40
+ø 30
+A/F.14
+1/8” BSP
+1/8” BSP
+Pg7
+56
+43
+31
+A/F.24
+EQ - EB
+ER - EC
+V1
+INDICATOR PORT
+
+===== PAGE 27 =====
+• Customer requires a 250 l/min filter assembly (with bypass valve setting at 1.75 bar type C)
+• Mineral oil fluid: ISO VG 46 (46 mm2/s (cSt) at 40°C)
+• A25 - 25 micron absolute filtration
+Selection :
+•Housing pressure drop - MPH 250-3 with 250 l/min ∆p = 0.02 bar (see curve on page 6)
+•Filter element pressure drop (brochure viscosity) -  MR 250-3 A25 with 250 l/min ∆p = 0.22 bar (see curve on page 10)
+•Filter element pressure drop (working viscosity) - With 46 mm2/s (cSt) ∆p1 = 0.22 x ( 46/30 ) = 0.33 bar
+•Filter assembly pressure drop ∆p Total = ∆p Housing + ∆p1 Filter element = 0.02 + 0.33 = 0.35 bar* {
+Acceptable pressure drop value,
+as per our recommendations
+The curves were obtained using a 
+mineral oil with a density of 0,86 kg/dm.
+The ∆p varies proportionally to the density.
+3
+General
+Pressure drop versus flow rate curve information for both housing and filter elements is in accordance with ISO 3968
+Filter assembly pressure drop - ∆p Total = ∆p Housing + ∆p Filter element
+Housing pressure drop - The housing pressure drop is proportional to the fluid density 
+Filter element pressure drop - Filter element pressure drop is proportional to kinematic viscosity therefore always check the
+fluid operating temperature and fluid type to obtain the working viscosity according to the following formula: 
+3,0
+2,25
+1,5
+0,75
+0,0
+3,0
+2,25
+1,5
+0,75
+0,0
+3,0
+2,25
+1,5
+0,75
+0,0
+3,0
+2,25
+1,5
+0,75
+0,0
+0
+25
+50
+75
+100
+1,75 bar
+0,8 bar
+1,75 bar
+0,8 bar
+1,75 bar
+0,8 bar
+1,75 bar
+0,8 bar
+125
+∆p bar
+Flow rate l/min
+0
+50
+100
+150
+200
+250
+∆p bar
+Flow rate l/min
+MPH 100
+MPH 250
+0
+100
+200
+300
+400
+500
+∆p bar
+Flow rate l/min
+0
+200
+400
+600
+800 1000
+∆p bar
+Flow rate l/min
+MPH 630
+MPH 850
+P r e s s u r e d r o p i n f o r m a t i o n
+Filter assembly sizing example
+B y p a s s v a l v e s p r e s s u r e d r o p
+9
+Brochure viscosity 30 mm2/s (cSt)
+∆p1 Filter element = (working viscosity/brochure viscosity) x ∆p filter element
+
+===== PAGE 28 =====
+The curves were obtained using a mineral oil with a kinematic viscosity of 30 mm2/s (cSt).
+The ∆p varies proportionally to the fluid kinematic viscosity.
+F i l t e r e l e m e n t s - A S e r i e s -
+10
+*Example: See page 9
+MR 630 - 2 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+MR 100 - 1 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+25
+50
+75
+100
+125
+150
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 100 - 4 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+50
+100
+150
+200
+250
+300
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+100
+200
+300
+400
+500
+600
+Flow rate l/min
+A06
+A10
+A25
+MR 850 - 1 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+250
+500
+750
+1000
+1250
+1500
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 100 - 2 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+25
+50
+75
+100
+125
+150
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 100 - 3 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+50
+100
+150
+200
+250
+300
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 250 - 2 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+50
+100
+150
+200
+250
+300
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 250 - 1 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+50
+100
+150
+200
+250
+300
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 250 - 4 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+100
+200
+300
+400
+500
+600
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 630 - 1 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+100
+200
+300
+400
+500
+600
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 630 - 4 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+200
+400
+600
+800
+1000
+1200
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 630 - 3 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+200
+400
+600
+800
+1000
+1200
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 850 - 2 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+300
+600
+900
+1200
+1500
+1800
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 850 - 3 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+350
+700
+1050
+1400
+1750
+2100
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 850 - 4 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+350
+700
+1050
+1400
+1750
+2100
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+MR 250 - 3 A....
+0
+1,00
+0,75
+0,50
+0,25
+0,00
+100
+200
+300
+400
+500
+600
+∆p bar
+Flow rate l/min
+A06
+A10
+A25
+*
+
+===== PAGE 29 =====
+MR 100 - 3 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+50
+100
+150
+200
+250
+300
+∆p bar
+Flow rate l/min
+MR 630 - 1 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+100
+200
+300
+400
+500
+600
+∆p bar
+Flow rate l/min
+MR 250 - 2 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+50
+100
+150
+200
+250
+300
+∆p bar
+Flow rate l/min
+MR 630 - 4 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+200
+400
+600
+800
+1000
+1200
+∆p bar
+Flow rate l/min
+MR 850 - 3 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+350
+700
+1050
+1400
+1750
+2100
+∆p bar
+Flow rate l/min
+The curves were obtained using a mineral oil with a kinematic viscosity of 30 mm2/s (cSt).
+The ∆p varies proportionally to the fluid kinematic viscosity.
+For the metal mesh filter elements curves (M series), 
+please consult our Sales Network Organization
+F i l t e r e l e m e n t s - P S e r i e s -
+11
+P10
+P25
+P10
+P25
+P10
+P25
+P10
+P25
+MR 100 - 2 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+25
+50
+75
+100
+125
+150
+∆p bar
+Flow rate l/min
+MR 250 - 1 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+50
+100
+150
+200
+250
+300
+∆p bar
+Flow rate l/min
+MR 250 - 4 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+100
+200
+300
+400
+500
+600
+∆p bar
+Flow rate l/min
+MR 630 - 3 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+200
+400
+600
+800
+1000
+1200
+∆p bar
+Flow rate l/min
+MR 850 - 2 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+300
+600
+900
+1200
+1500
+1800
+∆p bar
+Flow rate l/min
+P10
+P25
+P10
+P25
+P10
+P25
+P10
+P25
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+MR 100 - 4 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+50
+100
+150
+200
+250
+300
+∆p bar
+Flow rate l/min
+MR 250 - 3 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+100
+200
+300
+400
+500
+600
+∆p bar
+Flow rate l/min
+MR 630 - 2 P....
+100
+200
+300
+400
+500
+600
+Flow rate l/min
+MR 850 - 1 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+250
+500
+750
+1000
+1250
+1500
+∆p bar
+Flow rate l/min
+MR 850 - 4 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+350
+700
+1050
+1400
+1750
+2100
+∆p bar
+Flow rate l/min
+MR 100 - 1 P....
+0
+0,40
+0,30
+0,20
+0,10
+0,00
+25
+50
+75
+100
+125
+150
+∆p bar
+Flow rate l/min
+P10
+P25
+P10
+P25
+P10
+P25
+P10
+P25
+P10
+P25
+P10
+P25
+P10
+P25
+P10
+P25
+
+===== PAGE 30 =====
+MPI Filters
+Applications 
+Example of application
+12
+D2
+D4
+D7
+D6
+D8
+D9 (Tol. H 12)
+H1
+H8
+H7
+H2
+H3
+H6
+H4
+45°
+0,8
+0,8
+1,6
+15°
+H5
+D5
+D3
+D1
+Type
+100-1
+245
+H1
+106
+H2
+180
+H3
+4
+H4
+12
+H5
+2,5
+H6
+45
+H7
+120
+D1
+87
+D2
+20
+D3
+72
+D4
+89
+D5
+88
+D6
+82,5
+D7
+76
+D8
+110
+100-2
+245
+150
+224
+100-3
+295
+200
+274
+100-4
+395
+300
+374
+250-1
+307
+140
+250
+5
+15
+2,5
+78
+155
+125,5
+25
+106
+133
+126
+123,5
+117
+145
+250-2
+307
+190
+300
+250-3
+377
+260
+370
+250-4
+582
+465
+577
+630-1
+355
+210
+341
+5
+18
+2,5
+100
+185
+150
+25
+126
+165
+151
+149
+139
+178
+630-2
+445
+290
+421
+630-3
+545
+390
+521
+630-4
+635
+478
+609
+850-1
+530,5
+330
+515
+6
+20
+2,5
+140
+80
+H8
+90
+110
+250
+260
+230
+40
+203
+245
+231
+227
+217
+250,5
+850-2
+745,5
+545
+730
+850-3
+1025,5
+825
+1010
+850-4
+1290,5 1090
+1275
+D9
+Tank internal plate without diffuser
+Tank internal plate with diffuser
+Trim
+IN TANK FILTRATION UNIT - INCLUDES ELEMENT, DIFFUSER AND BYPASS VALVE ASSY
+
+===== PAGE 31 =====
+13
+Notes
+
+===== PAGE 32 =====
+14
+O r d e r i n g i n f o r m a t i o n
+R e p l a c e m e n t e l e m e n t
+MPI
+MR
+A
+Nitrile (Buna-N)
+V
+Viton
+Seals
+Models
+O      Without diffuser
+D      With diffuser  
+B
+Setting: 0.8 bar 
+C
+Setting: 1.75 bar 
+100
+250
+630
+850
+Nominal sizes
+Lengths
+Integral bypass valve
+A06   
+A10  Inorganic microfibre
+Bx ≥200
+A25
+P10
+Resin-impregnated paper   Bx ≥2
+P25
+M25
+M60    Square wire mesh
+M90
+Filter elements
+MPH 100 = 1,2,3,4
+MPH 250 = 1,2,3,4
+MPH 630 = 1,2,3,4
+MPH 850 = 1,2,3,4
+
+===== PAGE 33 =====
+A06   
+A10  Inorganic microfibre
+Bx ≥200
+A25
+P10
+Resin-impregnated paper   Bx ≥2
+P25
+M25
+M60    Square wire mesh
+M90
+Filter elements
+15
+MP Filtri - Filtration products will only be guaranteed if original MP Filtri
+replacement elements and spares are used
+Data held in this publication is given only for indicative purposes. MP Filtri reserves to introduce
+modifications to described items for technical or commercial reasons. Copyright reserved.
+A
+Nitrile (Buna-N)
+V
+Viton
+B
+Setting: 0.8 bar 
+C
+Setting: 1.75 bar 
+850
+630
+250
+100
+G1
+3/4” BSP
+1 1/2” BSP
+=====
+=====
+G2
+1” BSP
+1 1/2” BSP
+1 1/4” BSP
+=====
+=====
+G3
+1 1/4” BSP
+=====
+=====
+=====
+G4
+3/4” NPT
+1 1/2” NPT
+=====
+=====
+G5
+1” NPT
+1 1/2” NPT
+1 1/4” NPT
+=====
+=====
+G6
+1 1/4” NPT
+=====
+=====
+=====
+G7
+SAE 12
+SAE 24
+=====
+=====
+G8
+SAE 16
+SAE 24
+SAE 20
+=====
+=====
+F1
+(M)
+F2
+(M)
+=====
+=====
+1 1/2” SAE
+1 1/2” SAE
+1 1/4” SAE
+2 1/2” SAE
+2 1/2” SAE
+2” SAE
+DN 100 PN 10/16
+3” SAE
+=====
+=====
+=====
+1 1/2” SAE
+1 1/2” SAE
+1 1/4” SAE
+2 1/2” SAE
+2 1/2” SAE
+2” SAE
+DN 100 PN 10/16
+3” SAE
+=====
+G9
+SAE 20
+=====
+=====
+=====
+O r d e r i n g i n f o r m a t i o n
+R e p l a c e m e n t e l e m e n t
+MPH
+MR
+100
+250
+630
+850
+Nominal sizes
+Lengths
+Ports option
+Seals
+S
+Without air breather
+C
+With 10 µm air breather (100 series only)
+M
+With 40 µm air breather (100 series only)
+Air breather
+Integral bypass valve
+Type
+Models
+O
+Without diffuser
+D
+With diffuser  
+F3
+(UNC)
+F4
+(UNC)
+MPH 250, G2-G5-G8 options have double port connection.
+MPH 250-630, F2-F4 options have double port connection.
+MPH 850 options, only available with double port connection.
+S
+With threaded hole only
+T
+With plug
+VT
+Visual (setting at 0.6 bar)
+VR
+Visual (setting at 1.3 bar)
+V1
+Visual MPH 850 only (setting at 1.3 bar)
+EQ
+Electrical: N.O.contacts (setting at 0.6 bar)
+EB
+Electrical: N.C.contacts (setting at 0.6 bar)
+ER
+Electrical: N.O.contacts (setting at 1.3 bar)
+EC
+Electrical: N.C.contacts (setting at 1.3 bar)
+Filter condition indicator
+MPH 100 = 1,2,3,4
+MPH 250 = 1,2,3,4
+MPH 630 = 1,2,3,4
+MPH 850 = 1,2,3,4
+
+===== PAGE 34 =====
+Head Quarter :
+MP FILTRI S.p.A. Italy
+Via Matteotti, 2
+20060 Pessano con Bornago (Milano) Italy
+Tel. ++39.02/95703.1
+Fax ++39.02/95741497-95740188
+email: sales@mpfiltri.com
+http://www.mpfiltri.com
+GREAT BRITAIN
+MP FILTRI U.K. Ltd.
+Bourton Industrial Park
+Bourton on the Water
+Gloucestershire GL54 2HQ UK
+Phone: 01451-822522
+Fax:     01451-822282
+email: sales@mpfiltri.co.uk
+http://www.mpfiltri.co.uk
+GERMANY
+MP FILTRI D GmbH
+Am Wasserturm 5
+D-66265 Heusweiler/Holz
+Phone: 06806/85022-0
+Fax:     06806/85022-18
+email: mpfiltrink@aol.com
+FRANCE
+MP FILTRI FRANCE
+B.P. 325
+01603 Trevoux Cedex
+Tel:      04.74.08.84.78
+Telefax: 04.74.08.80.45
+email: mpfiltrifrance@wanadoo.fr
+USA
+MP FILTRI USA Inc.
+2055 Quaker Pointe Drive
+Quakertown, PA 18951
+Phone: 215-529-1300
+Fax:     215-529-1902
+email: mpusasales@aol.com
+http://www.mpfiltriusa.com
+CANADA
+MP FILTRI CANADA Inc.
+210 Jacob Keffer Parkway Concord,
+Ontario Canada L4K 4W3
+Phone: 905-303-1369
+Fax:     905-303-7256
+email: mail@mpfiltricanada.com
+http://www.mpfiltricanada.com
+
+===== PAGE 35 =====
+Accumulator
+high pressure bladder type
+conforming to AS 1210 
+Standard Range 
+AS 1210
+R
+
+===== PAGE 36 =====
+2
+Oilair  USA
+Olaer France
+Olaer Spain
+Fawcett Christie UK
+Oiltech Finland
+Oiltech Norway
+Oiltech Sweden
+Olaer Poland
+Olaer Austria
+Olaer Belgium
+Olaer Germany
+Olaer Holland
+Olaer Italy
+Olaer Switzerland
+Olaer Czechia
+Narsipur FCH India
+Hyundai-Olaer Korea
+Olaer Australia
+FCH South Africa
+OLAER FAWCETT CHRISTIE
+13 Boola Place
+Cromer NSW 2099
+Tel : (61)(2) 9981 6888
+Fax : (61)(2) 9981 6144
+E-mail   sales@olaer.com.au
+ 
+ export@olaer.com.au
+www.olaer.com.au
+OLAER GROUP
+R
+
+===== PAGE 37 =====
+3
+Benefi ts of using an accumulator 
+Main Features
+How to size your accumulator
+Medium pressure standard AC Range - 210 bar
+From 10 to 50 litres
+Standard and SAE connection
+High pressure AC Range - 345 bar 
+From 0,16 to 57 litres
+Standard and SAE connection
+High pressure NG Range - 345 bar
+From 10 to 57 litres
+Top repairable models
+Accessories
+Safety blocks
+Clamps and brackets
+Charging kits
+How to order your accumulator 
+How to install your accumulator
+What you need to know about regulations
+4
+6
+7
+8
+10
+12
+14
+16
+17
+18
+19
+CONTENTS 
+
+===== PAGE 38 =====
+4
+R
+On a daily basis, the industrial world is confronted
+with two fundamental questions:
+Some companies still disregard smart solutions, wrongly
+assuming that they can afford to ignore them. 
+Thanks to our bladder accumulators, we can offer you
+record breaking outputs at a reduced cost as well as an 
+extended service life for your hydraulic systems.
+From now on, be the winner. Rationalise your needs by 
+using AS 1210 approved accumulators.
+How   
+to increase
+n
+production capacity ?
+to reduce 
+n
+production costs ?
+Comparative cycle on two plastic injection
+closing
+clamping
+injection
+holding
+ éjection
+
+===== PAGE 39 =====
+5
+* This survey was run in collaboration with one of the largest press manufacturers, on a 2500T press, manufacturing car bumpers.
+Faced with a sudden increase in demand a company
+specialising in producing plastic molded parts 
+needed to increase its production capacity  with 
+minimal equipment modifi cation while decreasing 
+the overall energy consumption.
+One application *
+pppp
+that speaks for itself
+h
+k f
+i
+l
+n moulding machines using the same intalled power.
+dosing
+Time in seconds
+hardening
+un-clamping
+opening
+ejection
+robot
+With accumulator
+60 units/hour
+energy cost 3,5 kW/unit
+Without accumulator
+40 units/hour
+energy cost 4,4 kW/unit
+AC/NG Range  
+
+===== PAGE 40 =====
+6
+R
+CONCEPT
+This accumulator comprises a forged steel shell, a f uid port
+assembly and a rubber bladder compatible with a large number 
+of f uids. Its special design allows the bladder (the strategic
+component) to compress and deform into 3 lobes in order for the 
+accumulator to store, then to deliver the f uid under pressure, as
+required.
+YOUR BENEFITS
+• To increase your production rates thanks to large instantaneous
+f ow rates that only accumulators can provide.
+• Some spare power available at any time.
+Example : AC 5000A-00-34A
+Average f ow : 650 L/min. 
+Maximum pressure available : 320 bars
+Minimum pressure available : 250 bars
+Average power = Average f ow x Average pressure/600 = 308 kW
+• The accumulator's ability to run independently moderates its
+installation cost while reducing your equipment running cost.
+• With a similar accumulator in compliance with AS1210, your 
+OLAER accumulator is suitable for use in all states of Australia, New 
+Zealand and accepted throughout Asia.
+TECHNICAL CHARACTERISTICS
+The following technical characteristics are common to all type of 
+accumulators.
+Test pressure (bar) : 1.25 x Design pressure
+Min./Max. working temperature acceptable (°Celsius) : - 20/+80 
+Min./Max. storage temperature (°Celsius) : - 40/+80 
+Shell material : Alloyed steel
+Rubber compound : NBR, IIR, EPDM, VITON, etc. 
+Protections : Bare metal, electro-chemical coating,
+epoxy resins, PTFE
+Main Features
+
+===== PAGE 41 =====
+7
+Olaer has developed some very sophisticated software simulating the behaviour of accumulators used in applications such as
+pulsation dampening, surge alleviation, thermal expansion and energy storage.
+BASIC SIZING CHART FOR ACCUMULATOR USED IN ENERGY STORAGE
+The above graphic is used to estimate the size of an accumulator 
+used to store or deliver a certain volume of liquid within a given
+pressure range. These curves are the graphic representation of an 
+adiabatic* cycle (fast cycling rate - N = 1.4) or isothermal* cycle
+for an accumulator working at  20°C with a precharge
+P0 = 0,9 P1
+They do not take into consideration the real gas compres-
+sion correction factor, the real adiabatic coeffi cient  and the 
+polytropic rate of the application. Depending on the applica-
+tion data, the infl uence of these factors may be signifi cant, and 
+require that some calculations adjustments be made.
+*Reminder
+Isothermal : the transformation is said to be isothermal when the compression
+or expansion of the gas occurs at a rate slow enough to allow a good thermal 
+exchange, allowing the gas to remain at constant temperature.
+Adiabatic : the transformation is said to be adiabatic when the cycle is quick 
+and does not allow a temperature exchange with the ambient media.
+Sizing of an accumulator
+to be installed in the following conditions.
+P2 : Maximum available pressure : 210 bar 
+P1 : Minimum working pressure : 100 bar 
+P0 : Nitrogen precharge : 90 bar 
+ V : Volume to be stored : 14 l.
+Condition : Isothermal (No temperature variation)
+A/ Compression ratio
+ = P2/P1 = 210/100 = 2,1
+B/From the value 2,1 on the  
+axis, draw a vertical line that 
+intersects the isothermal reference curve in A.  
+C/ From the value 14 on the   V axis , draw a vertical line. The
+intersection point of this line with the horizontal line meeting A
+indicates a required accumulator size of 37 l.
+Example of calculation of the volume drawn off from an accumulator
+Accumulator size = 10 l.
+P2 = 185 bar ; P1 = 100 bar ; P0 = 90 bar ; Adiabatic condition
+ = P2/P1 = 185/100 = 1,85
+ V = 2,8 l.
+ 
+ 
+  
+How to size ?
+AC/NG Range  
+AD
+IA
+BA
+TI
+C
+IS
+OT
+HE
+RM
+AL
+stored volume :
+Accumulator size in litre
+
+===== PAGE 42 =====
+R
+t to manufacturing tolerances.
+Above dimensions are in mm and are subject
+Technical Data 
+* Note
+uest, see adaptor table page 15
+STD sizes : 1", 3" and 1"BSPF. Other sizes also available on requ
+- 210 bar
+Medium pressure standard AC Range -
+From 10 to 50 litres 
+Fr
+F
+Standard connection
+ø D
+B
+SW
+G
+ø F
+J
+A
+ø d
+C
+K
+ø I
+/flats
+ø H
+O' ring
+8
+BENEFITS
+• Small diameter, ideal for space saving
+• Medium pressure for a wide range of applications
+• Improved corrosion protection for f uid port
+and protective cap
+• Stronger gas valve
+• Standard 1176 l/m high f ow f uid port
+
+===== PAGE 43 =====
+AC/NG Range  
+9
+Above dimensions are in mm and are subject to manufacturing tolerances.
+Technical Data 
+* Note
+Code 61 available on request (2" SAE 3000 psi)
+Medium pressure standard AC Range - 210 bar
+From 10 to 50 litres
+SAE connection
+ø D
+B
+G
+ø F
+A
+ø d
+C
+ø L
+SW
+M
+BENEFITS
+• Small diameter, ideal for space saving
+• Medium pressure for a wide range of applications
+• Improved corrosion protection for fl uid port
+and protective cap
+• Stronger gas valve
+• Standard 1176 l/m high fl ow fl uid port
+• Connection without thread 
+
+===== PAGE 44 =====
+R
+Technical Data 
+High pressure AC range - 345 bar
+From 0,16 to 50 litres
+Standard connection
+10
+10
+10
+ø D
+B
+SW
+G
+ø F
+J
+A
+ø d
+C
+K
+ø I
+/flats
+ø H
+O' ring
+t to manufacturing tolerances.
+Above dimensions are in mm and are subject
+* Note
+n request, see adaptor table page 15.
+STD sizes : 1", 3", and 1"BSPF. Other sizes also available on
+
+===== PAGE 45 =====
+11
+Technical Data 
+High pressure AC range - 345 bar
+From 10 to 50 litres
+SAE connection
+ø D
+B
+G
+ø F
+A
+ø d
+C
+ø L
+SW
+M
+BENEFITS FOR STANDARD & SAE CONNECTIONS
+• Heavy duty applications
+• Improved corrosion protection for fl uid port
+and protective cap
+• Stronger gas valve
+• Standard 1176 l/m high fl ow fl uid port
+• Connection without thread for SAE
+AC Range  
+Above dimensions are in mm and are subject to manufacturing tolerances.
+
+===== PAGE 46 =====
+12
+R
+Technical Data 
+High pressure NG Range - 345 bar
+From 10 to 57 litres, top repairable
+Standard connection
+B
+SW
+G
+øF
+J
+A
+ø d
+C
+K
+ø I
+/flats
+øH
+ø D
+O' ring
+BENEFITS
+• Heavy duty range
+• Repairable in situ
+• Improved corrosion protection for f uid port
+and protective cap
+• Stronger gas valve
+• Standard 1176 l/m high f ow f uid port
+* Note
+on request.
+STD sizes : 1", 3", and 1"BSPF. Other sizes also available o
+t to manufacturing tolerances.
+Above dimensions are in mm and are subject
+
+===== PAGE 47 =====
+13
+Technical Data
+NG Range  
+High pressure NG Range - 345 bar
+From 10 to 57 litres, top repairable 
+SAE connection
+ø D
+ø d
+C
+A
+B
+SW
+G
+øF
+øL
+M
+BENEFITS
+• Heavy duty range
+• Repairable in situ
+• Improved corrosion protection for fl uid port
+and protective cap
+• Stronger gas valve
+• Standard 1176 l/m high fl ow fl uid port
+• Connection without thread
+Above dimensions are in mm and are subject to manufacturing tolerances.
+
+===== PAGE 48 =====
+R
+DEPTH OF DRILLING : 29 ON POINT
+31.7
+25.8
+51.6
+25.8
+51.6
+66.7
+4 HOLES øM14 - DEPTH OF TAPPED : 24 USEFUL
+DEPTH OF DRILLING : 31 ON POINT
+105 Max
+41
+62
+96
+91
+51
+M
+T
+175
+46
+50
+84
+24
+P
+17.6
+116
+35
+35
+2"BFPM
+A
+M
+P
+T
+71
+Technical Data
+Safety blocks
+14
+14
+14
+ctions necessary for the correct operation of 
+Safety blocks are designed to incorporate the variety of fun
+manual and/or electric drain, isolation, fl ow 
+an hydraulic system f tted with accumulators. This includes 
+DI 10 block), 16 mm (DI 16 block), 20 mm (DI
+control and pressure relief. Channel cross section : 10 mm (
+20 block), 24 mm (DI 24 block), 32 mm (DI 32 block).
+models. For more information, please contact
+Maximum working pressure : 210 to 345 bars depending on 
+OLAER Fawcett Christie.
+1.8
+0.9
+0.8
+0.7
+0.6
+0.5
+0.4
+0.3
+0.2
+0.1
+0
+100
+200
+300
+400
+500
+600
+700
+Oil Viscosity
+: 150 cst
+: 50 cst
+DI 16- DI 24
+11⁄4"BFPM
+132
+38
+40
+84
+3⁄4"BSPF
+P
+17.6
+84
+30
+35
+52
+80 Max
+M
+T
+35
+52.5
+77
+67
+35
+DI 16 model
+DI 24 model
+t to manufacturing tolerances.
+Above dimensions are in mm and are subject
+
+===== PAGE 49 =====
+15
+Accessories 
+Technical Data
+Saddle clamps
+Support brackets
+114
+76
+100
+138
+167
+240
+96
+Ø170
+190
+148
+188
+300
+Ø228
+244
+126
+216
+270
+A120
+B170
+C228
+Ø120
+95
+80
+25
+160
+210
+2 HOLES Ø17
+120
+175
+92
+6
+E120
+170
+235
+123
+10
+200
+260
+115
+100
+25
+2 HOLES Ø17
+E170
+Reducing bushes
+Above dimensions are in mm and are subject to manufacturing tolerances.
+
+===== PAGE 50 =====
+16
+R
+Charging kits
+Charging kits are used to inf ate, check, top-up or vent 
+the nitrogen gas precharge in all accumulators.
+They are to be screwed to the gas valve and connected to
+the gas regulator that f ts the Nitrogen bottles.
+They are supplied in a case that includes the various
+accessories specif c to models VG3 and VGU.
+MODEL Standard
+The VG3 charging kit is
+exclusively dedicated
+to f t OLAER accumulators.
+TECHNICAL DATA
+Maximum working pressure : 550 bar
+ORDERING CODE
+Example : VG3 250 1 TS2 1
+250 = Gauge, available for pressure up to :
+6/10/25/60/100/160/250/400/600 
+TS 2 : Flexible hose for maximum pressure 400 bar 
+TS 6 : Flexible hose for maximum pressure 550 bar
+MODEL VGU
+The universal VGU charging kit
+has been designed to fi t any 
+brand of accumulators
+on the market.
+TECHNICAL DATA
+Maximum working pressure : 340 bar
+ORDERING CODE
+Example : VGU/F 25/250 7 TS2 3
+25/250 = Gauge, available for pressure up to :
+6/10/25/60/100/160/250/400 bar
+Upon request :
+• Bull nose adaptors available
+  to fi t various foreign gas bottles,
+• Flexible hose in custom length
+• Special gas valve adaptors
+Peripheral materials
+
+===== PAGE 51 =====
+17
+Ordering an accumulator
+Ordering accessories and peripheral materials
+How to order ?
+AC/NG Range  
+Maximum working Pressure Code
+Design Standard
+Nitrogen Precharge (in Bar at 20ºC)
+AC10 00A-10-21A
+Accumulator Construction
+Accumulator Code
+Code
+1
+A
+Design
+British standard (only available for OB and OF accumulators)
+Australian standard
+To be specified when placing your order
+Small Volume
+Standard - AC
+Top repairable - NG
+Code
+OB
+OF
+O11
+O25
+04
+Volume
+0.16
+0.6
+1.15
+2.5
+4
+Code
+AC10
+AC20
+AC25
+AC37
+AC50
+Volume
+10
+20
+25
+37
+50
+Code
+NG10
+NG20
+NG37
+NG50
+NG57
+Volume
+10
+20
+37
+50
+57
+* except for OB & OF models, construction code : 00A-00
+** all external stainless steel except for shell and name plate -  low permeability bladder
+Other fluids and other temperatures are available, please contact OLAER.
+Code
+21
+34
+40
+Maximum working pressure
+210 Bar AC
+345 Bar OB - OF - 04 - AC - NG
+400 Bar 011 - 025
+Other maximum working pressure available on request, please contact OLAER.
+Other approval available on request, please contact OLAER.
+Fluid
+Mineral oils
+Mineral oils
+Water
+Water
+Esther Phosphate
+Mineral oils
+Working Temperature
+-20ºC + 80ºC
+-20ºC + 80ºC
+   0ºC + 50ºC
+   0ºC + 80ºC
+-20ºC + 80ºC
+-20ºC + 80ºC
+Construction Code
+00A-10* (standard BSP female)
+00A-40   (SAE code 62)
+00A-02
+00A-P1
+ASA-10
+33F-T2    (Off shore spec.)**
+When ordering, please refer to part numbers indicated on pages 14,15 & 16.
+
+===== PAGE 52 =====
+18
+R
+Prior to any installation, it is necessary to visually check the 
+accumulator in order to detect any possible damage incurred
+during transport. For optimal operation, the accumulator needs 
+to be located as close as possible to the "application". It may be 
+installed vertically (gas valve facing up), or horizontally.
+• Avoid standing in the alignment of the connections
+• Consider the environmental conditions and if needed, protect
+the accumulator against heat sources, electrical and magnetic
+f elds, lightning strikes, humidity and foul weather
+• Keep 200 mm over the top of the gas valve free of encumbrance
+to allow the use of a charging head
+• Allow free access to the oil drain
+• Keep all markings visible
+• Install in such a way so as to prevent any undue stress on the
+pipe work, either directly or indirectly.
+• Clamp the accumulator tightly to a f xed support or alternatively
+guard it to limit its displacement in case of a connection failure to
+the hydraulic system.
+• Connect the accumulator to the hydraulic system using the right  
+connectors or f anges
+• Check the compatibility of the f uid with the materials used
+• Insure that the maximum design pressure of the accumulator 
+exceeds the maximum system pressure
+• Insure that pressure and temperature limits are not exceeded
+• Equip the hydraulic system with a pressure relief device
+• If necessary, add-on a burst disk to account for risks of
+over pressure associated with thermodynamics effects.
+• Install an appropriate f ltration unit and/or organise regular 
+internal inspections as often as is necessary when dealing with 
+abrasive f uids.
+It is strictly forbidden to :
+• Weld, screw or rivet anything onto the accumulator body
+• Operate in any way that may alter the mechanical properties of 
+the accumulator.
+• Use the accumulator for construction purposes. (No stress or loading)
+• Modify the accumulator without prior approval from the manufacturer
+• Use any other gas than nitrogen for precharging 
+Commissioning
+Refer to commissioning instructions supplied with the
+accumulator.
+(1) For accumulators 10 to 57 litre
+* These parts are supplied as a kit with instructions.
+HOW TO ORDER THE BLADDER KIT
+When placing your order, please indicate
+the accumulator part number.
+Example :
+Bladder kit to suit : AC10 00A-10-21A
+Installation
+
+===== PAGE 53 =====
+AC/NG Range  
+19
+Inspection
+Each owner is responsible for ensuring that the thoroughness and frequency of inspection is appropriate and
+adequate for the continued safe operation of the pressure equipment.
+To determine the need for inspection, product of design pressure (Mpa) and vessel volume (ltr) needs to be
+related to below table (based on AS3788:2001).
+Example : Using above table determine nominal inspection periods for AC1000A-10-21A.
+P = 21Mpa
+V = 10 Ltr
+P x V = 210
+Therefore next external inspection is due 2 years after the commissioning date and next internal inspection
+is due 12 years after the commissioning date.
+All pressure vessel inpections shall be carried out by a competent person.
+OLAER Fawcett Christie employ the services of a competent person to complete the inspection.
+OLAER Fawcett Christie design and manufacture hydro pneumatic accumulators to various foreign national 
+standards allowing accumulators to be used in all countries.  
+Requirements for end users regarding OH&S
+Registration
+In most states, accumulators with P x V > 100* must be registered with your local OH&S authority
+(Workcover, Worksafe, etc..)
+P = Design Pressure (Mpa)
+V = Vessel Volume (Ltr)
+*Level C based on AS4343 : 1999
+What you need to know :
+• Hydraulic accumulators are considered as pressure vessels.
+• AS1210 - Australian Standard for design and construction of pressure equipment.
+• AS3788 - Australian Standard for in service inspection of pressure equipment.
+• AS4343 - Australian Standard for hazard levels of pressure equipment.
+Regulation
+
+===== PAGE 54 =====
+ INTERNATIONAL  NETWORK
+d
+D
+F
+H
+SW
+C
+B
+Australia
+Olaer Fawcett Christie
+13 Boola Place
+Cromer NSW 2099
+Tel :  + 61.2.9981 6888
+Fax : + 61.2.9981 6144
+E-mail : sales@olaer.com.au
+www.olaer.com.au
+Australia
+Olaer Fawcett Christie
+13 Boola Place
+Cromer
+NSW 2099 Australia
+Tel :  + 61.2.9981.6888
+Fax : + 61.2.9981.6144
+E-mail : sales@olaer.com.au
+www.olaer.com.au
+Austria
+Olaer Speicher-Technik GesmbH
+Haiderstraße 38
+A-4052 Ansfelden
+Tel : + 43.7229.80306
+Fax :+ 43.7229.80306-21
+E-mail : info@olaer.at
+www.olaer.at
+Belgium
+Olaer Benelux N.V.
+Doornveld 4
+B-1731 Zellik
+Tel :  + 32.2.466.15.15
+Fax : + 32.2.466.16.24
+E-mail : info@olaer.be
+www.olaer.be
+Czechia
+Olaer CZ s.r.o Videnská 125
+CZ – 61900 BRNO
+Tel :  + 42 5 4712 5601
+Fax : + 42 5 4712 5600
+E-mail : olaer@sky.cz
+Denmark
+Oiltech AB Mølleboekvej 14
+DK – 9632 MØLDRUP
+Tel :  +45.86.69.20.38
+Fax : +45.86.69.23.38
+E-mail : oiltech@post.tele.dk
+Finland
+Oiltech Hydraulics OY
+Vattuniemenkatu 8A Pl 190
+FI – 00211 Helsinki
+Tel :    +35 8 9 682 0422
+Fax :  + 35 8 9 682 2376
+E-mail : stig.soderstrom@oiltech-
+hydraulics.fi 
+France
+Olaer Industries SA
+16 rue de Seine
+92704 Colombes Cédex
+Tel :  + 33.01.41.19.17.00
+Fax : + 33.01.41.19.17.20
+E-mail : olaer@olaer.com
+www.olaer.com
+Agence OLAER
+4 rue J.L Calderon
+69120 Vaulx en Velin
+Tel : 04.72.04.68.05
+Fax : 04.72.04.62.32
+Germany
+Olaer Industries GmbH
+Zum Gunterstal 4
+DE – 66440 Blieskastel
+Tel :  + 49.6842 9204-12
+Fax : + 49.6842 9204-15
+E-mail : info@olaer.de
+Great Britain
+Fawcett Christie Hydraulics Ltd
+Sandycroft Industrial Estate
+Chester Road, Sandycroft
+Deeside, Flintshire CH5 2QP
+North Wales U.K
+Tel :  + 44 1244 535515
+Fax : + 44 1244 533002
+E-mail : sales@fch.co.uk
+www. fch.co.uk
+Holland
+Olaer Nederland B.V.
+De Lind 10, Postbus 75
+NL-4840 AB Prinsenbeek
+Tel :  + 31 76-5412453
+Fax : + 31 76-5411502
+E-mail : info@olaer.nl
+http://www.olaer.nl
+India
+Fawcett Christie
+Hydraulics Ltd
+C-30, Shankara Park
+Shankarapuram
+Bangalore 560 004
+Tel : +91 80 6610508
+Fax : +91 80 6611716
+E-mail : ipebler@bgl.vsnl.net.in
+Italy
+Olaer Italiana S.p.A.
+Strada Fantasia 83
+IT – 10040 Leini
+(Torino)
+Tel :  + 39 011 991.85.11
+Fax : + 39 011 998.02.02
+E-mail :olacom@olaer.it
+Korea
+Hyundai Olaer Hydraulic Co. Ltd
+2NA-702 Shiwha Industrial Group
+Jungwang Dong
+Shihungsi Kyunggido 429-450
+Tel  :  + 82.345.499.0797-8
+Fax :  + 82.345.499.2249
+Norway
+Oiltech AS
+Dynamitveien 23, PB 133
+NO-1401 Ski
+Tel :  + 47 64 87 42 65
+Fax : + 47 64 87 43 21
+E-mail : oiltech@oiltech.no
+Poland
+Oiltech Polska
+ul. Grochowska 168
+PL-04357 WARSZAWA
+Tel :  + 48 22 612 04 73
+Fax : + 48 22 610 74 82
+South Africa
+Fawcett Christie Hydraulics SA (PTY) 
+LTD
+c/o Rolton Products CC
+Po Box 43013
+ZA Industria 2042
+Roodeport – South Africa
+Tel  : +27.11.474.30.38
+Fax : +27.11.474.83.84
+Spain
+Olaer Oiltech Iberica S.A.
+Travesia Industrial 29
+08907 L’Hospitalet de Llobregat
+(Barcelona)
+Tel  : + 34.933.368.900
+Fax : + 34.933.357.186
+E-mail : olaer@olaer.es
+Site : www.olaer.es
+Sweden
+Oiltech AB Förrådsvägen 2
+SE- 181 41 Lidingö
+Tel :  + 46 8 636 07 00
+Fax : + 46 8 767 97 56
+E-mail : info@oiltech.se
+www.oiltech.se
+Slovakia
+Ekotechnik s.r.o.
+Jilemnického 8
+SK-03601 Martin
+Slovensko
+Tel. 00421 842 4239743
+Fax :  00421 842 4136773
+ 
+Switzerland
+Olaer (Schweiz)AG Bonnstraße 3
+CH-3186 Düdingen
+Tel :  + 41 26 492 70 00
+Fax : + 41 26 492 70 70
+E-mail : info@olaer.ch
+www.olaer.ch
+USA
+Oil Air Hydraulics Inc.
+11505 W Little York Rd.
+Houston, Texas 77041
+Tel  :  +1 713 937-8900
+Fax : + 1 713 937-0438
+E-mail : sales@oilairhydraulics.com
+www.fl uidpower.com
+Design : cl. Olaer Australia - Dec 2004
+R
+
+===== PAGE 55 =====
+Pump Drive Service
+Manual
+COMPONENT TECHNICAL
+MANUAL
+Pump Drive Service Manual
+CTM57 15APR03 (ENGLISH)
+Funk Manufacturing Company
+LITHO IN U.S.A.
+
+===== PAGE 56 =====
+Introduction
+YZ07927,0000001
+–19–14DEC01–1/2
+FOREWORD
+Component Technical Manuals (CTM) are concise
+service guides for specific components. Component
+Technical Manuals are written as stand-alone manuals
+covering multiple machine applications.
+This manual is written for an experienced technician.
+Essential tools required for performing certain service
+work are identified in this manual and recommended
+for use.
+Refer to the Technical Manual produced by the
+Original Equipment Manufacturer for information on
+removing and installing the FUNK Pump Drive.
+NOTE: FUNK Manufacturing Company makes no
+warranty of any kind with regards to the
+material covered in this manual. Including, but
+not limited to, implied warranties or fitness for
+a particular purpose. FUNK Manufacturing
+Company shall not be liable for errors
+contained herein or for incidental or
+consequential damages in connection with the
+performance or the use of this manual.
+This manual contains SI Metric units of measure
+followed immediately by the U.S. customary units of
+measure.
+Information is organized into groups for the various
+components requiring service instruction. Each group
+is summarized listing all applicable essential tools,
+service equipment, torque values, specifications and
+other materials needed to do the job.
+All information, illustrations and specifications in this
+manual are based on the latest product information
+available at the time of production.
+NOTE: FUNK Manufacturing Company reserves the
+right to make changes at anytime without
+notice.
+Read the safety messages in the Safety Group of this
+manual and the Cautions presented throughout the
+text in this manual.
+This is the Safety Alert Symbol in the manual or
+on the machine, be alert to the possibility of personal
+injury.
+NOTE: If the FUNK equipment is included as part of
+the power transmission driveline of a vehicle,
+observe the following warning.
+WARNING VEHICLE RUNAWAY HAZARD Avoid
+serious or fatal injury. This transmission is not a
+braking system. Install it only if there is a braking
+system capable of stopping vehicle with a dead
+engine, disengaged transmission, or loss of hydrostatic
+retardation. Otherwise, vehicle may roll freely, resulting
+in loss of control.
+YZ07927,0000001
+–19–14DEC01–2/2
+YZ3874
+–UN–11MAR02
+NOTICE
+IMPORTANT: FUNK Pump Drives are shipped without
+oil. Do not operate until the unit has
+been properly serviced according to the
+instructions provided in this manual.
+The tag shown is attached to new FUNK gear driven
+Pump Drive units. The tag should not be removed until
+the unit has been properly serviced.
+CTM57 (15APR03)
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=2
+
+===== PAGE 57 =====
+Contents
+PUMP DRIVE
+Group 05—Safety
+Group 10—General Information
+Group 15—Lubrication and Maintenance
+Group 20—28000, 59000 And 61000 Series Pump
+INDX
+Drives
+Group 30—56000 Series Pump Drives
+Group 35—57000 Series Pump Drive
+Group 40—Clutch Adjustments
+Group 200—Other Materials, Specifications and
+Torque Values
+Group 499—Fabricated Tools
+All information, illustrations and specifications in this manual are based on
+the latest information available at the time of publication. The right is
+reserved to make changes at any time without notice.
+COPYRIGHT 2002
+DEERE & COMPANY
+Moline, Illinois
+All rights reserved
+A John Deere ILLUSTRUCTIONManual
+CTM57 (15APR03)
+i
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=1
+
+===== PAGE 58 =====
+Contents
+INDX
+CTM57 (15APR03)
+ii
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=2
+
+===== PAGE 59 =====
+PUMP DRIVE
+Contents
+Page
+Page
+Group 05—Safety . . . . . . . . . . . . . . . . . . . . . . . . 05-1
+Assemble and Install Engine Adapter . . . . . . . . . 20-11
+28000, 59000 and 61000 Triple Pump
+Group 10—General Information
+Drive with Disconnect Assembly . . . . . . . . . . . 20-14
+Pump Drive Series . . . . . . . . . . . . . . . . . . . . . . . . 10-1
+Assemble Gear Assembly . . . . . . . . . . . . . . . . . . 20-18
+Approximate Weights of Pump Drive Models. . . . . 10-2
+Install Pump Adapters . . . . . . . . . . . . . . . . . . . . . 20-20
+Obtaining Parts, Service or Replacement
+Assemble Disconnect Assembly . . . . . . . . . . . . . 20-22
+Pump Drive Units. . . . . . . . . . . . . . . . . . . . . . . . 10-4
+Assemble 28000 Disconnect Flanged Input
+Identification Plate. . . . . . . . . . . . . . . . . . . . . . . . . 10-5
+Assembly. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20-27
+General Repair Procedures. . . . . . . . . . . . . . . . . . 10-6
+Install Input Disconnect Assembly . . . . . . . . . . . . 20-30
+SAE Engine Flywheel Standards. . . . . . . . . . . . . . 10-8
+Assemble 28000 Flanged Shaft Input/Output
+SAE Engine Flywheel Housing Standards. . . . . . 10-10
+Assemblies . . . . . . . . . . . . . . . . . . . . . . . . . . . 20-31
+Service Factors . . . . . . . . . . . . . . . . . . . . . . . . . . 10-12
+Check Disconnect Assembly . . . . . . . . . . . . . . . . 20-35
+Group 30—56000 Series Pump Drives
+Group 15—Lubrication and Maintenance
+New Units . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15-1
+56000 Five Pump with Deep Sump and
+Lube Pump Remote Driven Assembly
+Recommended Oils. . . . . . . . . . . . . . . . . . . . . . . . 15-1
+Oil Grades. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15-1
+Procedure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30-1
+56000 Pump Drive Unit Mounting
+28000 Oil Capacities . . . . . . . . . . . . . . . . . . . . . . . 15-2
+56000 Oil Capacities . . . . . . . . . . . . . . . . . . . . . . . 15-3
+Positions and Oil Level Check Plugs (See *) . . . 30-2
+56000 Pump Port Location . . . . . . . . . . . . . . . . . . 30-3
+57000 Oil Capacities1 . . . . . . . . . . . . . . . . . . . . . . 15-4
+59000 Oil Capacities . . . . . . . . . . . . . . . . . . . . . . . 15-4
+Assemble 56000 Five Pump with Deep
+Sump and Lube Pump Remote Driven
+61000 Oil Capacities . . . . . . . . . . . . . . . . . . . . . . . 15-5
+Check Oil Level. . . . . . . . . . . . . . . . . . . . . . . . . . . 15-5
+Assembly. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30-4
+Assemble Rear Housing . . . . . . . . . . . . . . . . . . . . 30-4
+Change Oil . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15-6
+Oil and Grease Specifications . . . . . . . . . . . . . . . . 15-7
+Assemble Front Housing . . . . . . . . . . . . . . . . . . . . 30-8
+Install Front Housing . . . . . . . . . . . . . . . . . . . . . . 30-10
+Lubricate Clutch and Remote Input
+Grease Fittings . . . . . . . . . . . . . . . . . . . . . . . . . 15-8
+Assemble and Install Pump Drive Adapter . . . . . 30-13
+Pipe Plugs and Oil Passage . . . . . . . . . . . . . . . . 30-16
+Air Temperature Range1 . . . . . . . . . . . . . . . . . . . . 15-9
+Thermal Capacity . . . . . . . . . . . . . . . . . . . . . . . . . 15-9
+Oil Pump. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30-21
+Pressure Sensor . . . . . . . . . . . . . . . . . . . . . . . . . 30-21
+Oil Sump Temperatures . . . . . . . . . . . . . . . . . . . 15-10
+Oil Analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15-10
+Assemble Oil Pump Assembly . . . . . . . . . . . . . . 30-22
+Install Oil Restricting Orifice . . . . . . . . . . . . . . . . 30-28
+Velocity limits, Gear Driven Models. . . . . . . . . . . 15-10
+Extended Storage Procedures. . . . . . . . . . . . . . . 15-11
+Install Pump Adapter. . . . . . . . . . . . . . . . . . . . . . 30-28
+Group 35—57000 Series Pump Drive
+Group 20—28000, 59000 And 61000 Series Pump
+57000 Assembly Procedure . . . . . . . . . . . . . . . . . 35-1
+Drives
+Assemble Gear Assembly . . . . . . . . . . . . . . . . . . . 35-2
+28000, 59000 and 61000 Pump Drive Unit
+Install Output Pump Adapter . . . . . . . . . . . . . . . . . 35-7
+Mounting Positions and Oil Level Check Plugs
+Install Input Pump Adapter . . . . . . . . . . . . . . . . . 35-10
+(See*) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20-1
+Assemble Engine Adapter. . . . . . . . . . . . . . . . . . 35-13
+28000, 59000, 61000 Pump Port Location . . . . . . 20-3
+57000 Oil Pump Assembly . . . . . . . . . . . . . . . . . 35-17
+28000, 59000 and 61000 Double Pump Drive
+Assembly Procedure . . . . . . . . . . . . . . . . . . . . . 20-4
+Assemble and Install Gear Assembly . . . . . . . . . . 20-7
+Group 40—Clutch Adjustments
+Clutch Assembly Theory of Operation . . . . . . . . . . 40-1
+Install Pump Adapter. . . . . . . . . . . . . . . . . . . . . . . 20-8
+Install Input Gear Assembly . . . . . . . . . . . . . . . . . 20-9
+Continued on next page
+Install Dipstick Assembly. . . . . . . . . . . . . . . . . . . 20-10
+CTM57 (15APR03)
+1
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=1
+
+===== PAGE 60 =====
+Contents
+Page
+Typical Clutch Assemblies Used with Funk
+Pump Drives . . . . . . . . . . . . . . . . . . . . . . . . . . . 40-2
+Check Clutch Adjustment . . . . . . . . . . . . . . . . . . . 40-4
+Check Clutch Adjustment Type SL-111/211 . . . . . 40-7
+Adjust Clutch Type SL-211 (Spring
+Loaded Clutch) . . . . . . . . . . . . . . . . . . . . . . . . . 40-8
+Exploded View of Single Plate Clutch
+Assembly. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40-9
+Exploded View of Double Plate Clutch
+Assembly. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40-10
+Group 200—Other Materials, Specifications and
+Torque Values
+Other Material . . . . . . . . . . . . . . . . . . . . . . . . . . . 200-1
+Group 16 Specifications for 28000, 59000,
+and 61000 Series Pump Drives . . . . . . . . . . . . 200-3
+Group 17 Specifications 56000 Series
+Pump Drives . . . . . . . . . . . . . . . . . . . . . . . . . . 200-5
+Group 18 Specifications 57000 Series
+Pump Drives . . . . . . . . . . . . . . . . . . . . . . . . . . 200-6
+Group 20 Specifications Clutch Adjustments . . . 200-6
+Conversion Chart (English to Metric). . . . . . . . . . 200-7
+Unified Inch Bolt and Cap Screw Torque
+Values . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 200-9
+Metric Bolt and Cap Screw Torque Values . . . . 200-10
+Suggested Wrenching Torque for Tapered
+Pipe Thread1 . . . . . . . . . . . . . . . . . . . . . . . . . 200-11
+Service Recommendations for Fittings,
+O-Ring and Hoses1 . . . . . . . . . . . . . . . . . . . . 200-12
+Group 499—Fabricated Tools
+Seal Driver . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 499-1
+Seal Driver 59000 Series . . . . . . . . . . . . . . . . . . 499-2
+Dipstick Plug Driver. . . . . . . . . . . . . . . . . . . . . . . 499-3
+Dipstick Tube Driver . . . . . . . . . . . . . . . . . . . . . . 499-4
+Dipstick Tube Driver 56000 and 57000 Series . . 499-5
+Bushing Driver Disconnect Sleeve. . . . . . . . . . . . 499-5
+CTM57 (15APR03)
+2
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=2
+
+===== PAGE 61 =====
+Group 05
+Safety
+05
+1
+DX,ALERT
+–19–29SEP98–1/1
+Recognize Safety Information
+T81389
+–UN–07DEC88
+This is a safety-alert symbol. When you see this symbol
+on your machine or in this manual, be alert to the
+potential for personal injury.
+Follow recommended precautions and safe operating
+practices.
+DX,FLAME
+–19–29SEP98–1/1
+Handle Fluids Safely—Avoid Fires
+TS227
+–UN–23AUG88
+When you work around fuel, do not smoke or work near
+heaters or other fire hazards.
+Store flammable fluids away from fire hazards. Do not
+incinerate or puncture pressurized containers.
+Make sure machine is clean of trash, grease, and debris.
+Do not store oily rags; they can ignite and burn
+spontaneously.
+DX,SPARKS
+–19–03MAR93–1/1
+Prevent Battery Explosions
+TS204
+–UN–23AUG88
+Keep sparks, lighted matches, and open flame away from
+the top of battery. Battery gas can explode.
+Never check battery charge by placing a metal object
+across the posts. Use a volt-meter or hydrometer.
+Do not charge a frozen battery; it may explode. Warm
+battery to 16°C (60°F).
+CTM57 (15APR03)
+05-1
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=7
+
+===== PAGE 62 =====
+Safety
+05
+2
+DX,FIRE2
+–19–03MAR93–1/1
+Prepare for Emergencies
+TS291
+–UN–23AUG88
+Be prepared if a fire starts.
+Keep a first aid kit and fire extinguisher handy.
+Keep emergency numbers for doctors, ambulance service,
+hospital, and fire department near your telephone.
+DX,POISON
+–19–21APR93–1/1
+Prevent Acid Burns
+TS203
+–UN–23AUG88
+Sulfuric acid in battery electrolyte is poisonous. It is strong
+enough to burn skin, eat holes in clothing, and cause
+blindness if splashed into eyes.
+Avoid the hazard by:
+1. Filling batteries in a well-ventilated area.
+2. Wearing eye protection and rubber gloves.
+3. Avoiding breathing fumes when electrolyte is added.
+4. Avoiding spilling or dripping electrolyte.
+5. Use proper jump start procedure.
+If you spill acid on yourself:
+1. Flush your skin with water.
+2. Apply baking soda or lime to help neutralize the acid.
+3. Flush your eyes with water for 15—30 minutes. Get
+medical attention immediately.
+If acid is swallowed:
+1. Do not induce vomiting.
+2. Drink large amounts of water or milk, but do not
+exceed 2 L (2 quarts).
+3. Get medical attention immediately.
+CTM57 (15APR03)
+05-2
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=8
+
+===== PAGE 63 =====
+Safety
+05
+3
+DX,MSDS,NA
+–19–03MAR93–1/1
+Handle Chemical Products Safely
+TS1132
+–UN–26NOV90
+Direct exposure to hazardous chemicals can cause
+serious injury. Potentially hazardous chemicals used with
+John Deere equipment include such items as lubricants,
+coolants, paints, and adhesives.
+A Material Safety Data Sheet (MSDS) provides specific
+details on chemical products: physical and health hazards,
+safety procedures, and emergency response techniques.
+Check the MSDS before you start any job using a
+hazardous chemical. That way you will know exactly what
+the risks are and how to do the job safely. Then follow
+procedures and recommended equipment.
+(See your John Deere dealer for MSDS’s on chemical
+products used with John Deere equipment.)
+DX,FLUID
+–19–03MAR93–1/1
+Avoid High-Pressure Fluids
+X9811
+–UN–23AUG88
+Escaping fluid under pressure can penetrate the skin
+causing serious injury.
+Avoid the hazard by relieving pressure before
+disconnecting hydraulic or other lines. Tighten all
+connections before applying pressure.
+Search for leaks with a piece of cardboard. Protect hands
+and body from high pressure fluids.
+If an accident occurs, see a doctor immediately. Any fluid
+injected into the skin must be surgically removed within a
+few hours or gangrene may result. Doctors unfamiliar with
+this type of injury should reference a knowledgeable
+medical source. Such information is available from Deere
+& Company Medical Department in Moline, Illinois, U.S.A.
+CTM57 (15APR03)
+05-3
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=9
+
+===== PAGE 64 =====
+Safety
+05
+4
+DX,PARK
+–19–04JUN90–1/1
+Park Machine Safely
+TS230
+–UN–24MAY89
+Before working on the machine:
+• Lower all equipment to the ground.
+• Stop the engine and remove the key.
+• Disconnect the battery ground strap.
+• Hang a ’DO NOT OPERATE’ tag in operator station.
+DX,LOWER
+–19–17FEB99–1/1
+Support Machine Properly
+TS229
+–UN–23AUG88
+Always lower the attachment or implement to the ground
+before you work on the machine. If you must work on a
+lifted machine or attachment, securely support the
+machine or attachment. If left in a raised position,
+hydraulically supported devices can settle or leak down.
+Do not support the machine on cinder blocks, hollow tiles,
+or props that may crumble under continuous load. Do not
+work under a machine that is supported solely by a jack.
+Follow recommended procedures in this manual.
+When implements or attachments are used with a tractor,
+always follow safety precautions listed in the implement
+operator’s manual.
+DX,WEAR
+–19–10SEP90–1/1
+Wear Protective Clothing
+TS206
+–UN–23AUG88
+Wear close fitting clothing and safety equipment
+appropriate to the job.
+Prolonged exposure to loud noise can cause impairment
+or loss of hearing.
+Wear a suitable hearing protective device such as
+earmuffs or earplugs to protect against objectionable or
+uncomfortable loud noises.
+Operating equipment safely requires the full attention of
+the operator. Do not wear radio or music headphones
+while operating machine.
+CTM57 (15APR03)
+05-4
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=10
+
+===== PAGE 65 =====
+Safety
+05
+5
+DX,CLEAN
+–19–04JUN90–1/1
+Work in Clean Area
+T6642EJ
+–UN–18OCT88
+Before starting a job:
+• Clean work area and machine.
+• Make sure you have all necessary tools to do your job.
+• Have the right parts on hand.
+• Read all instructions thoroughly; do not attempt
+shortcuts.
+DX,LOOSE
+–19–04JUN90–1/1
+Service Machines Safely
+TS228
+–UN–23AUG88
+Tie long hair behind your head. Do not wear a necktie,
+scarf, loose clothing, or necklace when you work near
+machine tools or moving parts. If these items were to get
+caught, severe injury could result.
+Remove rings and other jewelry to prevent electrical
+shorts and entanglement in moving parts.
+DX,AIR
+–19–17FEB99–1/1
+Work In Ventilated Area
+TS220
+–UN–23AUG88
+Engine exhaust fumes can cause sickness or death. If it is
+necessary to run an engine in an enclosed area, remove
+the exhaust fumes from the area with an exhaust pipe
+extension.
+If you do not have an exhaust pipe extension, open the
+doors and get outside air into the area
+DX,LIGHT
+–19–04JUN90–1/1
+Illuminate Work Area Safely
+TS223
+–UN–23AUG88
+Illuminate your work area adequately but safely. Use a
+portable safety light for working inside or under the
+machine. Make sure the bulb is enclosed by a wire cage.
+The hot filament of an accidentally broken bulb can ignite
+spilled fuel or oil.
+CTM57 (15APR03)
+05-5
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=11
+
+===== PAGE 66 =====
+Safety
+05
+6
+DX,SIGNS1
+–19–04JUN90–1/1
+Replace Safety Signs
+TS201
+–UN–23AUG88
+Replace missing or damaged safety signs. See the
+machine operator’s manual for correct safety sign
+placement.
+DX,LIFT
+–19–04JUN90–1/1
+Use Proper Lifting Equipment
+TS226
+–UN–23AUG88
+Lifting heavy components incorrectly can cause severe
+injury or machine damage.
+Follow recommended procedure for removal and
+installation of components in the manual.
+DX,DUST
+–19–15MAR91–1/1
+Avoid Harmful Asbestos Dust
+TS220
+–UN–23AUG88
+Avoid breathing dust that may be generated when
+handling components containing asbestos fibers. Inhaled
+asbestos fibers may cause lung cancer.
+Components in products that may contain asbestos fibers
+are brake pads, brake band and lining assemblies, clutch
+plates, and some gaskets. The asbestos used in these
+components is usually found in a resin or sealed in some
+way. Normal handling is not hazardous as long as
+airborne dust containing asbestos is not generated.
+Avoid creating dust. Never use compressed air for
+cleaning. Avoid brushing or grinding material containing
+asbestos. When servicing, wear an approved respirator. A
+special vacuum cleaner is recommended to clean
+asbestos. If not available, apply a mist of oil or water on
+the material containing asbestos.
+Keep bystanders away from the area.
+CTM57 (15APR03)
+05-6
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=12
+
+===== PAGE 67 =====
+Safety
+05
+7
+DX,TORCH
+–19–03MAR93–1/1
+Avoid Heating Near Pressurized Fluid Lines
+TS953
+–UN–15MAY90
+Flammable spray can be generated by heating near
+pressurized fluid lines, resulting in severe burns to
+yourself and bystanders. Do not heat by welding,
+soldering, or using a torch near pressurized fluid lines or
+other flammable materials. Pressurized lines can be
+accidentally cut when heat goes beyond the immediate
+flame area.
+DX,PAINT
+–19–03MAR93–1/1
+Remove Paint Before Welding or Heating
+TS220
+–UN–23AUG88
+Avoid potentially toxic fumes and dust.
+Hazardous fumes can be generated when paint is heated
+by welding, soldering, or using a torch.
+Do all work outside or in a well ventilated area. Dispose of
+paint and solvent properly.
+Remove paint before welding or heating:
+• If you sand or grind paint, avoid breathing the dust.
+Wear an approved respirator.
+• If you use solvent or paint stripper, remove stripper with
+soap and water before welding. Remove solvent or
+paint stripper containers and other flammable material
+from area. Allow fumes to disperse at least 15 minutes
+before welding or heating.
+CTM57 (15APR03)
+05-7
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=13
+
+===== PAGE 68 =====
+Safety
+05
+8
+DX,REPAIR
+–19–17FEB99–1/1
+Use Proper Tools
+TS779
+–UN–08NOV89
+Use tools appropriate to the work. Makeshift tools and
+procedures can create safety hazards.
+Use power tools only to loosen threaded parts and
+fasteners.
+For loosening and tightening hardware, use the correct
+size tools. DO NOT use U.S. measurement tools on
+metric fasteners. Avoid bodily injury caused by slipping
+wrenches.
+Use only service parts meeting John Deere specifications.
+DX,SAFE,TOOLS
+–19–10OCT97–1/1
+Construct Dealer-Made Tools Safely
+LX1016749
+–UN–01JUL97
+Faulty or broken tools can result in serious injury. When
+constructing tools, use proper, quality materials, and good
+workmanship.
+Do not weld tools unless you have the proper equipment
+and experience to perform the job.
+CTM57 (15APR03)
+05-8
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=14
+
+===== PAGE 69 =====
+Safety
+05
+9
+DX,DRAIN
+–19–03MAR93–1/1
+Dispose of Waste Properly
+TS1133
+–UN–26NOV90
+Improperly disposing of waste can threaten the
+environment and ecology. Potentially harmful waste used
+with John Deere equipment include such items as oil, fuel,
+coolant, brake fluid, filters, and batteries.
+Use leakproof containers when draining fluids. Do not use
+food or beverage containers that may mislead someone
+into drinking from them.
+Do not pour waste onto the ground, down a drain, or into
+any water source.
+Air conditioning refrigerants escaping into the air can
+damage the Earth’s atmosphere. Government regulations
+may require a certified air conditioning service center to
+recover and recycle used air conditioning refrigerants.
+Inquire on the proper way to recycle or dispose of waste
+from your local environmental or recycling center, or from
+your John Deere dealer.
+DX,LIVE
+–19–25SEP92–1/1
+Live With Safety
+TS231
+–19–07OCT88
+Before returning machine to customer, make sure
+machine is functioning properly, especially the safety
+systems. Install all guards and shields.
+CTM57 (15APR03)
+05-9
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=15
+
+===== PAGE 70 =====
+Safety
+05
+10
+CTM57 (15APR03)
+05-10
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=16
+
+===== PAGE 71 =====
+Group 10
+General Information
+10
+1
+YZ07927,0000056
+–19–08MAR02–1/1
+Pump Drive Series
+Series 61000
+• Input power: 135 hp (max.)
+• Input torque: 355 lb-ft. (max)
+• Output power: 95 hp (max.) (per pump pad)
+• Output torque: 225 lb-ft (max.) (per pump pad)
+• Input or output speed: 3000 rpm (max.)
+• 2 & 3 pump drives
+• SAE pump sizes: A, B, C
+Series 28000
+• Input power: 360 hp (max.)
+• Input torque: 650 lb-ft. (max)
+• Output power: 325 hp (max.) (per pump pad)
+• Output torque: 575 lb-ft (max.) (per pump pad)
+• Input or output speed: 3000 rpm (max.)
+• 1, 2 & 3 pump drives
+• SAE pump sizes: A, B, C, D
+Series 59000
+• Input power: 700 hp (max.)
+• Input torque: 1250 lb-ft. (max)
+• Output power: 360 hp (max.) (per pump pad)
+• Output torque: 650 lb-ft. (max.) (per pump pad)
+• Input or output speed: 3000 rpm (max.)
+• 2, 3 & 4 pump drives
+• SAE pump sizes: A, B, C, D
+Series 57000
+• Input power: 950 hp (max.)
+• Input torque: 2000 lb-ft. (max)
+• Output power: 950 hp (max.) (per pump pad)
+• Output torque: 2000 lb-ft (max.) (per pump pad)
+• Input or output speed: 2500 rpm (max.)
+• 4 pump drives
+• SAE pump sizes: C, D, E
+Series 56000
+• Input power: 950 hp (max.)
+• Input torque: 2000 lb-ft. (max)
+• Output power: 950 hp (max.) (per pump pad)
+• Output torque: 2000 lb-ft (max.) (per pump pad)
+• Input or output speed: 2500 rpm (max.)
+• 2, 3, 4 and 5 pump drives
+• SAE pump sizes: D, E, F
+CTM57 (15APR03)
+10-1
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=17
+
+===== PAGE 72 =====
+General Information
+10
+2
+YZ07927,0000045
+–19–08FEB02–1/2
+Approximate Weights of Pump Drive Models
+APPROXIMATE WEIGHTS OF PUMP DRIVE MODELS
+Current Model
+Replaced Model
+Type of Input
+Number of Pumps
+Approximate Weights
+61SXPXX2XX
+612P
+Plate
+2
+40 kg (90 lbs)
+61XX2XX
+612MK MN
+Independent
+2
+27 kg (60 lbs)
+61SXCXX2XX
+612C
+clutch
+2
+54 kg (120 lbs)
+61SXPXX3XXX
+613P
+plate
+3
+50 (110)
+61MX3XXX
+613MK MN
+independent
+3
+36 kg (80 lbs)
+61SXCXX3XXX
+613C
+clutch
+3
+63 kg (140 lbs)
+28105X
+28105
+Plate
+1
+23 kg (50 lbs)
+28TXXXX
+28600
+Clutch
+1
+54 kg (120 lbs)
+28101XA
+28101
+Plate
+1
+54 kg (120 lbs)
+28103XA
+28103
+Independent
+1
+50 kg (110 lbs)
+28275XA
+28275
+Clutch
+1
+79 kg (175 lbs)
+28102XA
+28102
+Plate
+2
+72 kg (160 lbs)
+28104XA
+28104
+Independent
+2
+68 kg (150 lbs)
+28180XA
+28180
+Clutch
+2
+97 kg (215 lbs)
+28211XA
+28211
+Plate
+3
+99 kg (220 lbs)
+28212XA
+28212
+Independent
+3
+95 kg (210 lbs)
+28213XA
+28213
+Clutch
+3
+124 kg (275 lbs)
+592PXXPXX
+592P
+Plate
+2
+90 kg (200 lbs)
+592PFX
+592M
+Independent
+2
+79 kg (175 lbs)
+592PXXCXX
+592C
+Clutch
+2
+126 kg (280 lbs)
+593PXXPXXX
+593P
+Plate
+3
+131 kg (290 lbs)
+593PFXX
+593M
+Independent
+3
+120 kg (265 lbs)
+593PXXCXXX
+593C
+Clutch
+3
+167 kg (370 lbs)
+594PXXPXXX
+594P
+Plate
+4
+153 kg (340 lbs)
+594PFXX
+594M
+Independent
+4
+142 kg (315 lbs)
+594PXXCXXX
+594C
+Clutch
+4
+189 kg (420 lbs)
+56002X
+56002
+Plate
+2
+203 kg (450 lbs)
+56003X
+56003
+Independent
+2
+192 kg (425 lbs)
+56001X
+56001
+Clutch
+2
+270 kg (600 lbs)
+56005X
+56005
+Plate
+3
+248 kg (550 lbs)
+56006X
+56006
+Independent
+3
+237 kg (525 lbs)
+56004X
+56004
+Clutch
+3
+315 kg (700 lbs)
+56012X
+56012
+Plate
+5
+277 kg (615 lbs)
+56007X
+56007
+Independent
+3
+216 kg (480 lbs)
+56011X
+56011
+Clutch
+5
+349 kg (775 lbs)
+56008X
+56008
+Independent
+4
+216 kg (480 lbs)
+56009X
+56009
+Independent
+5
+261 kg (580 lbs)
+CTM57 (15APR03)
+10-2
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=18
+Continued on next page
+
+===== PAGE 73 =====
+General Information
+10
+3
+YZ07927,0000045
+–19–08FEB02–2/2
+APPROXIMATE WEIGHTS OF PUMP DRIVE MODELS
+56013X
+56013
+Independent
+5
+261 kg (580 lbs)
+56016X
+-
+Plate
+3
+327 kg (725 lbs)
+56018X
+-
+Clutch
+3
+410 kg (910 lbs)
+56019X
+-
+Independent
+3
+315 kg (700 lbs)
+5714PXXXXX
+Plate
+4
+329 kg (725 lbs)
+5714RXXXXX
+Independent
+4
+318 kg (700 lbs)
+5714CXXXXX
+Clutch
+4
+352 kg (775 lbs)
+5716PXXXXX
+Plate
+4
+350 kg (770 lbs)
+5716RXXXXX
+Independent
+4
+334 kg (735 lbs)
+5716CXXXXX
+Clutch
+4
+418 kg (920 lbs)
+NOTE: Actual weight may vary depending on options
+applied.
+CTM57 (15APR03)
+10-3
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=19
+
+===== PAGE 74 =====
+General Information
+10
+4
+YZ07927,000000E
+–19–04FEB02–1/1
+Obtaining Parts, Service or Replacement Pump Drive Units
+FUNK offers parts, service and complete units through
+an extensive network of Authorized Service Centers
+and Pump Drive Distributors. These facilities sell
+genuine FUNK replacements and have mechanics
+trained to service FUNK products.
+Funk Service Center and Distributor Locations
+NOTE: If you have any questions about the service or
+product provided by a FUNK Authorized
+Service Center or Distributor you should
+contact the FUNK Service Manager.
+To obtain a complete list of FUNK Service Centers and
+Distributors contact:
+• FUNK Manufacturing Company
+• Industrial Park Hwy 169 N.
+• PO Box 577
+• Coffeyville, KS 67337-0577
+• Phone 800-844-1337
+• Fax (620)-252-3253
+Ordering Information
+FUNK gear driven Pump Drives have an identification
+plate attached to the main housing of the unit.
+The identification plate has the following information:
+• Model number
+• Spec number
+• Serial number
+• Equipment number
+Record this information and have available when
+contacting the FUNK Service Center or Distributor.
+NOTE: Prior to the standardization by FUNK for
+assigning Spec and Serial Numbers by Pump
+Drive Product Distributors. Some Pump Drives
+have been assembled by FUNK Distributors
+and assigned Spec and Serial Numbers that
+may not be readily identifiable by other FUNK
+Distributors or Service Centers. If the Spec or
+Serial number causes a question, contact
+FUNK for information. A FUNK Service
+Coordinator will help in obtaining service or
+parts for your pump drive needs.
+CTM57 (15APR03)
+10-4
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=20
+
+===== PAGE 75 =====
+General Information
+10
+5
+YZ07927,000005C
+–19–21MAR02–1/1
+Identification Plate
+YZ3862
+–UN–08MAR02
+Record the information from the plate on your Pump Drive
+in the blank areas of the drawing above for future
+reference.
+NOTE: Some FUNK Pump Drives such as the single
+pump, direct drive models are composed of only a
+few individual parts and do not have a
+identification plate. The parts are stamped or
+marked with a number.
+Cast or forged numbers on a part may relate to
+the material the part was made from and may not
+be the finished part number. Look for other
+stamped, etched or inked on numbers.
+IMPORTANT: Apply a mask to the identification plate
+before painting the Pump Drive.
+CTM57 (15APR03)
+10-5
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=21
+
+===== PAGE 76 =====
+General Information
+10
+6
+YZ07927,0000077
+–19–19APR02–1/1
+General Repair Procedures
+NOTE: Before beginning the repair, review the
+following guidelines. These are provided to
+emphasize the need for attention to detail and
+care when servicing the Transmission
+assembly.
+Thoroughly clean the outside before disassembly.
+Handle parts carefully to prevent nicking or burring
+machined surfaces.
+Inspection Before Disassembly.
+Inspect the gears, shafts and bearing before removal
+as follows:
+1. Wipe the lubricant from the internal working parts
+and visually inspect the parts for excessive wear or
+damage.
+2. Inspect the gears for roughness.
+3. Inspect the gear teeth for signs of scoring,
+abnormal wear, or nicks/chips.
+Cleaning and Inspection
+Clean all parts with clean solvent and use
+moisture-free air for drying.
+Bearings
+Never dry bearings with compressed air. Spinning a
+bearing without lubrication can damage the bearing.
+Clean bearings with clean solvent, dry thoroughly, and
+oil before inspection. Inspect bearings for roughness of
+rotation and excessive wear of rollers.
+Inspect bearing cups for excessive wear.
+Never install used bearing into a unit you are repairing.
+Always use new bearings.
+Shafts
+Inspect the shaft bearing and seal surfaces for wear or
+damage.
+Inspect shafts and replace if excessively worn or
+damaged.
+Gear Assemblies
+Examine the gear teeth for excessive wear. Replace
+as necessary.
+Fasteners and Tightening
+Fasteners must be tightened to the specified torque.
+Fasteners must be replaced with the same property
+class (grade).
+Follow the specified tightening pattern when listed.
+Different models of transmission and Early Version
+Transmissions may have a different torque
+specification and fastener than Later Version
+Transmissions. Check the model number and/or the
+fastener removed and use the correct torque
+specification and fastener.
+Assembly
+Use the specified grease when installing seals.
+During assembly, each part should be lubricated with
+clean hydraulic oil.
+CTM57 (15APR03)
+10-6
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=22
+
+===== PAGE 77 =====
+General Information
+10
+7
+CTM57 (15APR03)
+10-7
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=23
+
+===== PAGE 78 =====
+General Information
+10
+8
+YZ07927,0000014
+–19–05FEB02–1/2
+SAE Engine Flywheel Standards
+YZ3875
+–UN–11MAR02
+This SAE standard defines flywheel configuration for
+industry standardization, interchangeability, and
+compatibility.
+For industrial power take-offs with driving-ring-type
+over center clutches see SAE J621.
+For engine mounted torque converters without front
+disconnect clutch see SAE J927.
+IMPORTANT: “E” Dim. is the Depth of pilot bore
+from flywheel housing face to
+shoulder on flywheel or to
+crankshaft flange face.
+Phantom lines indicate clearance
+required for clutch and marine gears.
+Crankshaft bolts, etc. must not
+project beyond this line.
+Dimensions and tolerances shown are millimeter
+(inch).
+CTM57 (15APR03)
+10-8
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=24
+Continued on next page
+
+===== PAGE 79 =====
+General Information
+10
+9
+YZ07927,0000014
+–19–05FEB02–2/2
+NOTE: Suggested tolerances are to be measured on
+assembled engine; for measuring procedure,
+see SAE J1033.
+CLUTCH No.
+A
+Bab
+C
+D
+E
+F
+6 1/2
+184.2 (7.25)
+215.90 (8.500)
+200.02 (7.875)
+127.0 (5.00)
+71.4 (2.81)
+63.5 (2.50)
+7 1/2
+206.2 (8.12)
+241.30 (9.500)
+222.25 (8.750)
+71.4 (2.81)
+63.5 (2.50)
+8
+225.6 (8.88)
+263.52 (10.375)
+244.48 (9.625)
+100.1 (3.94)
+76.2 (3.00)
+10
+276.4 (10.88)
+314.32 (12.375)
+295.28 (11.625)
+196.8 (7.75)
+100.1 (3.94)
+76.2 (3.00)
+11 1/2
+314.5 (12.38)
+352.42 (13.875)
+333.38 (13.125)
+203.2 (8.00)
+100.1 (3.94)
+14
+409.4 (16.12)
+466.72 (18.375)
+438.15 (17.250)
+222.2 (8.75)
+100.1 (3.94)
+101.6 (4.00)
+16
+460.2 (18.12)
+517.52 (20.375)
+488.95 (19.250)
+254.0 (10.00)
+100.1 (3.94)
+104.6 (4.12)
+18
+4968.3 (19.62)
+571.50 (22.500)
+542.92 (21.375)
+100.1 (3.94)
+104.6 (4.12)
+21
+584.2 (23.00)
+673.10 (26.500)
+641.35 (25.250)
+100.1 (3.94)
+146.0 (5.75)
+24
+644.7 (25.38)
+733.42 (28.875)
+692.15 (27.250)
+100.1 (3.94)
+146.0 (5.75)
+CLUTCH
+NUMBER OF
+G
+H
+J
+Kc
+Lbc
+HOLE SIZE
+No.
+HOLES
+6 1/2
+30.2 (1.19)
+12.7 (0.50)
+9.7 (0.38)
+17.5 (0.69)
+52.000 (2.0472)
+6
+5/16-18
+7 1/2
+30.2 (1.19)
+12.7 (0.50)
+12.7 (0.50)
+17.5 (0.69)
+52.000 (2.0472)
+8
+5/16-18
+8
+62.0 (2.44)
+12.7 (0.50)
+12.7 (0.50)
+19.0 (0.75)
+62.000 (2.4409)
+6
+3/8-16
+10
+53.8 (2.12)
+15.7 (0.62)
+12.7 (0.50)
+28.4 (1.12)
+72.000 (2.8346)
+8
+3/8-16
+11 1/2
+39.6 (1.56)
+28.4 (1.12)
+22.4 (0.88)
+31.8 (1.25)
+72.000 (2.8346)
+8
+3/8-16
+14
+25.4 (1.00)
+28.4 (1.12)
+22.4 (0.88)
+38.1 (1.50)
+80.000 (3.1496)
+8
+1/2-13
+16
+15.7 (0.62)
+28.4 (1.12)
+22.4 (0.88)
+44.4 (1.75)
+100.000 (3.9370)
+8
+1/2-13
+18
+15.7 (0.62)
+31.8 (1.25)
+31.8 (1.25)
+44.4 (1.75)
+100.000 (3.9370)
+6
+5/8-11
+21
+0.0 (0.00)
+31.8 (1.25)
+31.8 (1.25)
+57.2 (2.25)
+130.000 (5.1181)
+12
+5/8-11
+24
+0.0 (0.00)
+31.8 (1.25)
+31.8 (1.25)
+57.2 (2.25)
+130.000 (5.1181)
+12
+3/4-10
+a
+Diameter tolerance of driving-ring pilot bore “B” is plus
+0.13 (0.005), minus 0.000; maximum eccentricity is
+0.13 (0.005) total indicator reading (see footnote b);
+face runout maximum total indicator reading is 0.0005
+times the measured diameter. Diameter tolerance for
+mating driving-ring, etc. pilot diameter is plus 0.000,
+minus 0.13 (0.005).
+b
+Eccenticity between driving-ring pilot bore “B” and pilot
+bearing bore “L” is not to exceed 0.20 (0.008) total
+indicator reading.
+c
+”K” is length of bore for pilot bearing; “L” is nominal
+diameter of bearing. Diameter and fit are to suit
+installation. Maximum eccentricity is 0.13 (0.005) total
+indicator reading. (See footnote b.)
+d
+Tapped holes shall be threaded in accordance with
+UNC Class 2B tolerances of ANSI B1.1 screw threads,
+and the minimum length of the thread engagement
+shall be 1.5 times the nominal diameter.
+CTM57 (15APR03)
+10-9
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=25
+
+===== PAGE 80 =====
+General Information
+10
+10
+YZ07927,0000015
+–19–05FEB02–1/2
+SAE Engine Flywheel Housing Standards
+This SAE standard defines flywheel housing and
+mating flange configuration for industry
+standardization, interchangeability, and compatibility.
+The table below and the drawing give dimensions for
+flywheel housings. The drawing shows spacing for
+eight, 12, and 16 bolt flange mounting patterns.
+Cap screw holes in the mating housing flanges shall
+be 1.19 (0.047) larger than the nominal diameter of the
+cap screws used with the flywheel housing.
+The diameter of the pilot on the flange of the mating
+housing shall be the same as the nominal diameter of
+the bore in the flywheel housing, the tolerances shall
+be +0.000 and -0.13 (0.005), and the maximum
+eccentricity shall be 0.064 (0.0025) [indicated runout
+0.13 (0.005)].
+The mating housing flange pilot diameter shall be 6.4
+(0.25) long, and its lead-in chamfer shall not exceed
+2.0 (0.08) in length. The fillet radius between the
+mounting flange face and the pilot diameter shall not
+exceed 1.0 (0.04) R.
+The maximum variation of the face of the mating
+housing flange from its true position, when rotated
+about its axis, shall be 0.064 (0.0025) [indicated runout
+0.13 (0.005)].
+Continued on next page
+CTM57 (15APR03)
+10-10
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=26
+
+===== PAGE 81 =====
+General Information
+10
+11
+YZ07927,0000015
+–19–05FEB02–2/2
+YZ3876
+–UN–11MAR02
+Dimensions and tolerances shown are millimeter
+(inch).
+TOLERANCE
+BORE
+NUMBER
+TAPPED
+BORE
+FACE
+SAE No.
+A
+DIAMETER
+B
+C
+E
+OF
+HOLE
+ECCENTRICITYDEVIATION
+0.00
+HOLES
+SIZE
+787.40
++0.25
+0.30
+882.6
+850.90
+100.1
+00
+0.30 (0.012)
+16
+1/2-13
+(31.000)
+(0.010)
+(0.012)
+(34.75)
+(33.500)
+(3.94)
+647.70
++0.25
+0.25
+711.2
+679.45
+100.1
+0
+0.25 (0.010)
+16
+1/2-13
+(25.500)
+(0.010)
+(0.010)
+(28.00)
+(26.750)
+(3.94)
+584.20
++0.20
+0.25
+647.7
+619.12
+100.1
+1/2
+0.25 (0.010)
+12
+1/2-13
+(23.000)
+(0.008)
+(0.010)
+(25.50)
+(24.375)
+(3.94)
++0.13
+0.20
+552.4
+530.22
+100.1
+1
+511.18
+0.20 (0.008)
+12
+7/16-14
+(0.005)
+(0.008)
+(21.75)
+(20.875)
+(3.94)
+447.68
++0.13
+0.20
+489.0
+466.72
+100.1
+2
+0.20 (0.008)
+12
+3/8-16
+(17.625)
+(0.005)
+(0.008)
+(19.25)
+(18.375)
+(3.94)
+409.58
++0.13
+0.20
+450.8
+428.62
+100.1
+3
+0.20 (0.008)
+12
+3/8-16
+(16.125)
+(0.005)
+(0.008)
+(17.75)
+(16.875)
+(3.94)
+361.95
++0.13
+0.15
+403.4
+381.00
+100.1
+4
+0.15 (0.006)
+12
+3/8-16
+(14.250)
+(0.005)
+(0.006)
+(15.88)
+(15.000)
+(3.94)
+314.32
++0.13
+0.15
+355.6
+333.38
+5
+0.15 (0.006)
+71.4 (2.81)
+8
+3/8-16
+(12.375)
+(0.005)
+(0.006)
+(14.00)
+(13.125)
+266.70
++0.13
+0.15
+307.8
+285.75
+6
+0.15 (0.006)
+71.4 (2.81)
+8
+3/8-16
+(10.500)
+(0.005)
+(0.006)
+(12.12)
+(11.250)
+CTM57 (15APR03)
+10-11
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=27
+
+===== PAGE 82 =====
+General Information
+10
+12
+YZ07927,0000017
+–19–05FEB02–1/1
+Service Factors
+Service factors represent the normal relationship between
+gear-design power rating and the continuous power
+requirements.
+The recommended service factors for various load
+classifications and duration of service are shown for
+several types of prime movers in the table below.
+PRIME MOVER
+DURATION OF SERVICE
+DRIVEN MACHINE LOAD CLASSIFICATION
+Uniform
+Moderate Shock
+Heavy Shock
+Electric Motor, Steam
+Occasional 1/2 hr. per
+turbine, or Hydraulic
+0.50
+0.80
+1.25
+day
+Motor
+Electric Motor, Steam
+turbine, or Hydraulic
+Intermittent 3 hr. per day
+0.80
+1.00
+1.50
+Motor
+Electric Motor, Steam
+Over 3 hr. up to and incl.
+turbine, or Hydraulic
+1.00
+1.25
+1.75
+10 hr. per day
+Motor
+Electric Motor, Steam
+turbine, or Hydraulic
+Over 10 hr. per day
+1.25
+1.50
+2.00
+Motor
+Multi-Cylinder Internal
+Occasional 1/2 hr. per
+0.80
+1.00
+1.50
+Combustion Engine
+day
+Multi-Cylinder Internal
+Intermittent 3 hr. per day
+1.00
+1.25
+1.75
+Combustion Engine
+Multi-Cylinder Internal
+Over 3 hr. up to and incl.
+1.25
+1.50
+2.00
+Combustion Engine
+10 hr. per day
+Multi-Cylinder Internal
+Over 10 hr. per day
+1.50
+1.75
+2.25
+Combustion Engine
+Single Cylinder Internal
+Occasional 1/2 hr. per
+1.00
+1.25
+1.75
+Combustion Engine
+day
+Single Cylinder Internal
+Intermittent 3 hr. per day
+1.25
+1.50
+2.00
+Combustion Engine
+Single Cylinder Internal
+Over 3 hr. up to and incl.
+1.50
+1.75
+2.25
+Combustion Engine
+10 hr. per day
+Single Cylinder Internal
+Over 10 hr. per day
+1.75
+2.00
+2.50
+Combustion Engine
+CTM57 (15APR03)
+10-12
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=28
+
+===== PAGE 83 =====
+Group 15
+Lubrication and Maintenance
+15
+1
+YZ07927,000001B
+–19–05FEB02–1/1
+New Units
+IMPORTANT: FUNK units are shipped without oil in
+the gear case. Do not remove the
+warning tag that is attached to the unit
+until the proper amount of the
+recommended oil has been installed.
+YZ07927,000004A
+–19–11FEB02–1/1
+Recommended Oils
+Gear Case
+• Oil Type- Any oil that meets or exceeds EP Gear
+Lubricant Spec
+Mil-L-2105C or API Classification GL-5
+• In applications where oil operating temperature may
+exceed 180°F (82 °C) FUNK approves using a synthetic
+oil meeting the above specifications.
+YZ07927,000004B
+–19–11FEB02–1/1
+Oil Grades
+1. Temperature below -10°F (-23°C) use 75W.
+2. Temperature above -10°F (-23°C) and up to 100 °F
+(37.8 °C) use 85W-90.
+3. Temperature above 100 °F (37.8 °C) use 85W-140.
+NOTE: Refer to Air Temperature Range Chart in this
+group for other oil recommendations.
+4. All FUNK forced lube units use JDM J20C oil.
+CTM57 (15APR03)
+15-1
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=29
+
+===== PAGE 84 =====
+Lubrication and Maintenance
+15
+2
+YZ07927,0000025
+–19–05FEB02–1/1
+28000 Oil Capacities
+OIL CAPACITIES, 28000 SERIES
+Pump Drive Model
+Mounting Position
+Oil Capacity
+28101X
+1 or 2
+1.77 L (1 7/8 qt)
+28101X
+3 or 4
+2.37 L (2-1/3 qt.)
+28103X
+1 or 2
+1.77 L (1 7/8 qt)
+28103X
+3 or 4
+2.37 L (2-1/3 qt.)
+28275X
+1 or 2
+1.77 L (1 7/8 qt)
+28275X
+3 or 4
+2.37 L (2-1/3 qt.)
+28102X
+1
+4.23 L (4-1/2 qt)
+28102X
+2
+1.77 L (1 7/8 qt)
+28104X
+1
+4.23 L (4-1/2 qt)
+28104X
+2
+1.77 L (1 7/8 qt)
+28180X
+1
+4.23 L (4-1/2 qt)
+28180X
+2
+1.77 L (1 7/8 qt)
+28211X
+1
+4.02 L (4-1/4 qt)
+28211X
+2
+2.59 L (2-3/4 qt
+28212X
+1
+4.02 L (4-1/4 qt)
+28212X
+2
+2.59 L (2-3/4 qt
+28213X
+1
+4.02 L (4-1/4 qt)
+28213X
+2
+2.59 L (2-3/4 qt
+2826XXXXX
+1
+4.26 L (4-1/2 qt)
+2826XXXXX
+2
+2.37 L (2-1/2 qt)
+NOTE: Oil capacities are approximate, to be used as a
+starting point when refilling. Use the oil level
+check plugs or dipstick gauge to insure proper oil
+fill for each mounting position.
+CTM57 (15APR03)
+15-2
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=30
+
+===== PAGE 85 =====
+Lubrication and Maintenance
+15
+3
+YZ07927,0000027
+–19–05FEB02–1/1
+56000 Oil Capacities
+OIL CAPACITIES, 56000 SERIES
+Pump Drive Model
+Mounting Position
+Oil Capacity
+56001X
+1
+8.52 L (9 qt)
+56002X
+1
+8.52 L (9 qt)
+56003X
+1
+8.52 L (9 qt)
+56004X
+1
+8.52 L (9 qt)
+56005X
+1
+8.52 L (9 qt)
+56006X
+1
+8.52 L (9 qt)
+56007X
+1
+8.52 L (9 qt)
+56008X
+1
+8.52 L (9 qt)
+56009X
+1
+8.52 L (9 qt)
+56011X
+1
+12.26 L (13 qt)
+56012X
+1
+12.26 L (13 qt)
+56013X
+1
+12.26 L (13 qt)
+56016X
+1
+9.46 L (10 qt)
+56018X
+1
+9.46 L (10 qt)
+56019X
+1
+9.46 L (10 qt)
+565LXRXa
+1
+19.87 L (21 qt)
+565LXXPXX
+1
+19.87 L (21 qt)
+565LXXCXX
+1
+19.87 L (21 qt)
+aUse JDM J20C for all 565L’s FUNK forced lube pump drive units.
+NOTE: Oil capacities are approximate, to be used as a
+starting point when refilling. Use the oil level
+check plugs or dipstick gauge to insure proper oil
+fill for each mounting position.
+CTM57 (15APR03)
+15-3
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=31
+
+===== PAGE 86 =====
+Lubrication and Maintenance
+15
+4
+YZ07927,0000088
+–19–02MAY02–1/1
+57000 Oil Capacities1
+OIL CAPACITIES, 57000 SERIES
+Pump Drive Model
+Mounting Position
+Oil Capacity
+5714PXXXXX
+1
+8.52 L(9 qt)
+5714RXXXXX
+1
+8.52 L (9 qt)
+5714CXXXXX
+1
+8.52 L (9 qt)
+5716PXXXXX
+1
+9.46 L (10 qt)
+5716RXXXXX
+1
+9.46 L (10 qt)
+5716CXXXXX
+1
+9.46 L (10 qt)
+1Use JDM J20C for all 57000 FUNK forced lube pump drive units.
+YZ07927,0000026
+–19–05FEB02–1/1
+59000 Oil Capacities
+OIL CAPACITIES, 59000 SERIES
+Pump Drive Model
+Mounting Position
+Oil Capacity
+592PXXXXXX
+1
+7.28 L (7-3/4 qt)
+592PXXXXXX
+2
+2.96 L (3-1/8 qt)
+593PXXXXXX
+1
+6.37 L (6-3/4 qt)
+593PXXXXXX
+2
+3.77 L (4 qt)
+594PXXXXXX
+1
+7.08 L (4 qt)
+5928XXXXX
+1
+6.15 L (6-1/2 qt)
+593WXXXXXX
+1
+6.15 L (6-1/2 qt)
+593WXXXXXX
+2
+3.78 L (4 QT)
+NOTE: Oil capacities are approximate, to be used as a
+starting point when refilling. Use the oil level
+check plugs or dipstick gauge to insure proper oil
+fill for each mounting position.
+CTM57 (15APR03)
+15-4
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=32
+
+===== PAGE 87 =====
+Lubrication and Maintenance
+15
+5
+YZ07927,0000024
+–19–05FEB02–1/1
+61000 Oil Capacities
+OIL CAPACITIES, 61000 SERIES
+Pump Drive Model
+Mounting Position
+Oil Capacity
+61SXXXX2XXX
+1
+.71 l (3/4 qt)
+61SXXXX2XXX
+2
+.35 L (3/8 qt)
+61SXXXX3XXX
+1
+1.18 L (1-1/4 qt)
+61SXXXX3XXX
+2
+.71 L (3/4 qt)
+NOTE: Oil capacities are approximate, to be used as a
+starting point when refilling. Use the oil level
+check plugs or dipstick gauge to insure proper oil
+fill for each mounting position.
+YZ07927,0000020
+–19–05FEB02–1/1
+Check Oil Level
+IMPORTANT: Check oil level at the beginning of
+each day the machine is used.
+Inspect the Pump Drive for leaks or
+visible damage.
+1. Run the Pump Drive until the lubricating oil is warm.
+2. Be sure the Pump Drive is level.
+3. Stop engine before servicing Pump Drive.
+4. Lower all equipment to the ground.
+5. Apply park brake.
+6. Block wheels so that vehicle can not move.
+7. Clean around the oil level check location or the
+dipstick gauge.
+NOTE: If the Pump Drive is equipped with a dipstick
+gauge, keep the oil level at the full mark.
+If the Pump Drive has oil level check plugs,
+keep oil up to the bottom of the threaded
+“FULL” hole.
+IMPORTANT: Too much oil in the Pump Drive may
+be an indication that an oil seal on a
+pump has failed and must be
+repaired.
+8. Check oil level.
+IMPORTANT: The oil should be changed anytime it
+shows traces of dirt, contamination
+by other fluids or the effects of high
+temperature evidenced by
+discoloration or strong odor.
+Under no circumstances should the
+gear case oil go unchanged for more
+than six months. Condensation may
+contaminate the oil reducing its
+effectiveness.
+9. Add oil or change oil if necessary.
+IMPORTANT: Do not overfill. Too much oil will
+cause the Pump Drive to overheat.
+CTM57 (15APR03)
+15-5
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=33
+
+===== PAGE 88 =====
+Lubrication and Maintenance
+15
+6
+YZ07927,0000021
+–19–05FEB02–1/1
+Change Oil
+First oil change
+Change oil after the first 100 hours of service or six
+months, whichever comes first.
+Routine oil changes
+Change oil every 2000 hours of service or six months,
+whichever comes first.
+Oil change procedure:
+1. Run the Pump Drive until the lubricating oil is warm.
+2. Be sure the Pump Drive is level.
+3. Stop engine before servicing Pump Drive.
+4. Lower all equipment to the ground.
+5. Apply park brake.
+6. Block wheels so that vehicle can not move.
+7. Clean around the oil drain, fill, and check locations.
+8. Look for oil leaks and damage.
+9. Place a container that is large enough to hold all of
+the oil in the Pump Drive under the drain location.
+10. Remove drain plug.
+11. Look for metal particles on the magnetic end of
+drain plug.
+12. Clean and replace drain plug.
+13. Remove the fill plug and breather as an assembly.
+14. Clean, inspect, and check the breather for
+function.
+NOTE: The breather should allow pressure to equalize
+inside the gear case as it heats and cools
+while keeping out dirt and water.
+IMPORTANT: Do not overfill. Too much oil will
+cause the Pump Drive to overheat.
+15. Refill the gear case to proper level using one of
+the recommended oils.
+16. Replace the fill plug and breather assembly.
+17. Operate the Pump Drive for several minutes. Look
+for oil leaks and listen for unusual sounds.
+CTM57 (15APR03)
+15-6
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=34
+
+===== PAGE 89 =====
+Lubrication and Maintenance
+15
+7
+YZ07927,000001C
+–19–05FEB02–1/1
+Oil and Grease Specifications
+IMPORTANT: FUNK Pump Drives are shipped without
+oil in the gear case. Do not operate the
+Pump Drive or remove the warning tag
+until the gear case has been filled with
+the proper amount of the recommended
+lubricant.
+Grease fittings:
+• Lithium soap base grease NLG1 No.2, containing
+antioxidant and EP additives.
+NOTE: This grease is for normal operating conditions, If
+severe conditions are expected, contact FUNK
+with specifics for other recommendations.
+CTM57 (15APR03)
+15-7
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=35
+
+===== PAGE 90 =====
+Lubrication and Maintenance
+15
+8
+YZ07927,0000023
+–19–05FEB02–1/1
+Lubricate Clutch and Remote Input Grease Fittings
+Grease Specifications:
+• Use lithium soap base grease NLG1 No.2,
+containing antioxidant and EP additives.
+NOTE: This grease is for normal operating conditions,
+If severe conditions are expected, contact
+FUNK with specifics for other
+recommendations.
+Application:
+• Use several strokes from a hand operated grease
+gun.
+Every 10 hours of operation:
+• Lubricate the bronze throw-out collar for the clutch.
+The grease fitting is located on the clutch housing
+near the inspection plate and is connected to the
+throw-out collar by a flexible hose.
+IMPORTANT: Do not over lubricate the bronze
+throw-out collar. Excess grease may
+get into the clutch assembly causing
+slipping and damage.
+Every 50 hours of operation:
+• Lubricate the clutch operating shaft (cross shaft).
+There are two grease fittings provided. One fitting is
+located on each side of the clutch housing under the
+operating shaft bores.
+IMPORTANT: Lubricate the bearing in 56000 Series
+flanged or keyed input assemblies
+that have a grease fitting located on
+the input housing.
+Lubricate the bearing in 56000 Series flanged or keyed
+input assemblies (remote input models). Inputs that
+require routine lubrication have a grease fitting located
+on the input housing.
+CTM57 (15APR03)
+15-8
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=36
+
+===== PAGE 91 =====
+Lubrication and Maintenance
+15
+9
+YZ07927,000001F
+–19–05FEB02–1/1
+Air Temperature Range1
+YZ3863
+–UN–03JUN02
+1Use JDM J20C oil for all temperature ranges when servicing 565L’s
+and 57000 FUNK forced lube pump drive units.
+YZ07927,000001E
+–19–05FEB02–1/1
+Thermal Capacity
+Thermal capacity is the power a gear drive will transmit
+continuously without overheating.
+IMPORTANT: Overheating will cause damage to the
+FUNK Pump Drive. Check the thermal
+capacity of the Pump Drive during the
+first few hours of operation. If the unit
+is operated at very high or low speeds
+or if the air circulation is restricted heat
+may be generated faster than it can be
+dissipated. Supplemental cooling may
+be required.
+NOTE: Contact FUNK or your FUNK Pump Drive
+Distributor if overheating is a problem.
+CTM57 (15APR03)
+15-9
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=37
+
+===== PAGE 92 =====
+Lubrication and Maintenance
+15
+10
+YZ07927,0000049
+–19–11FEB02–1/1
+Oil Sump Temperatures
+• Optimum continuous operation - 200-220°F (93-104°C)
+• Maximum intermittent operation - 225°F (107°C)
+NOTE: Contact FUNK or your FUNK Pump Drive
+Distributor if overheating is a problem.
+YZ07927,0000022
+–19–05FEB02–1/1
+Oil Analysis
+The maximum allowable contamination:
+• Iron - 350 Parts per Million
+• Silicon - 150 Parts per Million
+YZ07927,000001D
+–19–05FEB02–1/1
+Velocity limits, Gear Driven Models
+Most FUNK gear driven Pump Drives are designed for
+splash lubrication of the gears and bearings. Continuous
+high or low speeds may require other means of
+lubrication. Contact FUNK with special needs.
+Revolutions Per Minute limitations:
+• Minimum input speed position two: 540 rpm
+• Maximum input speed: 56000 and 57000 models, 2500
+rpm
+• Maximum other models, 3000 rpm.
+NOTE: Clutches or other input options may further limit
+input speeds.
+CTM57 (15APR03)
+15-10
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=38
+
+===== PAGE 93 =====
+Lubrication and Maintenance
+15
+11
+YZ07927,0000028
+–19–05FEB02–1/1
+Extended Storage Procedures
+NOTE: The following procedure has been developed
+to help protect the Pump Drive from damage
+caused by rust and corrosion for approximately
+one year. The Pump Drive must be stored
+under shelter and protected from moisture.
+Putting the Pump Drive into storage:
+1. Seal all openings with moisture proof coverings.
+2. Place all controls in a position that exposes the
+minimum of working surfaces to the air.
+3. Remove the oil drain plug.
+4. Spray 114 grams (four ounces) of atomized
+NOX-Rust VCI No.10 oil into the Pump Drive
+through the oil drain hole.
+5. Replace the oil drain plug.
+6. Dip, brush or spray all exposed, unpainted surfaces
+to include all shafts, flanges, seals and control
+mechanism parts with NOX Rust X-110. This fluid
+meets the MIL-C-126173 specifications.
+NOTE: Dispose of waste properly. DO NOT pour
+waste onto the ground, down a drain or into
+any water source.
+Restoring the Pump Drive to service:
+1. Clean the NOX-Rust X-110 coating from exposed
+surfaces.
+2. Remove all protective coverings.
+3. Remove the oil drain plug.
+4. Drain all fluids from the gear case.
+5. Replace the oil drain plug.
+6. Remove the oil fill plug and breather assembly.
+7. Fill the gear case to the proper level with the
+recommended oil. See instructions in “OIL
+CHANGE PROCEDURE” in this section.
+8. Replace the oil fill and breather assembly.
+9. Lubricate with grease all fittings provided.
+10. Operate the Pump Drive for several minutes.
+11. Look for oil leaks and listen for unusual sounds.
+NOX Rust products are available from:
+• Daubert Chemical Company
+1200 Jorie Blvd.
+Oakbrook, Il 60521
+Phone: (312) 990-4600
+CTM57 (15APR03)
+15-11
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=39
+
+===== PAGE 94 =====
+Lubrication and Maintenance
+15
+12
+CTM57 (15APR03)
+15-12
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=40
+
+===== PAGE 95 =====
+Group 20
+28000, 59000 And 61000 Series Pump Drives
+20
+1
+YZ07927,0000018
+–19–05FEB02–1/6
+28000, 59000 and 61000 Pump Drive Unit
+Mounting Positions and Oil Level Check
+Plugs (See*)
+These drawings give the general location (*) of the oil
+level check plug for each gear case mounting position.
+(For Pump Drives not equipped with optional dipstick
+gauge.)
+Mounting positions terms (Pos. 1 & Pos. 2) are helpful to
+describe the position of the “Pump Drive Gear Case”
+when consulting FUNK with service or engineering
+questions.
+Also see the Pump Drive “Pump Port Location” drawings
+in this section. They allow accurately describing which
+Pump Drive port is in question.
+YZ07927,0000018
+–19–05FEB02–2/6
+YZ3864
+–UN–08MAR02
+* No gear case or oil sump
+One Pump, Direct Drive Models 28000 and 56000
+Series
+YZ07927,0000018
+–19–05FEB02–3/6
+YZ3865
+–UN–08MAR02
+One Pump, Gear Driven Models, 28000 Series
+CTM57 (15APR03)
+20-1
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=41
+Continued on next page
+
+===== PAGE 96 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+2
+YZ07927,0000018
+–19–05FEB02–4/6
+YZ3867
+–UN–11MAR02
+IMPORTANT: Model 5928 position 1 only.
+Two Pump Models, 28000, 59000 and 61000 Series
+YZ07927,0000018
+–19–05FEB02–5/6
+YZ3868
+–UN–11MAR02
+Three Pump Models, 28000, 59000 and 61000 Series
+YZ07927,0000018
+–19–05FEB02–6/6
+YZ3869
+–UN–18MAR02
+Four Pump Models, 59000 Series
+CTM57 (15APR03)
+20-2
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=42
+
+===== PAGE 97 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+3
+YZ07927,0000019
+–19–05FEB02–1/2
+28000, 59000, 61000 Pump Port Location
+Gear box and pump mounting positions are shown to
+standardize communications between customer and
+factory should questions concerning engineering or
+service arise. Gear box mounting positions are shown as
+Pos. 1 or Pos. 2, etc. Pump location positions are shown
+by letters A, B, C, etc.
+YZ07927,0000019
+–19–05FEB02–2/2
+YZ3871
+–UN–18MAR02
+A—1 pump direct
+C—Models 28102, 28104,
+D—Models 28211, 28212,
+E—Models 594
+B—Models 28101, 28103,
+28180 and 5928
+28213 and 593W
+28275
+CTM57 (15APR03)
+20-3
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=43
+
+===== PAGE 98 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+4
+YZ07927,000004D
+–19–13FEB02–1/8
+28000, 59000 and 61000 Double Pump Drive
+Assembly Procedure
+YZ3610
+–UN–14FEB02
+NOTE: During assembly clean out bolt holes threads,
+Always install new bolts with LOCTITEproducts.
+Assembled 2826P
+The 2826P is a double pump 28000 Series with 6 inch
+gear centers plate driven, the 2826 is also available in
+remote mount or clutch.
+CAUTION: Approximate weight is 80 Kg (175 lb.)
+for plate driven, 75 kg (165 lbs.) for remote
+mount, 105 Kg (230 lb.) for clutch driven.
+The pump drive pictured is how you would receive the
+pump drive from the factory.
+LOCTITE is a trademark of Loctite Corp.
+YZ07927,000004D
+–19–13FEB02–2/8
+YZ3566
+–UN–14FEB02
+NOTE: Use a pipe thread sealer with TEFLONin all
+tapered plug holes and breather hole.
+Pipe Thread Sealer with Teflon can be purchased from:
+• ANTI-SEIZE TECHNOLOGY
+2345 N. 17th Avenue
+Franklin Park, Ill.
+Phone: 847-455-2300
+Fax: 847-455-2371
+TEFLON is a trademark of Du Pont Co.
+Continued on next page
+CTM57 (15APR03)
+20-4
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=44
+
+===== PAGE 99 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+5
+YZ07927,000004D
+–19–13FEB02–3/8
+YZ3612
+–UN–18MAR02
+Install Tapered Plugs and Breather
+1. Top, right side of unit apply TEFLONsealer into
+tapered hole.
+2. Tighten plug.
+Specification
+Plug—Torque
+25 N•m (20 lb-ft)
+...................................................................
+TEFLON is a trademark of Du Pont Co.
+YZ07927,000004D
+–19–13FEB02–4/8
+YZ3613
+–UN–18MAR02
+3. Top, left side of unit apply teflon sealer into tapered
+hole.
+4. Tighten breather.
+Specification
+Breather-to-Housing—Turns
+1 1/2—2 turns
+................................................
+YZ07927,000004D
+–19–13FEB02–5/8
+YZ3614
+–UN–20MAR02
+5. Front, left side of unit apply teflon sealer into tapered
+hole.
+6. Tighten plug.
+Specification
+Plug—Torque
+45 N•m (35 lb-ft)
+...................................................................
+YZ07927,000004D
+–19–13FEB02–6/8
+YZ3615
+–UN–20MAR02
+Right Front
+7. Front, right side of unit apply teflon sealer into tapered
+hole.
+8. Tighten plug.
+Specification
+Plug—Torque
+45 N•m (35 lb-ft)
+...................................................................
+CTM57 (15APR03)
+20-5
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=45
+Continued on next page
+
+===== PAGE 100 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+6
+YZ07927,000004D
+–19–13FEB02–7/8
+YZ3616
+–UN–18MAR02
+9. Both ends of unit apply teflon sealer into tapered hole.
+10. Tighten plug.
+Specification
+Plug—Torque
+25 N•m (20 lb-ft)
+...................................................................
+11. Front, left side of unit apply teflon sealer into tapered
+hole.
+12. Tighten plug.
+Specification
+Plug—Torque
+25 N•m (20 lb-ft)
+...................................................................
+YZ07927,000004D
+–19–13FEB02–8/8
+YZ3593
+–UN–26FEB02
+13. The Identification tag (ID) is installed on top of the
+pump drive using drive rivets.
+NOTE: If repairs are needed for the pump drive all the
+information on the ID tag is required. The ID tag is
+located on the pump drive housing.
+CTM57 (15APR03)
+20-6
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=46
+
+===== PAGE 101 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+7
+YZ07927,000008F
+–19–06JUN02–1/2
+Assemble and Install Gear Assembly
+YZ3618
+–UN–19APR02
+IMPORTANT: When installing bearings onto gears;
+press on inner race. Pressing on outer
+race of bearing will damage the life of
+the bearing.
+1. Press new bearings onto gear.
+YZ07927,000008F
+–19–06JUN02–2/2
+YZ3598
+–UN–12FEB02
+NOTE: The bearing bore inside the pump drive housing is
+a slip fit.
+2. Install gear assembly into housing.
+CTM57 (15APR03)
+20-7
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=47
+
+===== PAGE 102 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+8
+YZ07927,0000073
+–19–16APR02–1/3
+Install Pump Adapter
+YZ3596
+–UN–12FEB02
+NOTE: Pump drive adapter sleeves are a slip fit and will
+fall out if unit is turned over. The pump drive
+adapter sleeves must be secured when installed.
+1. Place pump drive adapters sleeves into gear assembly.
+YZ07927,0000073
+–19–16APR02–2/3
+YZ3600
+–UN–12FEB02
+2. Place pump drive adapter pads upside down onto
+housing.
+3. Prepare surface for Silicone.
+• Surface must be free from dirt, oil, frost and others
+foreign material. Clean and dry surface.
+• Cures dry to touch in 20 minutes.
+• Fully cures in 24 hrs.
+Silicone Adhesive Sealant # 5005
+• Silicones Unlimited Inc.
+Roswell, GA
+Phone: 770-643-1880
+4. Apply a 6 mm (1/4 in.) bead of Silicone Adhesive
+Sealant onto the pump drive adapter pad.
+Continued on next page
+CTM57 (15APR03)
+20-8
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=48
+
+===== PAGE 103 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+9
+YZ07927,0000073
+–19–16APR02–3/3
+YZ3603
+–UN–12FEB02
+5. Turn pump drive adapter pads over and install into
+adapter pad bores.
+6. Install cap screws.
+NOTE: If unit is to be stored and pump drive adapter
+sleeves have been installed place plastic caps or
+a similar substitute to hold adapter sleeves in
+place.
+7. Tighten cap screw.
+Specification
+Adapter Pad Cap
+Screw-to-Housing—Torque
+203 N•m (150 lb-ft)
+.........................................
+YZ07927,0000090
+–19–06JUN02–1/1
+Install Input Gear Assembly
+YZ3601
+–UN–12FEB02
+1. Turn housing over.
+NOTE: Driver gear assembly housing bore is a slip fit.
+2. Install driver gear assembly into housing.
+CTM57 (15APR03)
+20-9
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=49
+
+===== PAGE 104 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+10
+YZ07927,0000072
+–19–16APR02–1/2
+Install Dipstick Assembly
+YZ3619
+–UN–14FEB02
+1. Install dipstick tube into housing using a driver.
+YZ07927,0000072
+–19–16APR02–2/2
+YZ3608
+–UN–12FEB02
+2. Install dipstick into dipstick tube.
+CTM57 (15APR03)
+20-10
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=50
+
+===== PAGE 105 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+11
+YZ07927,0000071
+–19–16APR02–1/6
+Assemble and Install Engine Adapter
+YZ3607
+–UN–12FEB02
+NOTE: Install oil seal from transmission side of engine
+adapter. The rubber lip of the oil seal must point
+toward the inside of pump drive gear box.
+1. Install new oil seal into engine adapter.
+YZ07927,0000071
+–19–16APR02–2/6
+YZ3606
+–UN–12FEB02
+2. Apply 6 mm (1/4 in.) bead of silicone adhesive sealant
+around engine adapter as shown.
+Continued on next page
+CTM57 (15APR03)
+20-11
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=51
+
+===== PAGE 106 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+12
+YZ07927,0000071
+–19–16APR02–3/6
+YZ3605
+–UN–12FEB02
+3. Turn engine adapter over.
+4. Apply oil, grease or petroleum jelly onto oil seal.
+5. Install engine adapter cap screws
+YZ07927,0000071
+–19–16APR02–4/6
+YZ3592
+–UN–12FEB02
+6. Tighten engine adapter cap screw.
+Specification
+Engine adapter cap screw—
+Torque
+203 N•m (150 lb-ft)
+.........................................................................
+NOTE: The input spline is a crowned spline and may
+require using a rubber mallet to install.
+7. Install input drive shaft through the oil seal into the
+driver gear assembly.
+YZ07927,0000071
+–19–16APR02–5/6
+YZ3885
+–UN–20MAR02
+NOTE: The input drive shaft has crowned splined teeth.
+The use of a rubber hammer may be needed to
+install the input shaft into the drive gear assembly.
+CTM57 (15APR03)
+20-12
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=52
+Continued on next page
+
+===== PAGE 107 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+13
+YZ07927,0000071
+–19–16APR02–6/6
+YZ3591
+–UN–12FEB02
+8.
+NOTE: When installing drive plate on flywheel, be sure
+the long end of the drive plate hub is toward the
+engine, The hub should slide into the pilot bearing
+bore of the flywheel to insure proper alignment of
+the drive hub and drive shaft.
+Install the drive plate onto the input drive shaft with the
+hub facing toward the engine.
+CTM57 (15APR03)
+20-13
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=53
+
+===== PAGE 108 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+14
+YZ07927,000004E
+–19–15FEB02–1/10
+28000, 59000 and 61000 Triple Pump Drive
+with Disconnect Assembly
+YZ3620
+–UN–15FEB02
+YZ07927,000004E
+–19–15FEB02–2/10
+YZ3696A
+–UN–05MAR02
+Install Tapered Plugs and Breather
+1. Apply pipe thread teflon sealer into tapered hole.
+2. Tighten plug.
+Specification
+Pipe Plug-to-Housing—Torque
+25 N•m ( 20 lb-ft)
+.......................................
+YZ07927,000004E
+–19–15FEB02–3/10
+YZ3697A
+–UN–05MAR02
+1. Apply pipe thread teflon sealer into tapered hole.
+2. Tighten plug.
+Specification
+Pipe Plug-to-Housing—Torque
+25 N•m ( 20 lb-ft)
+.......................................
+Continued on next page
+CTM57 (15APR03)
+20-14
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=54
+
+===== PAGE 109 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+15
+YZ07927,000004E
+–19–15FEB02–4/10
+YZ3698A
+–UN–05MAR02
+1. Apply pipe thread teflon sealer into tapered hole.
+2. Tighten plug.
+Specification
+Pipe Plug-to-Housing—Torque
+25 N•m ( 20 lb-ft)
+.......................................
+YZ07927,000004E
+–19–15FEB02–5/10
+YZ3699A
+–UN–05MAR02
+1. Apply pipe thread teflon sealer into tapered hole.
+2. Tighten plug.
+Specification
+Pipe Plug-to-Housing—Torque
+25 N•m ( 20 lb-ft)
+.......................................
+YZ07927,000004E
+–19–15FEB02–6/10
+YZ3700
+–UN–21FEB02
+1. Apply pipe thread teflon sealer into tapered hole.
+2. Tighten plug.
+Specification
+Pipe Plug-to-Housing—Torque
+45 N•m ( 35 lb-ft)
+................................
+3. Tighten magnetic plug.
+Specification
+Magnetic Plug-to-Housing—
+Torque
+45 N•m ( 35 lb-ft)
+......................................................................
+Continued on next page
+CTM57 (15APR03)
+20-15
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=55
+
+===== PAGE 110 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+16
+YZ07927,000004E
+–19–15FEB02–7/10
+YZ3701
+–UN–20MAR02
+1. Apply pipe thread teflon sealer into tapered hole.
+2. Install 90° Elbow.
+Specification
+90° Elbow-to-Housing—Turns
+1 1/2 — 2 turns
+....................................
+3. Install breather.
+4. Tighten breather.
+Specification
+Breather-to-Elbow—Torque
+25 N•m ( 20 lb-ft)
+.....................................
+YZ07927,000004E
+–19–15FEB02–8/10
+YZ3823
+–UN–28FEB02
+Identification Tag
+• The identification tag (ID) is installed on the output side
+of the pump drive using drive rivets.
+NOTE: If repairs are needed for the pump drive all the
+information on the ID tag is required. The ID tag is
+located onto of the pump drive
+Continued on next page
+CTM57 (15APR03)
+20-16
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=56
+
+===== PAGE 111 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+17
+YZ07927,000004E
+–19–15FEB02–9/10
+YZ3830
+–UN–28FEB02
+NOTE: The triple pump housing is drilled for a dipstick
+tube to be installed on either side of the
+housing depending upon customers request.
+The other side will have a plug installed.
+1. Install plug.
+YZ07927,000004E
+–19–15FEB02–10/10
+YZ3831
+–UN–28FEB02
+2. Install dipstick tube and dipstick.
+CTM57 (15APR03)
+20-17
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=57
+
+===== PAGE 112 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+18
+YZ07927,000006F
+–19–12APR02–1/3
+Assemble Gear Assembly
+YZ3618
+–UN–19APR02
+IMPORTANT: When installing bearings onto gears;
+press on inner race. Pressing on outer
+race of bearing will damage the life of
+the bearing.
+1. Press bearings onto gear.
+YZ07927,000006F
+–19–12APR02–2/3
+YZ3598
+–UN–12FEB02
+2. Install gear assembly into the housing.
+CTM57 (15APR03)
+20-18
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=58
+Continued on next page
+
+===== PAGE 113 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+19
+YZ07927,000006F
+–19–12APR02–3/3
+YZ3547
+–UN–12FEB02
+NOTE: If storing the unit pump adapter sleeves would be
+installed at this time.
+3. Install pump adapter sleeves if used or if planning to
+store for any length of time.
+CAUTION: Pump adapter sleeves are a slip fit
+and can fall out of unit.
+Secure adapter sleeves before turning unit over.
+CTM57 (15APR03)
+20-19
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=59
+
+===== PAGE 114 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+20
+YZ07927,000006E
+–19–12APR02–1/3
+Install Pump Adapters
+YZ3702
+–UN–21FEB02
+1. Place pump adapters upside down onto of housing.
+2. Apply a 6 mm (1/4 in.) bead of silicone on the
+pump adapter.
+3. Install pump adapter into housing bore.
+YZ07927,000006E
+–19–12APR02–2/3
+YZ3560
+–UN–15FEB02
+4. Install and tighten cap screw.
+Specification
+Cap Screw-to-Housing—Torque
+203 N•m (150 lb-ft)
+.................................
+Turn unit over.
+Continued on next page
+CTM57 (15APR03)
+20-20
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=60
+
+===== PAGE 115 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+21
+YZ07927,000006E
+–19–12APR02–3/3
+YZ3642
+–UN–26FEB02
+IMPORTANT: On disconnect units one hole will be
+plugged (A) to force oil through the
+shaft. The hole plugged will depend on
+which position the pump drive is to be
+used.
+This only applies to units equipped with
+a disconnect.
+CTM57 (15APR03)
+20-21
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=61
+
+===== PAGE 116 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+22
+YZ07927,0000052
+–19–15FEB02–1/11
+Assemble Disconnect Assembly
+YZ3706
+–UN–28FEB02
+IMPORTANT: Depending on position of pump drive
+one of two oil passages on the input
+bearing bore will be blocked to force oil
+to lubricate the disconnect assembly.
+1. Inspect blocked oil passage for damage and the
+correct hole is blocked.
+YZ07927,0000052
+–19–15FEB02–2/11
+YZ3623
+–UN–15FEB02
+2. Using a press; install bushing.
+Continued on next page
+CTM57 (15APR03)
+20-22
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=62
+
+===== PAGE 117 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+23
+YZ07927,0000052
+–19–15FEB02–3/11
+YZ3622
+–UN–15FEB02
+3. Turn splined shaft over; install bushing in shaft.
+YZ07927,0000052
+–19–15FEB02–4/11
+YZ3621
+–UN–15FEB02
+4. Install detent ring into detent ring groove.
+Continued on next page
+CTM57 (15APR03)
+20-23
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=63
+
+===== PAGE 118 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+24
+YZ07927,0000052
+–19–15FEB02–5/11
+YZ3818
+–UN–28FEB02
+5. Place threaded shaft into spline shaft as shown.
+YZ07927,0000052
+–19–15FEB02–6/11
+YZ3820
+–UN–28FEB02
+6. Place washer onto threaded shaft.
+Continued on next page
+CTM57 (15APR03)
+20-24
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=64
+
+===== PAGE 119 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+25
+YZ07927,0000052
+–19–15FEB02–7/11
+YZ3821
+–UN–28FEB02
+7. Place nut onto threaded shaft.
+YZ07927,0000052
+–19–15FEB02–8/11
+YZ3834
+–UN–05MAR02
+NOTE: The input gear assembly will have sealed
+bearings with sealed side away from gear. The
+sealed bearings keep oil or lubrication flowing into
+the disconnect assembly to increase the life of the
+unit.
+8. Install input gear assembly.
+Continued on next page
+CTM57 (15APR03)
+20-25
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=65
+
+===== PAGE 120 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+26
+YZ07927,0000052
+–19–15FEB02–9/11
+YZ3839
+–UN–12APR02
+NOTE: Spacer can only be installed one way. The small
+internal diameter must be next to the nut.
+9. Place nut and spacer on output side of disconnect.
+YZ07927,0000052
+–19–15FEB02–10/11
+YZ3841
+–UN–05MAR02
+10. Apply High Strength LOCTITE262 onto threads of
+disconnect assembly on the input side.
+LOCTITE is a trademark of Loctite Corp.
+Continued on next page
+CTM57 (15APR03)
+20-26
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=66
+
+===== PAGE 121 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+27
+YZ07927,0000052
+–19–15FEB02–11/11
+YZ3842
+–UN–05MAR02
+11. Place a wrench on the nut, on the input side of the
+disconnect assembly.
+12. Tighten the nut on the disconnect assembly on the
+output side of the unit.
+Specification
+Disconnect Assembly
+Nut-to-Disconnect assembly—
+Torque
+35 N•m (26 lb-ft)
+.............................................................................
+YZ07927,0000051
+–19–15FEB02–1/8
+Assemble 28000 Disconnect Flanged Input
+Assembly
+YZ3632
+–UN–15FEB02
+1. Place oil seal onto housing.
+2. Using a driver; press oil seal into housing.
+3. Turn assembly over.
+YZ07927,0000051
+–19–15FEB02–2/8
+YZ3630
+–UN–15FEB02
+4. Place bearing onto housing.
+CTM57 (15APR03)
+20-27
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=67
+Continued on next page
+
+===== PAGE 122 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+28
+YZ07927,0000051
+–19–15FEB02–3/8
+YZ3816
+–UN–26FEB02
+5. Press bearing into housing.
+YZ07927,0000051
+–19–15FEB02–4/8
+YZ3629
+–UN–15FEB02
+6. Place housing onto flange.
+YZ07927,0000051
+–19–15FEB02–5/8
+YZ3628
+–UN–15FEB02
+IMPORTANT: Press on inner race of bearing.
+7. Press housing onto flange shaft.
+CTM57 (15APR03)
+20-28
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=68
+Continued on next page
+
+===== PAGE 123 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+29
+YZ07927,0000051
+–19–15FEB02–6/8
+YZ3627
+–UN–15FEB02
+CAUTION: Wear eye protection when installing
+snap ring.
+8. Install snap ring onto flange.
+YZ07927,0000051
+–19–15FEB02–7/8
+YZ3626
+–UN–15FEB02
+IMPORTANT: Press on inner race of bearing.
+9. Install bearing onto flange into housing.
+YZ07927,0000051
+–19–15FEB02–8/8
+YZ3625
+–UN–15FEB02
+CAUTION: Wear eye protection when installing
+snap rings.
+10. Install snap ring into housing.
+CTM57 (15APR03)
+20-29
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=69
+
+===== PAGE 124 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+30
+YZ07927,000008C
+–19–04JUN02–1/3
+Install Input Disconnect Assembly
+YZ3843
+–UN–05MAR02
+1. Apply a 6 mm (1/4 in.) bead of silicone to Input
+disconnect assembly.
+YZ07927,000008C
+–19–04JUN02–2/3
+YZ3894
+–UN–18JUN02
+IMPORTANT: Adapters align one way only. Aligning
+adapter in the wrong position will
+shorten the life of the unit. All adapters
+will have the word TOP (A) stamped or
+forged into the adapter. Position of the
+adapter will depend on the position of
+the unit.
+2. Install input assembly onto housing.
+YZ07927,000008C
+–19–04JUN02–3/3
+YZ3845
+–UN–05MAR02
+3. Install input assembly cap screw.
+4. Tighten input cap screw.
+Specification
+Input Assembly Cap
+Screw-to-Housing—Torque
+203 N•m (150 lb-ft)
+.........................................
+CTM57 (15APR03)
+20-30
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=70
+
+===== PAGE 125 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+31
+YZ07927,0000050
+–19–15FEB02–1/11
+Assemble 28000 Flanged Shaft Input/Output
+Assemblies
+YZ3641
+–UN–15FEB02
+NOTE: Available as additional equipment for 28000 and
+59000 models. Except 28105X and 281FC
+models.
+1. Place housing with flange up.
+2. Install bearing into housing.
+YZ07927,0000050
+–19–15FEB02–2/11
+YZ3640
+–UN–15FEB02
+CAUTION: Wear eye protection when installing
+snap ring.
+3. Install snap ring into snap ring groove in housing.
+4. Turn housing over.
+YZ07927,0000050
+–19–15FEB02–3/11
+YZ3705
+–UN–21FEB02
+1. Apply a coat of 242 LOCTITEonto oil seal.
+2. Install oil seal.
+LOCTITE is a trademark of Loctite Corp.
+Continued on next page
+CTM57 (15APR03)
+20-31
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=71
+
+===== PAGE 126 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+32
+YZ07927,0000050
+–19–15FEB02–4/11
+YZ3637
+–UN–15FEB02
+3. Apply grease or oil to oil seal.
+YZ07927,0000050
+–19–15FEB02–5/11
+YZ3636
+–UN–22APR02
+4. Press flanged shaft (A) into housing.
+5. Turn housing over.
+YZ07927,0000050
+–19–15FEB02–6/11
+YZ3635
+–UN–15FEB02
+CAUTION: Wear eye protection when installing
+snap ring.
+6. Install snap ring.
+CTM57 (15APR03)
+20-32
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=72
+Continued on next page
+
+===== PAGE 127 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+33
+YZ07927,0000050
+–19–15FEB02–7/11
+YZ3633
+–UN–15FEB02
+7. Install o-ring.
+8. Apply grease to o-ring.
+YZ07927,0000050
+–19–15FEB02–8/11
+YZ3819
+–UN–06JUN02
+IMPORTANT: When using flanged pump adapters a
+“SAE D” pump adapter plate (A) must
+be installed.
+NOTE: Before installing pump adapter refer to group 20,
+“Install Pump Adapter”.
+9. Install output into housing.
+Continued on next page
+CTM57 (15APR03)
+20-33
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=73
+
+===== PAGE 128 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+34
+YZ07927,0000050
+–19–15FEB02–9/11
+YZ3833
+–UN–05MAR02
+10. Place threaded studs into housing.
+YZ07927,0000050
+–19–15FEB02–10/11
+YZ3817
+–UN–05MAR02
+11. Tighten threaded stud into housing.
+Specification
+Threaded Stud-to-Housing—
+Torque
+203 N•m (150 lb-ft)
+...................................................................
+Continued on next page
+CTM57 (15APR03)
+20-34
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=74
+
+===== PAGE 129 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+35
+YZ07927,0000050
+–19–15FEB02–11/11
+YZ3660
+–UN–21FEB02
+12. Tighten nut.
+Specification
+Adapter Nut-to-Housing—Torque
+203 N•m (150 lb-ft)
+................................
+YZ07927,000008B
+–19–04JUN02–1/2
+Check Disconnect Assembly
+YZ3846
+–UN–08APR02
+A—Output Shaft Assembly
+B—Disconnect Assembly (disengaged)
+C—Input Assembly
+1. Turn pump drive unit to position 1.
+Turn output shaft assembly (A), pull disconnect
+assembly (B) forward to disengage disconnect. Turn
+output flange assembly to see if input assembly (C)
+turns.
+Continued on next page
+CTM57 (15APR03)
+20-35
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=75
+
+===== PAGE 130 =====
+28000, 59000 And 61000 Series Pump Drives
+20
+36
+YZ07927,000008B
+–19–04JUN02–2/2
+YZ3847
+–UN–08APR02
+A—Output Assembly
+B—Disconnect Assembly (Engaged)
+C—Input Assembly
+2. Rotate output shaft assembly (A) and push disconnect
+assembly (B) toward input assembly (C) to engage the
+output assembly.
+CTM57 (15APR03)
+20-36
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=76
+
+===== PAGE 131 =====
+Group 30
+56000 Series Pump Drives
+30
+1
+YZ07927,000006D
+–19–09APR02–1/2
+56000 Five Pump with Deep Sump and Lube
+Pump Remote Driven Assembly Procedure
+YZ3694
+–UN–15FEB02
+Front View
+The 56000 Series pump drive has a maximum rating of
+(522 kW) 950 HP. It comes in a 2, 3, or 5 pump drives
+and is available in SAE pump sizes D, E or F. The
+assembly shown in this manual is of the 56000 five pump
+with deep sump and lube pump remote driven, your
+application may be different but should assemble in a
+similar procedure.
+YZ07927,000006D
+–19–09APR02–2/2
+YZ3695
+–UN–15FEB02
+Rear View
+The design has a lower sump case which eliminates gear
+contact with the oil in the horizontal position and reduces
+contact with the oil in side tilt applications. It is equipped
+with a pressure switch which can be wired to a panel light
+to warn the operator if low pressure is encountered.
+CTM57 (15APR03)
+30-1
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=77
+
+===== PAGE 132 =====
+56000 Series Pump Drives
+30
+2
+YZ07927,000005D
+–19–21MAR02–1/1
+56000 Pump Drive Unit Mounting Positions and Oil Level Check Plugs (See *)
+YZ3870
+–UN–11MAR02
+56000 Series, Models 56001 through 56013.
+*General location of Oil Level Check Plugs.
+CTM57 (15APR03)
+30-2
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=78
+
+===== PAGE 133 =====
+56000 Series Pump Drives
+30
+3
+YZ07927,000001A
+–19–05FEB02–1/2
+56000 Pump Port Location
+YZ3872
+–UN–18MAR02
+NOTE: All views are top views.
+56000 Series Models 56001 through 56013.
+YZ07927,000001A
+–19–05FEB02–2/2
+YZ3873
+–UN–18MAR02
+IMPORTANT: 56000 triple pump mount in Pos. 1 only.
+56000 series models 56016, 56018, 56019 front view
+CTM57 (15APR03)
+30-3
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=79
+
+===== PAGE 134 =====
+56000 Series Pump Drives
+30
+4
+YZ07927,000007D
+–19–19APR02–1/1
+Assemble 56000 Five Pump with Deep Sump
+and Lube Pump Remote Driven Assembly
+YZ3693
+–UN–15FEB02
+• Place rear housing machined side up.
+YZ07927,000007E
+–19–19APR02–1/10
+Assemble Rear Housing
+YZ3692
+–UN–15FEB02
+1. Apply a 6 mm (1/4 in.) bead of silicone on the sump
+tube machined surface as shown.
+YZ07927,000007E
+–19–19APR02–2/10
+YZ3691
+–UN–15FEB02
+2. Apply Medium Strength LOCTITE242 on the threads
+of sump tube cap screw.
+LOCTITE is a trademark of Loctite Corp.
+Continued on next page
+CTM57 (15APR03)
+30-4
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=80
+
+===== PAGE 135 =====
+56000 Series Pump Drives
+30
+5
+YZ07927,000007E
+–19–19APR02–3/10
+YZ3690
+–UN–15FEB02
+3. Install cap screw and tighten.
+Specification
+Sump Tube Cap Screw-to-Rear
+Housing—Torque
+20 N•m (16 lb-ft)
+.............................................................
+YZ07927,000007E
+–19–19APR02–4/10
+YZ3886
+–UN–08APR02
+4. Install inner bearing race onto gear assemblies.
+YZ07927,000007E
+–19–19APR02–5/10
+YZ3688
+–UN–15FEB02
+5. Apply Medium Strength LOCTITE242 to the outer
+race of roller bearing.
+LOCTITE is a trademark of Loctite Corp.
+CTM57 (15APR03)
+30-5
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=81
+Continued on next page
+
+===== PAGE 136 =====
+56000 Series Pump Drives
+30
+6
+YZ07927,000007E
+–19–19APR02–6/10
+YZ3687
+–UN–22FEB02
+IMPORTANT: When installing bearings, use a driver
+that drives only on the outer race of the
+bearing.
+6. Using a driver; install bearings into rear housing.
+YZ07927,000007E
+–19–19APR02–7/10
+YZ3686
+–UN–25FEB02
+7. Place input gear assembly into rear housing.
+Continued on next page
+CTM57 (15APR03)
+30-6
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=82
+
+===== PAGE 137 =====
+56000 Series Pump Drives
+30
+7
+YZ07927,000007E
+–19–19APR02–8/10
+YZ3685
+–UN–22FEB02
+IMPORTANT: Gear assembly is not universal, place
+gear assembly into rear housing as
+illustrated in picture.
+8. Place pump drive gear assembly into rear housing with
+long side going into housing.
+YZ07927,000007E
+–19–19APR02–9/10
+YZ3684
+–UN–22FEB02
+9. Apply a 6 mm (1/4 in.) bead of silicone to mating
+machined surface.
+Continued on next page
+CTM57 (15APR03)
+30-7
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=83
+
+===== PAGE 138 =====
+56000 Series Pump Drives
+30
+8
+YZ07927,000007E
+–19–19APR02–10/10
+YZ3683
+–UN–22FEB02
+IMPORTANT: When applying silicone around oil
+passage do not apply silicone any
+closer than 12.7 mm (.5 in) of the oiling
+groove passage.
+10. Apply a 6 mm (1/4 in.) bead of silicone around oil
+passage; do not silicone oiling groove passage.
+YZ07927,000007F
+–19–19APR02–1/5
+Assemble Front Housing
+YZ3756
+–UN–25FEB02
+1. Apply Medium Strength LOCTITE242 to expansion
+plug.
+LOCTITE is a trademark of Loctite Corp.
+YZ07927,000007F
+–19–19APR02–2/5
+YZ3757
+–UN–25FEB02
+2. Install expansion plug.
+CTM57 (15APR03)
+30-8
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=84
+Continued on next page
+
+===== PAGE 139 =====
+56000 Series Pump Drives
+30
+9
+YZ07927,000007F
+–19–19APR02–3/5
+YZ3758
+–UN–25FEB02
+3. Turn housing over.
+YZ07927,000007F
+–19–19APR02–4/5
+YZ3759
+–UN–25FEB02
+CAUTION: Wear eye protection when installing
+snap ring.
+4. Install snap ring into front housing.
+Continued on next page
+CTM57 (15APR03)
+30-9
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=85
+
+===== PAGE 140 =====
+56000 Series Pump Drives
+30
+10
+YZ07927,000007F
+–19–19APR02–5/5
+YZ3761
+–UN–16APR02
+5. Install bearings (A).
+NOTE: Refer to rear housing step 6 and 7 for installing
+bearings into housing.
+YZ07927,0000080
+–19–19APR02–1/7
+Install Front Housing
+1. Install lifting chains.
+2. Turn front housing over.
+YZ07927,0000080
+–19–19APR02–2/7
+YZ3682
+–UN–22FEB02
+IMPORTANT: Front housing and rear housing are a
+match set. Mixing and matching of
+housings will shorten the life of your
+unit.
+3. Install front housing assembly.
+YZ07927,0000080
+–19–19APR02–3/7
+YZ3681
+–UN–22FEB02
+4. Remove hoist.
+CTM57 (15APR03)
+30-10
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=86
+Continued on next page
+
+===== PAGE 141 =====
+56000 Series Pump Drives
+30
+11
+YZ07927,0000080
+–19–19APR02–4/7
+YZ3680
+–UN–22FEB02
+NOTE: There are two dowel pins; one on each end of the
+housing.
+5. Install dowel pin.
+YZ07927,0000080
+–19–19APR02–5/7
+YZ3678
+–UN–22FEB02
+6. Install dowel pin.
+YZ07927,0000080
+–19–19APR02–6/7
+YZ3677
+–UN–22FEB02
+7. Apply pipe thread sealer to threads.
+8. Install plug.
+9. Tighten plug.
+Specification
+Plug-to-Front Housing—Torque
+75 N•m (55 lb-ft)
+......................................
+Continued on next page
+CTM57 (15APR03)
+30-11
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=87
+
+===== PAGE 142 =====
+56000 Series Pump Drives
+30
+12
+YZ07927,0000080
+–19–19APR02–7/7
+YZ3673
+–UN–22FEB02
+10. Install bolt washer and nut.
+11. Tighten nut.
+Specification
+Front Housing-to-Rear Housing
+Cap Screw—Torque
+110 N•m (80 lb-ft)
+......................................................
+CTM57 (15APR03)
+30-12
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=88
+
+===== PAGE 143 =====
+56000 Series Pump Drives
+30
+13
+YZ07927,0000053
+–19–22FEB02–1/7
+Assemble and Install Pump Drive Adapter
+YZ3676
+–UN–22APR02
+1. Place pump drive adapter onto front housing.
+2. Install o-ring (A) onto pump adapter.
+3. Lubricate o-ring.
+YZ07927,0000053
+–19–22FEB02–2/7
+YZ3675
+–UN–22FEB02
+4. Install adapter sleeve.
+Continued on next page
+CTM57 (15APR03)
+30-13
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=89
+
+===== PAGE 144 =====
+56000 Series Pump Drives
+30
+14
+YZ07927,0000053
+–19–22FEB02–3/7
+YZ3672
+–UN–22FEB02
+5. Turn pump drive adapter over and place into adapter
+bore.
+YZ07927,0000053
+–19–22FEB02–4/7
+YZ3763
+–UN–25FEB02
+6. Install new o-ring onto input pump adapter.
+7. Lubricate new o-ring.
+Continued on next page
+CTM57 (15APR03)
+30-14
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=90
+
+===== PAGE 145 =====
+56000 Series Pump Drives
+30
+15
+YZ07927,0000053
+–19–22FEB02–5/7
+YZ3671
+–UN–22FEB02
+8. Install input pump adapter.
+YZ07927,0000053
+–19–22FEB02–6/7
+YZ3670
+–UN–22FEB02
+9. Install cap screws into pump adapters and input pump
+adapter.
+YZ07927,0000053
+–19–22FEB02–7/7
+YZ3669
+–UN–22FEB02
+10. Tighten cap screw.
+Specification
+Pump Drive Adapter Cap
+Screw-to-Front Housing—Torque
+380 N•m (280 lb-ft)
+................................
+CTM57 (15APR03)
+30-15
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=91
+
+===== PAGE 146 =====
+56000 Series Pump Drives
+30
+16
+YZ07927,0000081
+–19–19APR02–1/15
+Pipe Plugs and Oil Passage
+1. Install chain hoist to pump drive unit.
+YZ07927,0000081
+–19–19APR02–2/15
+YZ3726
+–UN–22FEB02
+2. Lift pump drive unit into position one.
+YZ07927,0000081
+–19–19APR02–3/15
+YZ3754
+–UN–22FEB02
+NOTE: Each pump drive adapter bore has oil passages
+that should be checked for contamination.
+Continued on next page
+CTM57 (15APR03)
+30-16
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=92
+
+===== PAGE 147 =====
+56000 Series Pump Drives
+30
+17
+YZ07927,0000081
+–19–19APR02–4/15
+YZ3755
+–UN–09APR02
+4. Shine a light into the oil hole (A).
+YZ07927,0000081
+–19–19APR02–5/15
+YZ3732
+–UN–22FEB02
+NOTE: On the top of the unit locate the oil passage and
+check and see if any contamination is present. If
+contamination is found remove before moving to
+the next step.
+5. Inspect oil passage.
+YZ07927,0000081
+–19–19APR02–6/15
+YZ3728
+–UN–22FEB02
+6. Apply teflon sealer to threaded hole.
+CTM57 (15APR03)
+30-17
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=93
+Continued on next page
+
+===== PAGE 148 =====
+56000 Series Pump Drives
+30
+18
+YZ07927,0000081
+–19–19APR02–7/15
+YZ3727
+–UN–22FEB02
+7. Apply teflon sealer to threaded hole.
+YZ07927,0000081
+–19–19APR02–8/15
+YZ3729
+–UN–03APR02
+8. Apply teflon sealer to threaded hole.
+YZ07927,0000081
+–19–19APR02–9/15
+YZ3730
+–UN–22FEB02
+9. Apply teflon sealer to threaded hole.
+CTM57 (15APR03)
+30-18
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=94
+Continued on next page
+
+===== PAGE 149 =====
+56000 Series Pump Drives
+30
+19
+YZ07927,0000081
+–19–19APR02–10/15
+YZ3731
+–UN–22FEB02
+10. Apply teflon sealer to threaded hole.
+YZ07927,0000081
+–19–19APR02–11/15
+YZ3733
+–UN–22FEB02
+11. Apply teflon sealer to threaded hole.
+Continued on next page
+CTM57 (15APR03)
+30-19
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=95
+
+===== PAGE 150 =====
+56000 Series Pump Drives
+30
+20
+YZ07927,0000081
+–19–19APR02–12/15
+YZ3738
+–UN–22FEB02
+12. Install elbow.
+Specification
+Elbow-to-Rear Housing—Turns
+1 1/2 — 2 turns
+.........................................
+.
+YZ07927,0000081
+–19–19APR02–13/15
+YZ3745
+–UN–22FEB02
+13. Install breather.
+Specification
+Breather-to-Elbow—Turn
+1 — 1 1/2 turns
+...................................................
+YZ07927,0000081
+–19–19APR02–14/15
+YZ3739
+–UN–22FEB02
+14. Install magnetic plug.
+CTM57 (15APR03)
+30-20
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=96
+Continued on next page
+
+===== PAGE 151 =====
+56000 Series Pump Drives
+30
+21
+YZ07927,0000081
+–19–19APR02–15/15
+YZ3740
+–UN–22FEB02
+15. Tighten magnetic plug.
+Specification
+Magnetic Plug-to-Rear Housing—
+Torque
+75 N•m (55 lb-ft)
+.............................................................................
+YZ07927,000007C
+–19–19APR02–1/1
+Oil Pump
+YZ3762
+–UN–25FEB02
+The oil pump is used to increase life to the unit by
+keeping the unit cool and offering better lubrication to the
+bearings.
+The oil pump is offered in two sizes:
+• Three gallon pump
+• Six gallon pump
+YZ07927,000007B
+–19–19APR02–1/1
+Pressure Sensor
+YZ3887
+–UN–09APR02
+Some units are equipped with pressure sensors (A). The
+pressure sensor monitors the oil flow and detects
+pressure inside of the unit and sends a signal to the
+operator that the oil flow is missing and in most
+applications the sensor is used to shutdown the machine.
+CTM57 (15APR03)
+30-21
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=97
+
+===== PAGE 152 =====
+56000 Series Pump Drives
+30
+22
+YZ07927,000007A
+–19–19APR02–1/10
+Assemble Oil Pump Assembly
+YZ3737
+–UN–22FEB02
+NOTE: Oil pump shaft has a flat surface, be sure and
+tighten set screw on the flat surface. The gear
+should be 12.7 mm ( .5 in.) from face of oil pump.
+1. Install driven gear onto oil pump shaft.
+Specification
+Gear-to-Oil Pump—Distance
+12.7 mm ( .5 in.)
+...........................................
+Set Screw-to-Shaft—Torque
+25 N•m (18 lb-ft)
+...........................................
+YZ07927,000007A
+–19–19APR02–2/10
+YZ3736
+–UN–22FEB02
+2. Place gasket onto oil pump.
+Continued on next page
+CTM57 (15APR03)
+30-22
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=98
+
+===== PAGE 153 =====
+56000 Series Pump Drives
+30
+23
+YZ07927,000007A
+–19–19APR02–3/10
+YZ3735
+–UN–22FEB02
+3. Apply LOCTITE518 sealant to plate.
+LOCTITE is a trademark of Loctite Corp.
+YZ07927,000007A
+–19–19APR02–4/10
+YZ3734
+–UN–22FEB02
+4. Place plate onto oil pump with Loctite 518 sealant
+away from oil pump.
+Continued on next page
+CTM57 (15APR03)
+30-23
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=99
+
+===== PAGE 154 =====
+56000 Series Pump Drives
+30
+24
+YZ07927,000007A
+–19–19APR02–5/10
+YZ3741
+–UN–22FEB02
+5. Place one cap screw through oil pump through plate to
+help align oil pump assembly.
+Continued on next page
+CTM57 (15APR03)
+30-24
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=100
+
+===== PAGE 155 =====
+56000 Series Pump Drives
+30
+25
+YZ07927,000007A
+–19–19APR02–6/10
+YZ3895
+–UN–18JUN02
+A—2 Bolt, 6 Gallon Pump
+B—4 Bolt, 6 Gallon Pump
+NOTE: The following table information is required for
+proper six gallon oil pump orientation. If your
+unit is equiped with a three gallon oil pump the
+mounting position will not apply. The three
+gallon oil pump installed on earlier units will
+need to be mounted with the “S” in the down
+position.
+The letter “S” stands for suction side of oil
+pump.
+6.SIX GALLON, 4 BOLT OIL PUMP MOUNTING POSITION VIEWED FROM OUTPUT SIDE OF GEAR BOX
+Model 56000
+Input Pinion Gear Clockwise Rotation
+Input Pinion Gear Counter Clockwise Rotation
+Model Code
+Letter “S” Location
+Model Code
+Letter “S” Location
+565LXRX
+Down
+565LXRX
+Up
+565LXXPXX
+Down
+565LXXPXX
+Up
+565LXXCXX
+Down
+565LXXCXX
+Up
+56016X
+Up
+56016X
+Down
+56018X
+Up
+56018X
+Down
+56019X
+Up
+56019X
+Down
+SIX GALLON, 2 BOLT OIL PUMP MOUNTING POSITION VIEWED FROM OUTPUT SIDE OF GEAR BOX
+Model 56000
+Input Pinion Gear Clockwise Rotation
+Input Pinion Gear Counter Clockwise Rotation
+Model Code
+“Arrow” Location
+Model Code
+“Arrow” Location
+565LXRX
+Up
+565LXRX
+Down
+565LXXPXX
+Up
+565LXXPXX
+Down
+565LXXCXX
+Up
+565LXXCXX
+Down
+56016X
+Down
+56016X
+Up
+56018X
+Down
+56018X
+Up
+56019X
+Down
+56019X
+Up
+CTM57 (15APR03)
+30-25
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=101
+Continued on next page
+
+===== PAGE 156 =====
+56000 Series Pump Drives
+30
+26
+YZ07927,000007A
+–19–19APR02–7/10
+YZ3742
+–UN–09APR02
+IMPORTANT: Position “S” (A) or “Arrow” according
+to charts above. If oil pump is
+positioned wrong the oil pump will not
+lubricate the unit. This will shorten the
+life of the unit.
+Install oil pump assembly.
+YZ07927,000007A
+–19–19APR02–8/10
+YZ3743
+–UN–22FEB02
+7. Install cap screws.
+8. Tighten cap screw.
+Specification
+Plate Cap Screw-to-Rear
+Housing—Torque
+25 N•m (18 lb-ft)
+.............................................................
+Continued on next page
+CTM57 (15APR03)
+30-26
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=102
+
+===== PAGE 157 =====
+56000 Series Pump Drives
+30
+27
+YZ07927,000007A
+–19–19APR02–9/10
+YZ3744
+–UN–22FEB02
+9. Tighten cap screw.
+Specification
+Oil Pump Cap Screw-to-Plate—
+Torque
+25 N•m (18 lb-ft)
+.............................................................................
+YZ07927,000007A
+–19–19APR02–10/10
+YZ3746
+–UN–22FEB02
+Identification Tag
+The Identification tag is located on the rear housing and
+above the oil pump.
+NOTE: The information Spec, Model and Serial Number
+will be required when ordering service parts.
+The Identification tag is held on by rivets and should not
+need servicing during the life of the unit.
+CTM57 (15APR03)
+30-27
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=103
+
+===== PAGE 158 =====
+56000 Series Pump Drives
+30
+28
+YZ07927,0000079
+–19–19APR02–1/2
+Install Oil Restricting Orifice
+YZ3848
+–UN–08MAR02
+IMPORTANT: When servicing a unit be sure and
+check for contamination. Blockage
+of the units oil restricting orifice will
+shorten life of unit.
+1. Place orifice into oil passage with small hole in
+orifice going into oil passage port first.
+2. Install orifice with flaring tool.
+3. Install plug.
+4. Tighten plug.
+Specification
+Pipe Plug-to-Rear Housing—
+Torque
+35 N•m (25 lb-ft)
+.......................................................................
+YZ07927,0000079
+–19–19APR02–2/2
+YZ3751
+–UN–22FEB02
+5. Tighten plug.
+Specification
+Pipe Plug-to-Rear Housing—
+Torque
+35 N•m (25 lb-ft)
+.............................................................................
+YZ07927,0000078
+–19–19APR02–1/2
+Install Pump Adapter
+YZ3752
+–UN–22FEB02
+1. Place o-ring on pump adapter.
+2. Grease or lubricate o-ring.
+CTM57 (15APR03)
+30-28
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=104
+Continued on next page
+
+===== PAGE 159 =====
+56000 Series Pump Drives
+30
+29
+YZ07927,0000078
+–19–19APR02–2/2
+YZ3753
+–UN–22FEB02
+3. Install pump adapter.
+4. Tighten cap screw.
+Specification
+Pump Adapter Cap
+Screw-to-Rear Housing—Torque
+380 N•m (280 lb-ft)
+................................
+CTM57 (15APR03)
+30-29
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=105
+
+===== PAGE 160 =====
+56000 Series Pump Drives
+30
+30
+CTM57 (15APR03)
+30-30
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=106
+
+===== PAGE 161 =====
+Group 35
+57000 Series Pump Drive
+35
+1
+YZ07927,0000054
+–19–25FEB02–1/1
+57000 Assembly Procedure
+YZ3849
+–UN–07MAR02
+The 57000 Series pump drive has a maximum rating
+of (522 kW) 950 HP. It is a 4 pump drive and is
+available in SAE pump sizes C, D, E.
+The 57000 series pump drive provides two models,
+one with 14 inch between pump mounting pads and
+the second with 16 inch between pump mounting
+pads. The wide center distance is to accommodate
+increased pump sizes.
+The lube pump supplies oil to all gear meshes, splines
+and bearings at all times using internal plumbing in the
+casting. There are no external lines to leak or become
+broken.
+CTM57 (15APR03)
+35-1
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=107
+
+===== PAGE 162 =====
+57000 Series Pump Drive
+35
+2
+YZ07927,0000076
+–19–16APR02–1/9
+Assemble Gear Assembly
+YZ3850
+–UN–07MAR02
+YZ3768
+–UN–25FEB02
+NOTE: All gear assemblies will assemble in the same
+manner. Always use new bearing when repairing
+FUNK pump drive units.
+Seal side of bearing will be facing away from the
+gear.
+IMPORTANT: Press on the inner race of the bearing.
+Pressing on the outer race will shorten
+the life of the unit.
+Continued on next page
+CTM57 (15APR03)
+35-2
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=108
+
+===== PAGE 163 =====
+57000 Series Pump Drive
+35
+3
+YZ07927,0000076
+–19–16APR02–2/9
+YZ3777
+–UN–25FEB02
+Gear assemblies that are larger than the pump adapter
+ports must be loaded from the input port of housing.
+CAUTION: Secure the housing so that the
+housing can not slip or move when placing
+gear assemblies into position to be installed
+into the housing.
+1. Position the housing so you can place the gear
+assemblies into the input port side.
+YZ07927,0000076
+–19–16APR02–3/9
+YZ3778
+–UN–25FEB02
+CAUTION: Gear assemblies gear teeth are
+sharp. Wear gloves or use caution when
+handling and positioning into housing.
+2. Place gear assembly into housing.
+Continued on next page
+CTM57 (15APR03)
+35-3
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=109
+
+===== PAGE 164 =====
+57000 Series Pump Drive
+35
+4
+YZ07927,0000076
+–19–16APR02–4/9
+YZ3779
+–UN–25FEB02
+NOTE: Some sub assemblies can be installed with both
+bearing installed onto the gear.
+3. Place gear assembly into bearing bore.
+YZ07927,0000076
+–19–16APR02–5/9
+YZ3781
+–UN–25FEB02
+NOTE: When installing gear assemblies or bearing
+always use the proper bearing driver that will drive
+only on the inner or outer bearing race depending
+on if the bearing is going into a bore or onto a
+shaft.
+Continued on next page
+CTM57 (15APR03)
+35-4
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=110
+
+===== PAGE 165 =====
+57000 Series Pump Drive
+35
+5
+YZ07927,0000076
+–19–16APR02–6/9
+YZ3780
+–UN–25FEB02
+4. Gear assemblies must be driven into bearing bore.
+YZ07927,0000076
+–19–16APR02–7/9
+YZ3782
+–UN–25FEB02
+5. The Identification tag is located on the rear housing
+and to the right of the oil pump
+NOTE: The information Spec, Model and Serial Number
+will be required when ordering service parts.
+The Identification tag is held on by rivets and should
+not need servicing during the life of the unit.
+Continued on next page
+CTM57 (15APR03)
+35-5
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=111
+
+===== PAGE 166 =====
+57000 Series Pump Drive
+35
+6
+YZ07927,0000076
+–19–16APR02–8/9
+YZ3783
+–UN–25FEB02
+6. Install magnetic plug.
+Specification
+Magnetic Plug-to-Housing—
+Torque
+90 N•m (65 lb-ft)
+.............................................................................
+YZ07927,0000076
+–19–16APR02–9/9
+YZ3784
+–UN–25FEB02
+7. Install plug.
+Specification
+Plug-to-Housing—Torque
+45 N•m (35 lb-ft)
+................................................
+CTM57 (15APR03)
+35-6
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=112
+
+===== PAGE 167 =====
+57000 Series Pump Drive
+35
+7
+YZ07927,000008D
+–19–05JUN02–1/5
+Install Output Pump Adapter
+YZ3787
+–UN–25FEB02
+NOTE: When installing pump adapter be sure to position
+the adapter so that the word TOP is in the proper
+position.
+IMPORTANT: Incorrect positioning of pump adapter
+will shorten the life of the unit.
+YZ07927,000008D
+–19–05JUN02–2/5
+YZ3785
+–UN–28FEB02
+1. Apply a 6 mm (1/4 in.) bead of silicone to pump
+adapter.
+2. The pump adapter must be positioned so the word
+TOP is position toward the top of the unit.
+Continued on next page
+CTM57 (15APR03)
+35-7
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=113
+
+===== PAGE 168 =====
+57000 Series Pump Drive
+35
+8
+YZ07927,000008D
+–19–05JUN02–3/5
+YZ3786
+–UN–25FEB02
+3. Install pump adapters.
+YZ07927,000008D
+–19–05JUN02–4/5
+YZ3788
+–UN–25FEB02
+NOTE: Install pump adapter sleeves if the unit is going to
+be stored for a period of time.
+CAUTION: Pump adapter sleeves are a slip fit
+and must be secured or they will fall out
+whenever moving unit.
+4. Install pump adapter sleeves.
+IMPORTANT: Models 5716 have drilled through holes
+and must have Loctite applied to cap
+screws to prevent oil leaks. Models
+5714 have dry holes and do not require
+Loctite.
+5. Install cap screw.
+Continued on next page
+CTM57 (15APR03)
+35-8
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=114
+
+===== PAGE 169 =====
+57000 Series Pump Drive
+35
+9
+YZ07927,000008D
+–19–05JUN02–5/5
+YZ3814
+–UN–25FEB02
+6. Tighten cap screw.
+Specification
+Pump Adapter Cap
+Screw-to-Rear Housing—Torque
+380 N•m (280 lb-ft)
+................................
+CTM57 (15APR03)
+35-9
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=115
+
+===== PAGE 170 =====
+57000 Series Pump Drive
+35
+10
+YZ07927,0000075
+–19–16APR02–1/6
+Install Input Pump Adapter
+YZ3813
+–UN–25FEB02
+1. Install input gear assembly.
+YZ07927,0000075
+–19–16APR02–2/6
+YZ3790
+–UN–25FEB02
+IMPORTANT: The word “TOP” must be installed in
+the “up” position. The 57000 units are
+“Position One Only”.
+2. Place input pump adapter on housing.
+Continued on next page
+CTM57 (15APR03)
+35-10
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=116
+
+===== PAGE 171 =====
+57000 Series Pump Drive
+35
+11
+YZ07927,0000075
+–19–16APR02–3/6
+YZ3791
+–UN–25FEB02
+3. Apply 6 mm (1/4 in.) bead of silicone onto input pump
+adapter.
+YZ07927,0000075
+–19–16APR02–4/6
+YZ3853
+–UN–07MAR02
+4. Turn input adapter over and place into housing.
+Continued on next page
+CTM57 (15APR03)
+35-11
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=117
+
+===== PAGE 172 =====
+57000 Series Pump Drive
+35
+12
+YZ07927,0000075
+–19–16APR02–5/6
+YZ3854
+–UN–07MAR02
+IMPORTANT: Models 5716 have drilled through holes
+and must have Loctite applied to cap
+screws to prevent oil leaks. Models
+5714 have dry holes and do not require
+Loctite.
+5. Apply Medium Strength Loctite 242 onto cap screw
+threads.
+YZ07927,0000075
+–19–16APR02–6/6
+YZ3855
+–UN–07MAR02
+6. Tighten cap screw.
+Specification
+Input Adapter Cap
+Screw-to-Housing—Torque
+380 N•m (280 lb-ft)
+.........................................
+CTM57 (15APR03)
+35-12
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=118
+
+===== PAGE 173 =====
+57000 Series Pump Drive
+35
+13
+YZ07927,0000074
+–19–16APR02–1/7
+Assemble Engine Adapter
+YZ3856
+–UN–22APR02
+NOTE: Install oil seal (A) from transmission side of
+engine adapter. The rubber lip of the oil seal must
+point toward the inside of pump drive gear box.
+1. Install oil seal (A).
+2. Install o-ring (B).
+YZ07927,0000074
+–19–16APR02–2/7
+YZ3857
+–UN–07MAR02
+3. Lubricate oil seal.
+Continued on next page
+CTM57 (15APR03)
+35-13
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=119
+
+===== PAGE 174 =====
+57000 Series Pump Drive
+35
+14
+YZ07927,0000074
+–19–16APR02–3/7
+YZ3858
+–UN–07MAR02
+4. Lubricate o-ring.
+YZ07927,0000074
+–19–16APR02–4/7
+YZ3859
+–UN–07MAR02
+5. Turn engine adapter over and place into input adapter
+plate.
+Continued on next page
+CTM57 (15APR03)
+35-14
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=120
+
+===== PAGE 175 =====
+57000 Series Pump Drive
+35
+15
+YZ07927,0000074
+–19–16APR02–5/7
+YZ3860
+–UN–07MAR02
+6. Install cap screw.
+7. Tighten cap screw.
+Specification
+Engine Adapter Cap
+Screw-to-Input Adapter—Torque
+380 N•m (280 lb-ft)
+.................................
+YZ07927,0000074
+–19–16APR02–6/7
+YZ3861
+–UN–07MAR02
+8. Install input shaft.
+Continued on next page
+CTM57 (15APR03)
+35-15
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=121
+
+===== PAGE 176 =====
+57000 Series Pump Drive
+35
+16
+YZ07927,0000074
+–19–16APR02–7/7
+YZ3815
+–UN–25FEB02
+9. Install elbow.
+Specification
+Elbow-to-Housing—Turns
+1 1/2 — 2 turns
+..................................................
+10. Install breather.
+Specification
+Breather-to-Elbow—Turns
+1 — 1 1/2 turns
+.................................................
+CTM57 (15APR03)
+35-16
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=122
+
+===== PAGE 177 =====
+57000 Series Pump Drive
+35
+17
+YZ07927,0000055
+–19–07MAR02–1/7
+57000 Oil Pump Assembly
+YZ3767
+–UN–20MAR02
+A—Oil Pump
+B—Set Screw
+C—Gear
+D—Plate
+The lube pump supplies oil to all gear meshes, splines
+and bearings using internal plumbing in the casting.
+YZ07927,0000055
+–19–07MAR02–2/7
+YZ3770
+–UN–25FEB02
+1. Apply Medium Strength LOCTITE242 to set screw.
+LOCTITE is a trademark of Loctite Corp.
+Continued on next page
+CTM57 (15APR03)
+35-17
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=123
+
+===== PAGE 178 =====
+57000 Series Pump Drive
+35
+18
+YZ07927,0000055
+–19–07MAR02–3/7
+YZ3771
+–UN–25FEB02
+2. Start set screw into gear.
+YZ07927,0000055
+–19–07MAR02–4/7
+YZ3776
+–UN–25FEB02
+NOTE: Oil pump shaft has a flat surface, be sure and
+tighten set screw on the flat surface. The gear
+should be 12.7 mm ( .5 in.) from face of oil pump.
+3. Install gear onto oil pump shaft.
+Specification
+Gear-to-Oil Pump—Distance
+12.7 mm ( .5 in.)
+...........................................
+4. Tighten set screw against the flat side of the oil pump
+shaft.
+Specification
+Set Screw-to-Shaft—Torque
+25 N•m (18 lb-ft)
+...........................................
+YZ07927,0000055
+–19–07MAR02–5/7
+YZ3852
+–UN–07MAR02
+5. Apply Medium Strength Loctite 242 onto cap screws.
+CTM57 (15APR03)
+35-18
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=124
+Continued on next page
+
+===== PAGE 179 =====
+57000 Series Pump Drive
+35
+19
+YZ07927,0000055
+–19–07MAR02–6/7
+YZ3851
+–UN–07MAR02
+6. Apply Loctite 518 to the plate and the housing
+7. Place plate onto the oil pump.
+Continued on next page
+CTM57 (15APR03)
+35-19
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=125
+
+===== PAGE 180 =====
+57000 Series Pump Drive
+35
+20
+YZ07927,0000055
+–19–07MAR02–7/7
+YZ3896
+–UN–18JUN02
+A—Six gallon, two bolt hole oil pump
+B—Arrow location
+NOTE: The following table information is required for
+proper oil pump orientation.
+8.SIX GALLON, 2 BOLT OIL PUMP MOUNTING POSITION VIEWED FROM OUTPUT SIDE OF GEAR BOX
+Model 57000
+Input Pinion Gear Clockwise Rotation
+Input Pinion Gear Counter Clockwise Rotation
+Model Code
+“Arrow” Location
+Model Code
+“Arrow” Location
+5714PXXXXX
+Down
+5714PXXXXX
+Up
+5714RXXXXX
+Down
+5714RXXXXX
+Up
+5714CXXXXX
+Down
+5714CXXXXX
+Up
+5716PXXXXX
+Down
+5716PXXXXX
+Up
+5716RXXXXX
+Down
+5716RXXXXX
+Up
+5716CXXXXX
+Down
+5716CXXXXX
+Up
+IMPORTANT: Arrow indicates direction of oil flow
+through oil pump if rotation is
+counterclockwise as viewed from the
+arrow side (Rear).
+Position “Arrow” according to charts
+above. If oil pump is positioned wrong
+the oil pump will not lubricate the unit.
+This will shorten the life of the unit.
+Install pump onto 57000 housing.
+CTM57 (15APR03)
+35-20
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=126
+
+===== PAGE 181 =====
+Group 40
+Clutch Adjustments
+40
+1
+YZ07927,0000029
+–19–05FEB02–1/1
+Clutch Assembly Theory of Operation
+YZ3877
+–UN–11MAR02
+Clutches used with FUNK pump Drives are a friction type.
+This type clutch allows switching power on and off at any
+time with the engine running. These Clutches have a high
+capacity for transferring power, but they do have limits.
+IMPORTANT: Do not overload the clutch or run while
+not properly adjusted. This will cause
+the clutch to generate heat which will
+quickly destroy the clutch.
+The Clutch assembly is mounted on the input shaft. Teeth
+molded on the outside diameter of the clutch friction plate
+engage the internal teeth of the driving ring that is
+mounted on the engine flywheel.
+The clutch is engaged and disengaged through a lever
+link system connected to a sliding sleeve. The sliding
+sleeve is moved back and forth on the input shaft by a
+fork mounted on a operating shaft installed through the
+clutch housing. The sliding sleeve bearing is lubricated
+through a grease fitting located on the outside of the
+clutch housing.
+CTM57 (15APR03)
+40-1
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=127
+
+===== PAGE 182 =====
+Clutch Adjustments
+40
+2
+YZ07927,000002A
+–19–05FEB02–1/1
+Typical Clutch Assemblies Used with Funk Pump Drives
+TYPICAL CLUTCH ASSEMBLIES USED WITH FUNK PUMP DRIVES
+Description
+Assembly Number
+Replaces
+C107 / 7 inch / One Plate / Bronze Collar
+40003829
+(4003519)
+C108 / 8 inch / One Plate / Bronze Collar
+40003830
+(4000182)
+C110 / 10 inch / One Plate / Bronze Collar
+40003831
+(4000675)
+C110 / 10 inch / One Plate / Ball Bearing
+40003832
+(4000870)
+Collar
+C111 / 11 inch / One Plate / Bronze Collar
+40003833
+(4000185)
+C111 / 11 inch / One Plate / Ball Bearing
+40003834
+(4003361)
+Collar
+SL111 / 11 inch / One Plate / Bronze Collar
+40003835
+(4003042)
+SL211 / 11 inch / Two Plate / Bronze Collar
+40003836
+(4000800)
+SP211 / 11 inch / Two Plate / Bronze Collar
+40003837
+(4000174)
+SP211 / 11 inch / Two Plate / Bronze Collar
+40003838
+(4003442)
+SP114 / 14 inch / One Plate / Bronze Collar
+40003839
+(4000189)
+SP214 / 14 inch / Two Plate / Bronze Collar
+40003840
+(4000685
+CTM57 (15APR03)
+40-2
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=128
+
+===== PAGE 183 =====
+Clutch Adjustments
+40
+3
+CTM57 (15APR03)
+40-3
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=129
+
+===== PAGE 184 =====
+Clutch Adjustments
+40
+4
+YZ07927,000002B
+–19–05FEB02–1/3
+Check Clutch Adjustment
+YZ3878
+–UN–11MAR02
+A—Cast hex shape
+Check Clutch Adjustment Types C-107 / C-108 / C-110 /
+C-111 / SP-111 / SP-211 / SP114 / SP214
+IMPORTANT: New Clutch Driven pump drives should
+have the clutch adjustment checked
+before being placed in service.
+Check clutch adjustment daily, or after
+every 10 hours of operation.
+NOTE: Handle has cast hex shape (A) to allow use of
+torque wrench.
+Clutch adjustment is necessary if:
+• The torque required to engage the clutch is at or less
+than the minimum values shown in the table.
+• The clutch does not pull, heats up, or jumps out of
+engagement.
+Methods for checking clutch adjustment
+FUNK recommends two methods for checking the clutch
+adjustment. The method to be used depends on the type
+of operating handle equipped with the clutch.
+Check adjustment using method one
+Method one measures the torque needed to engage the
+clutch. This requires the clutch handle to be of the type
+that has a hex head shape cast as part of the lever.
+NOTE: Clutch operating levers that have the hex head
+shape for use with a torque wrench are available
+as a service part from FUNK.
+1. Use a torque wrench on the hex part of the clutch
+handle to measure the torque in newton-meter (N•m)
+or pound-foot (lb-ft) required to engage the clutch.
+2. Use the table to determine the minimum and maximum
+operating torque values for your clutch.
+3. If clutch adjustment is necessary, see “Adjust Clutch”
+procedure in this group.
+CTM57 (15APR03)
+40-4
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=130
+Continued on next page
+
+===== PAGE 185 =====
+Clutch Adjustments
+40
+5
+YZ07927,000002B
+–19–05FEB02–2/3
+NOTE: SL-111 (Spring Loaded) clutches do not require
+adjustment.
+SL-211 (Spring Loaded) clutches may be
+adjusted. See check adjustment procedure later in
+this section.
+CLUTCH ADJUSTMENT TABLE
+Operating Shaft
+Operating Shaft
+Clutch Model
+Torque Minimum
+Torque Maximum
+C-107
+90 N•m (66 lb-ft)
+117 N•m (86 lb-ft)
+C-108
+96 N•m (71 lb-ft)
+128 N•m (94 lb-ft)
+C-110 & C-111
+119 N•m (88 lb-ft)
+159 N•m (117 lb-ft)
+SP-111
+146 N•m (108 lb-ft)
+193 N•m (142 lb-ft)
+SP-211
+182 N•m (134 lb-ft)
+392 N•m (289 lb-ft)
+Continued on next page
+CTM57 (15APR03)
+40-5
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=131
+
+===== PAGE 186 =====
+Clutch Adjustments
+40
+6
+YZ07927,000002B
+–19–05FEB02–3/3
+YZ3879
+–UN–11MAR02
+Check Clutch Adjustment (Cont.)
+Check Adjustment using method two
+Method two measures the force needed to engage the
+clutch.
+1. Attach a spring scale to a stationary point and to the
+clutch operating handle at a given distance up from the
+center line of the operating shaft, ref. (A).
+2. Use the table to determine the length of (A) dimension
+and the force required for your particular clutch and
+operating handle.
+3. If clutch adjustment is necessary, see “Adjust Clutch”
+procedure in this section.
+NOTE: Force specifications are Newton (pound). Length
+dimensions are millimeter (inch).
+CHECK ADJUSTMENT METHOD TWO
+Operating Handle Force
+Operating Handle Force
+Clutch Model
+Length “L”
+Minimum
+Maximum
+C-107
+258 (58)
+338 (76)
+345 (13.6)
+C-108
+280 (63)
+369 (83)
+345 (13.6)
+C-110 & C-111
+347 (78)
+458 (103)
+345 (13.6)
+SP-111
+423 (95)
+556 (125)
+345 (13.6)
+SP-211
+525 (118)
+694 (156)
+345 (13.6)
+SP-114 & SP-214
+547 (123)
+725 (163)
+541 (21.3)
+CTM57 (15APR03)
+40-6
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=132
+
+===== PAGE 187 =====
+Clutch Adjustments
+40
+7
+YZ07927,0000048
+–19–08FEB02–1/1
+Check Clutch Adjustment Type SL-111/211
+YZ3881
+–UN–12MAR02
+A—Back Plate
+B—Lever
+Check adjustment of SL-111 clutch
+Sl-111 Clutches do not require adjustments.
+Check adjustment of SL-211 clutch
+When the clutch is new and in the engaged position there
+is a space, reference Dimension “F” 1.6 (1/16 inch)
+between hub and back plate (A) and lever (B). As driving
+plates wear this clearance decreases. If there is no
+clearance the clutch spring pressure will be applied to the
+lever tips instead of the driving plates, and the clutch will
+slip.
+The clutch should be adjusted when free travel reference
+Dimension “D” is less than 1.6 (1/16 inch).
+CTM57 (15APR03)
+40-7
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=133
+
+===== PAGE 188 =====
+Clutch Adjustments
+40
+8
+YZ07927,000002C
+–19–06FEB02–1/1
+Adjust Clutch Type SL-211 (Spring Loaded Clutch)
+YZ3882
+–UN–12MAR02
+A—Cap Screw
+B—Adjusting Ring
+C—Floating Plate
+SL-211 CLUTCH ADJUSTMENT TABLE
+Type
+Clutch
+Disengaged
+Engage
+Free Travel
+Working
+Clearance
+Clearance
+Gauge
+Diameter
+Dimension
+Dimension
+Dimension
+Travel
+“F”
+“F,”
+Thickness
+”A”
+“B”
+“B”
+“D”
+Dimension
+“G”
+“E”
+SL-211
+292 (11-1/2)
+157 (6-3/16)
+172 (6-25/32)
+5.56 (7/32)
+15.1 (19/32)
+1.59 (1/16)
+3.2 (1/8)
+1.59 (1/16)
+1. Park vehicle on a level surface.
+2. Lower all equipment to the ground.
+3. Stop engine and remove ignition key.
+4. Engage parking brake.
+5. Place blocks in front and behind wheels to prevent
+vehicle from rolling.
+6. Disengage the clutch.
+CAUTION: Do not operate engine with the
+inspection/instruction cover plate removed.
+Contact with the rotating parts will cause
+personal injury.
+7. Remove the inspection/instruction cover plate.
+8. Remove four cap screws (A).
+9. Turn adjusting ring (B) counter clockwise until a
+feeler gauge 1.59 mm (.062) thick can be inserted
+between the adjusting ring and the floating plate
+(C).
+10. Turn the adjusting ring clockwise until the feeler
+gauge is clamped just tight enough to be removed.
+11. Remove the feeler gauge.
+12. Align the nearest four cap screw holes in the
+adjusting ring and the floating plate.
+13. Install four cap screws.
+14. Tighten cap screw
+Specification
+Adjusting Ring Cap
+Screw-to-Floating Plate—
+Torque
+52 N•m (48 lb-ft)
+.......................................................................
+15. Replace the inspection/instruction cover plate.
+CTM57 (15APR03)
+40-8
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=134
+
+===== PAGE 189 =====
+Clutch Adjustments
+40
+9
+YZ07927,000002E
+–19–06FEB02–1/1
+Exploded View of Single Plate Clutch Assembly
+YZ3883
+–UN–20MAR02
+1—Pilot bearing
+11—Finger lever pin (4)
+21—Washer (8)
+31—Hose fitting
+2—Nut
+12—Finger lever (4)
+22—Shim (2)
+32—Hose fitting
+3—Lock
+13—Cotter pin (4)
+23—Cone collar, half (2)
+33—Lube hose
+4—Driving ring
+14—Finger lever spring (4)
+24—Hex nut (2)
+34—Hex hd. cap screw (2)
+5—Hub and back plate
+15—Washer (4)
+25—Hex hd. cap screw (2)
+35—Throwout yoke
+6—Clutch spring (6)
+16—Washer (8)
+26—Adjusting yoke
+36—Woodruff key (2)
+7—Clutch driving plate
+17—Headed pin (4)
+27—Sliding sleeve
+37—Operating shaft
+8—Floating plate
+18—Lever link headed pin
+28—Grease fitting
+38—Handle
+9—Adjusting lock pin
+19—Lever link (16)
+29—Hex jam nut
+39—Cap screw
+10—Adjust. lock pin spring
+20—Cotter pin (8)
+30—Lock washer
+NOTE: The clutch shown is a C-110 or C-111 type
+with bronze collar and single clutch driving
+plate. Other clutches used are similar.
+CTM57 (15APR03)
+40-9
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=135
+
+===== PAGE 190 =====
+Clutch Adjustments
+40
+10
+YZ07927,000002F
+–19–06FEB02–1/1
+Exploded View of Double Plate Clutch Assembly
+YZ3884
+–UN–20MAR02
+1—Pilot bearing
+10—Spring washer (6)
+19—Sliding sleeve
+28—Hose fitting
+2—Nut
+11—Cotter pin (3)
+20—Cap screw (2)
+29—Lube hose
+3—Lock
+12—Lever (3)
+21—Hex nut (2)
+30—Operating shaft
+4—Driving ring
+13—Spring
+22—Shim (2)
+31—Woodruff key (2)
+5—Hub and back plate
+14—Adjusting lock pin
+23—Cone collar, half (2)
+32—Hex hd. cap screw (2)
+6—Driving plate (2)
+15—Adjusting ring
+24—Grease fitting
+33—Lock washer (2)
+7—Center plate
+16—Cotter pin (6)
+25—Hex jam nut
+34—Throwout yoke
+8—Floating plate
+17—Lever link (6)
+26—Lock washer
+35—Handle
+9—Lever pin (3)
+18—lever pin (6)
+27—Hose fitting
+NOTE: The clutch shown is a SP-211 type with a
+bronze collar and two clutch driving plates.
+Other clutches used are similar.
+CTM57 (15APR03)
+40-10
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=136
+
+===== PAGE 191 =====
+Group 200
+Other Materials, Specifications and Torque Values
+200
+1
+YZ07927,0000070
+–19–16APR02–1/2
+Other Material
+Number
+Name
+Use
+Loctite 592 (U.S.)
+Pipe Sealant with Teflon
+Pipe Plugs
+Loctite 592 (U.S.)
+Pipe Sealant with Teflon
+Magnetic Plugs
+Loctite 592 (U.S.)
+Pipe Sealant with Teflon
+Breathers
+Loctite 242 (U.S.)
+Medium Strength Thread Lock and
+Sump Tube Cap Screw
+Sealer
+Number
+Name
+Use
+Loctite 242 (U.S.)
+Medium Strength Thread Lock and
+Outer Race of Roller Bearing
+Sealer
+Loctite 242 (U.S.)
+Medium Strength Thread Lock and
+Front Housing Expansion Plug
+Sealer
+Loctite 242 (U.S.)
+Medium Strength Thread Lock and
+Input Adapter Cap Screw
+Sealer
+Number
+Name
+Use
+Loctite 242 (U.S.)
+Medium Strength Thread Lock and
+Oil Pump Gear Set Screw
+Sealer
+Number
+Name
+Use
+Loctite 242 (U.S.)
+Medium Strength Thread Lock and
+Oil Pump Cap Screw
+Sealer
+Number
+Name
+Use
+Loctite 262 (U.S.)
+High Strength Thread Lock and
+Threads on Disconnect Assembly
+Sealer
+Silicone Adhesive Sealant # 5005
+Silicone Adhesive Sealant
+Pump Drive Adapter Pads
+(U.S.)
+Number
+Name
+Use
+Silicone Adhesive Sealant # 5005
+Silicone Adhesive Sealant
+Engine Adapter Housing
+(U.S.)
+CTM57 (15APR03)
+200-1
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=137
+Continued on next page
+
+===== PAGE 192 =====
+Other Materials, Specifications and Torque Values
+200
+2
+YZ07927,0000070
+–19–16APR02–2/2
+Number
+Name
+Use
+Loctite 518 (U.S.)
+Gasket Eliminator or High Flex
+Oil Pump Plate
+Form-in-Place Gasket
+CTM57 (15APR03)
+200-2
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=138
+
+===== PAGE 193 =====
+Other Materials, Specifications and Torque Values
+200
+3
+YZ07927,0000060
+–19–22MAR02–1/2
+Group 16 Specifications for 28000, 59000,
+and 61000 Series Pump Drives
+Item
+Measurement
+Specification
+Pump Drive Pad Studs
+Torque
+203 N•m (150 lb-ft)
+Clutch Housing and Pump Drive
+Torque
+203 N•m (150 lb-ft)
+Pads
+Plug
+Torque
+25 N•m (20 lb-ft)
+Breather-to-Housing
+Turns
+1 1/2 — 2 turns
+Plug
+Torque
+45 N•m (35 lb-ft)
+Plug
+Torque
+45 N•m (35 lb-ft)
+Plug
+Torque
+25 N•m (20 lb-ft)
+Plug
+Torque
+25 N•m (20 lb-ft)
+Adapter Pad Cap Screw-to-Housing
+Torque
+203 N•m (150 lb-ft)
+Engine Adapter Cap Screw
+Torque
+203 N•m (150 lb-ft)
+Pipe Plug-to-Housing
+Torque
+25 N•m ( 20 lb-ft)
+Pipe plug-to-Housing
+Torque
+25 N•m ( 20 lb-ft)
+Pipe Plug-to-Housing
+Torque
+25 N•m ( 20 lb-ft)
+Pipe Plug-to-Housing
+Torque
+25 N•m ( 20 lb-ft)
+Pipe Plug-to-Housing
+Torque
+45 N•m ( 35 lb-ft)
+Magnetic Plug-to-Housing
+Torque
+45 N•m ( 35 lb-ft)
+90° Elbow-to-Housing
+Turns
+1 1/2 — 2 turns
+Breather-to-Elbow
+Torque
+25 N•m ( 20 lb-ft)
+Cap Screw-to-Housing
+Torque
+203 N•m (150 lb-ft)
+Engine Adapter Cap
+Torque
+203 N•m (150 lb-ft)
+Screw-to-Housing
+Threaded Stud-to-Housing
+Torque
+203 N•m (150 lb-ft)
+CTM57 (15APR03)
+200-3
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=139
+Continued on next page
+
+===== PAGE 194 =====
+Other Materials, Specifications and Torque Values
+200
+4
+YZ07927,0000060
+–19–22MAR02–2/2
+Item
+Measurement
+Specification
+Adapter Nut-to-Housing
+Torque
+203 N•m (150 lb-ft)
+Disconnect Assembly
+Torque
+35 N•m (26 lb-ft)
+Nut-to-Disconnect Assembly
+Output Assembly Cap Srew-to-Rear
+Torque
+203 N•m (150 lb-ft)
+Housing
+CTM57 (15APR03)
+200-4
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=140
+
+===== PAGE 195 =====
+Other Materials, Specifications and Torque Values
+200
+5
+YZ07927,0000061
+–19–22MAR02–1/1
+Group 17 Specifications 56000 Series Pump
+Drives
+Item
+Measurement
+Specification
+Sump Tube Cap Screw-to-Rear
+Torque
+20 N•m (16 lb-ft)
+Housing
+Plug-to-Front Housing
+Torque
+75 N•m (55 lb-ft)
+Front Housing-to-Rear Housing Cap
+Torque
+110 N•m (80 lb-ft)
+Screw
+Pump Drive Adapter Cap
+Torque
+380 N•m (280 lb-ft)
+Screw-to-Front Housing
+Elbow-to-Rear Housing
+Turns
+1 1/2 — 2 turns
+Magnetic Plug-to-Rear Housing
+Torque
+75 N•m (55 lb-ft)
+Gear-to-Oil Pump
+Distance
+12.7 mm ( .5 in.)
+Set Screw-to-Shaft
+Torque
+25 N•m (18 lb-ft)
+Plate Cap Screw-to-Rear Housing
+Torque
+25 N•m (18 lb-ft)
+Oil Pump Cap Screw-to-Plate
+Torque
+25 N•m (18 lb-ft)
+Pipe Plug-to-Rear Housing
+Torque
+35 N•m (25 lb-ft)
+Pump Adapter Cap Screw-to-Rear
+Torque
+380 N•m (280 lb-ft)
+Housing
+CTM57 (15APR03)
+200-5
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=141
+
+===== PAGE 196 =====
+Other Materials, Specifications and Torque Values
+200
+6
+YZ07927,0000062
+–19–22MAR02–1/1
+Group 18 Specifications 57000 Series Pump
+Drives
+Item
+Measurement
+Specification
+Magnetic plug-to-Housing
+Torque
+90 N•m (65 lb-ft)
+Plug-to-Housing
+Torque
+45 N•m (35 lb-ft)
+Pump Adapter Cap Screw-to-Rear
+Torque
+380 N•m (280 lb-ft)
+Housing
+Input Adapter Cap Screw-to-Housing
+Torque
+380 N•m (280 lb-ft)
+Engine Adapter Cap Screw-to-Input
+Torque
+380 N•m (280 lb-ft)
+Adapter
+Gear-to-Oil Pump
+Distance
+12.7 mm ( .5 in.)
+Set Screw-to-Shaft
+Torque
+25 N•m (18 lb-ft)
+YZ07927,0000063
+–19–22MAR02–1/1
+Group 20 Specifications Clutch Adjustments
+Item
+Measurement
+Specification
+Adjusting Ring Cap
+Torque
+52 N•m (48 lb-ft)
+Screw-to-Floating Plate
+CTM57 (15APR03)
+200-6
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=142
+
+===== PAGE 197 =====
+Other Materials, Specifications and Torque Values
+200
+7
+YZ07927,0000016
+–19–05FEB02–1/2
+Conversion Chart (English to Metric)
+LENGTH
+Inches (in)
+x 25.4 = Millimeters (mm)
+x 0.0394 = Inches (in)
+Feet (ft)
+x 0.305 = Metres (m)
+x 3.281 = Feet (ft)
+Miles
+x 1.609 = Kilometers (km)
+x 0.621 = Miles
+VOLUME
+Cubic inches (cu in; in3)
+x 16.387 = Cubic centimeters (cc; cm3
+x 0.061 = Cubic inches (cu in; in3)
+Imperial pints (Imp pt)
+x 0.568 = Liters (l)
+x 1.76 = Imperial pints (Imp pt)
+Imperial quarts (Imp qt)
+x 1.137 = liters (l)
+x 0.88 =Imperial quarts (Imp qt)
+Imperial quarts (Imp qt)
+x 1.201 =US quarts (US qt)
+x 0.833 =Imperial quarts (Imp qt)
+US quarts (US qt)
+x 0.946 = Liters (l)
+x 1.057 = US quarts (US qt)
+Imperial gallons (Imp gal)
+x 4.546 = liters (l)
+x 0.22 = Imperial gallons (lmp gal)
+Imperial gallons (Imp gal)
+x 1.201 =Liters (l)
+x 0.833 = Imperial gallons (Imp gal)
+US gallons (US gal)
+x 3.785 = liters (l)
+x 0.264 = US gallons (US fal)
+MASS (WEIGHT)
+Ounces (oz)
+x 28.35 = Grams (g)
+x 0.035 = Ounces (oz)
+Pounds (lb)
+x 0.454 = Kilograms (kg)
+x 2.205 = Pounds (lb)
+POWER
+Horsepower (hp)
+x 745.7 = Watts (W)
+x 0.0013 = horsepower (hp)
+FORCE
+Ounces-force (ozf; oz)
+x 0.278 = Newtons (N)
+x 3.6 = Ounces-force (ozf; oz)
+Pounds-force (lbf; lb)
+x 4.448 = Newtons (N)
+x 0.225 = Pounds-force (lbf; lb)
+Newtons (N)
+x 0.1 = Kilograms-force (kgf;kg)
+x 9.81 = Newtons (N)
+PRESSURE
+Pounds-force per square inch (psi; lbf/in2;
+x 0.070 = Kilograms-force per square
+x 14223 = Pounds-force per square inch (psi;
+lb/in2)
+centimeter (kgf/cm2; kg/cm2)
+lbf/in2; lb/in2)
+Pounds-force per square inch (psi; lbf/in2;
+x 0.068 = atmospheres (atm)
+x 14.696 = Pounds-force per square inch
+lb/in2)
+(psi; lbf/in2; lb/in2)
+Pounds-force per square inch (psi; lbf/in2;
+x 0.069 = Bars
+x 14.5 = Pounds-force per square inch (psi;
+lb/in2)
+lbf/in2; lb/in2)
+Pounds-force per square inch (psi; lbf/in2;
+x 6.895 = Kilopascals (kPa)
+x 0.145 = Pounds-force per square inch (psi;
+lb/in2)
+lbf/in2; lb/in2)
+Kilopascals (kPa)
+x 0.01 = Kilograms-force per square
+x 98.1 = Kilopascals (kPa)
+centimeter (kaf/cm2; ka/cm2)
+TORQUE (MOMEMT OF FORCE)
+Pounds-force inches (lbf in; lb in)
+x 1.152 = Kilograms-force centimeter (kaf/cm;
+x 0.868 = Pounds-force inches (lbf in; lb in)
+kg cm)
+Pounds-force inches (lbf in; lb in)
+x 0.113 = Newton metres (Nm)
+x 8.85 = Pounds-force inches (lbf in; lb in)
+Pounds-force inches (lbf in; lb in)
+x 0.083 = Pounds-force feet (lbf ft; lb-ft)
+x 12 = Pounds-force inches (lbf in; lb in)
+Pounds-force feet (lbf ft; lb-ft)
+x 0.138 = Kilograms-force metres (kgf m; kg
+x 7.233 = Pounds-force feet (lbf ft; lb-ft)
+m)
+Pounds-force feet (lbf ft; lb-ft)
+x 1.356 = Newton metres (Nm)
+x 0.738 = Pounds-force feet (lbf ft; lb-ft)
+Newton metres (Nm)
+x 0.102 = Kilograms-forec metres (kgf m; fg
+x 9.804 = Newton metres (Nm)
+m)
+SPEED
+Miles per hour (miles/hr; mph)
+x 1.609 - Kilometers per hour (km/hr; kph)
+x 0.621 = Miles per hour (miles/hr; mph)
+TEMPERATURE
+CTM57 (15APR03)
+200-7
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=143
+Continued on next page
+
+===== PAGE 198 =====
+Other Materials, Specifications and Torque Values
+200
+8
+YZ07927,0000016
+–19–05FEB02–2/2
+Degrees Fahrenheit
+= (°C x 1.8) + 32
+Degrees Celsius (Degrees Centigrade; °C)
+= (°F-32) x 0.56
+CTM57 (15APR03)
+200-8
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=144
+
+===== PAGE 199 =====
+Other Materials, Specifications and Torque Values
+200
+9
+DX,TORQ1
+–19–01OCT99–1/1
+Unified Inch Bolt and Cap Screw Torque Values
+TORQ1A
+–UN–27SEP99
+Top, SAE Grade and Head Markings; Bottom, SAE Grade and Nut Markings
+Grade 1 (No Mark)
+Grade 2a (No Mark)
+Grade 5, 5.1 or 5.2
+Grade 8 or 8.2
+Size
+Lubricatedb
+Dryc
+Lubricatedb
+Dryc
+Lubricatedb
+Dryc
+Lubricatedb
+Dryc
+N•m(lb-ft)
+N•m(lb-ft)
+N•m(lb-ft)
+N•m(lb-ft)
+N•m(lb-ft)
+N•m(lb-ft)
+N•m(lb-ft)
+N•m(lb-ft)
+1/4
+3.8 (2.8)
+4.7 (3.5)
+6 (4.4)
+7.5 (5.5)
+9.5 (7)
+12 (9)
+13.5 (10)
+17 (12.5)
+5/16
+7.7 (5.7)
+9.8 (7.2)
+12 (9)
+15.5 (11.5)
+19.5 (14.5)
+25 (18.5)
+28 (20.5)
+35 (26)
+3/8
+13.5 (10)
+17.5 (13)
+22 (16)
+27.5 (20)
+35 (26)
+44 (32.5)
+49 (36)
+63 (46)
+7/16
+22 (16)
+28 (20.5)
+35 (26)
+44 (32.5)
+56 (41)
+70 (52)
+80 (59)
+100 (74)
+1/2
+34 (25)
+42 (31)
+53 (39)
+67 (49)
+85 (63)
+110 (80)
+120 (88)
+155 (115)
+9/16
+48 (35.5)
+60 (45)
+76 (56)
+95 (70)
+125 (92)
+155 (115)
+175 (130)
+220 (165)
+5/8
+67 (49)
+85 (63)
+105 (77)
+135 (100)
+170 (125)
+215 (160)
+240 (175)
+305 (225)
+3/4
+120 (88)
+150 (110)
+190 (140)
+240 (175)
+300 (220)
+380 (280)
+425 (315)
+540 (400)
+7/8
+190 (140)
+240 (175)
+190 (140)
+240 (175)
+490 (360)
+615 (455)
+690 (510)
+870 (640)
+1
+285 (210)
+360 (265)
+285 (210)
+360 (265)
+730 (540)
+920 (680)
+1030 (760)
+1300 (960)
+1-1/8
+400 (300)
+510 (375)
+400 (300)
+510 (375)
+910 (670)
+1150 (850)
+1450 (1075)
+1850 (1350)
+1-1/4
+570 (420)
+725 (535)
+570 (420)
+725 (535)
+1280 (945)
+1630 (1200)
+2050 (1500)
+2600 (1920)
+1-3/8
+750 (550)
+950 (700)
+750 (550)
+950 (700)
+1700 (1250)
+2140 (1580)
+2700 (2000)
+3400 (2500)
+1-1/2
+990 (730)
+1250 (930)
+990 (730)
+1250 (930)
+2250 (1650)
+2850 (2100)
+3600 (2650)
+4550 (3350)
+a Grade 2 applies for hex cap screws (not hex bolts) up to 6 in. (152 mm) long. Grade 1 applies for hex cap screws over 6 in. (152 mm) long,
+and for all other types of bolts and screws of any length.
+b "Lubricated" means coated with a lubricant such as engine oil, or fasteners with phosphate and oil coatings.
+c "Dry" means plain or zinc plated without any lubrication.
+DO NOT use these values if a different torque value or tightening
+Make sure fastener threads are clean and that you properly start
+procedure is given for a specific application. Torque values listed are
+thread engagement. This will prevent them from failing when
+for general use only. Check tightness of fasteners periodically.
+tightening.
+Shear bolts are designed to fail under predetermined loads. Always
+Tighten plastic insert or crimped steel-type lock nuts to approximately
+replace shear bolts with identical grade.
+50 percent of the dry torque shown in the chart, applied to the nut,
+not to the bolt head. Tighten toothed or serrated-type lock nuts to the
+full torque value.
+Fasteners should be replaced with the same or higher grade. If
+higher grade fasteners are used, these should only be tightened to
+the strength of the original.
+CTM57 (15APR03)
+200-9
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=145
+
+===== PAGE 200 =====
+Other Materials, Specifications and Torque Values
+200
+10
+DX,TORQ2
+–19–01OCT99–1/1
+Metric Bolt and Cap Screw Torque Values
+TORQ2
+–UN–07SEP99
+Top, Property Class and Head Markings; Bottom, Property Class and Nut Markings
+Class 4.8
+Class 8.8 or 9.8
+Class 10.9
+Class 12.9
+Size
+Lubricateda
+Dryb
+Lubricateda
+Dryb
+Lubricateda
+Dryb
+Lubricateda
+Dryb
+N•m(lb-ft)
+N•m(lb-ft)
+N•m(lb-ft)
+N•m(lb-ft)
+N•m(lb-ft)
+N•m(lb-ft)
+N•m(lb-ft)
+N•m(lb-ft)
+M6
+4.7 (3.5)
+6 (4.4)
+9 (6.6)
+11.5 (8.5)
+13 (9.5)
+16.5 (12.2)
+15.5 (11.5)
+19.5 (14.5)
+M8
+11.5 (8.5)
+14.5 (10.7)
+22 (16)
+28 (20.5)
+32 (23.5)
+40 (29.5)
+37 (27.5)
+47 (35)
+M10
+23 (17)
+29 (21)
+43 (32)
+55 (40)
+63 (46)
+80 (59)
+75 (55)
+95 (70)
+M12
+40 (29.5)
+50 (37)
+75 (55)
+95 (70)
+110 (80)
+140 (105)
+130 (95)
+165 (120)
+M14
+63 (46)
+80 (59)
+120 (88)
+150 (110)
+175 (130)
+220 (165)
+205 (150)
+260 (190)
+M16
+100 (74)
+125 (92)
+190 (140)
+240 (175)
+275 (200)
+350 (255)
+320 (235)
+400 (300)
+M18
+135 (100)
+170 (125)
+265 (195)
+330 (245)
+375 (275)
+475 (350)
+440 (325)
+560 (410)
+M20
+190 (140)
+245 (180)
+375 (275)
+475 (350)
+530 (390)
+675 (500)
+625 (460)
+790 (580)
+M22
+265 (195)
+330 (245)
+510 (375)
+650 (480)
+725 (535)
+920 (680)
+850 (625)
+1080 (800)
+M24
+330 (245)
+425 (315)
+650 (480)
+820 (600)
+920 (680)
+1150 (850)
+1080 (800)
+1350 (1000)
+M27
+490 (360)
+625 (460)
+950 (700)
+1200 (885)
+1350 (1000)
+1700 (1250)
+1580 (1160)
+2000 (1475)
+M30
+660 (490)
+850 (625)
+1290 (950)
+1630 (1200)
+1850 (1350)
+2300 (1700)
+2140 (1580)
+2700 (2000)
+M33
+900 (665)
+1150 (850)
+1750 (1300)
+2200 (1625)
+2500 (1850)
+3150 (2325)
+2900 (2150)
+3700 (2730)
+M36
+1150 (850)
+1450 (1075)
+2250 (1650)
+2850 (2100)
+3200 (2350)
+4050 (3000)
+3750 (2770)
+4750 (3500)
+a "Lubricated" means coated with a lubricant such as engine oil, or fasteners with phosphate and oil coatings.
+b "Dry" means plain or zinc plated without any lubrication.
+DO NOT use these values if a different torque value or tightening
+Make sure fastener threads are clean and that you properly start
+procedure is given for a specific application. Torque values listed are
+thread engagement. This will prevent them from failing when
+for general use only. Check tightness of fasteners periodically.
+tightening.
+Shear bolts are designed to fail under predetermined loads. Always
+Tighten plastic insert or crimped steel-type lock nuts to approximately
+replace shear bolts with identical property class.
+50 percent of the dry torque shown in the chart, applied to the nut,
+not to the bolt head. Tighten toothed or serrated-type lock nuts to the
+full torque value.
+Fasteners should be replaced with the same or higher property class.
+If higher property class fasteners are used, these should only be
+tightened to the strength of the original.
+CTM57 (15APR03)
+200-10
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=146
+
+===== PAGE 201 =====
+Other Materials, Specifications and Torque Values
+200
+11
+YZ07927,0000011
+–19–04FEB02–1/1
+Suggested Wrenching Torque for Tapered
+Pipe Thread1
+TAPERED PIPE THREAD WITH SEALANT CHART
+Thread Size
+N•m
+lb-ft
+1/16-27 UNF ..............................
+15 .........................
+10
+1/8-27 UNF ................................
+20 .........................
+15
+1/4-18 UNF ................................
+25 .........................
+20
+3/8-18 UNF ................................
+35 .........................
+25
+1/2-14 UNF ................................
+45 .........................
+35
+3/4-14 UNF ................................
+60 .........................
+45
+1-11 1/2 UN ...............................
+75 .........................
+55
+1-1/4-11 1/2 UN ........................
+95 .........................
+70
+1-1/2-11 1/2 UN ........................
+110 .......................
+80
+2-11 1/2 UN ...............................
+130 .......................
+95
+TAPERED PIPE THREAD WITHOUT SEALANT CHART
+Thread Size
+N•m
+lb-ft
+1/16-27 UNF ..............................
+20 .........................
+15
+1/8-27 UNF ................................
+25 .........................
+20
+1/4-18 UNF ................................
+35 .........................
+25
+3/8-18 UNF ................................
+45 .........................
+35
+1/2-14 UNF ................................
+60 .........................
+45
+3/4-14 UNF ................................
+75 .........................
+55
+1-11 1/2 UN ...............................
+90 .........................
+65
+1-1/4-11 1/2 UN ........................
+110 .......................
+80
+1-1/2-11 1/2 UN ........................
+130 .......................
+95
+2-11 1/2 UN ...............................
+160 .......................
+120
+1SUGGESTED WRENCHING TORQUE FOR TAPERED PIPE THREAD
+charts meet FUNK Engineering Procedures Manual Torque
+Specifications QS04.01.4 (YZS-101).
+CTM57 (15APR03)
+200-11
+28000, 56000, 57000, 59000, 61000 Pump Drives
+041503
+PN=147

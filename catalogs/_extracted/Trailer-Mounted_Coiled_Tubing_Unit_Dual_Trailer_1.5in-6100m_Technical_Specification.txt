@@ -1,0 +1,1171 @@
+
+===== PAGE 1 =====
+ 
+ 
+ 
+ 
+ 
+第 1 页 共 23 页 
+ 
+ 
+ 
+ 
+80K 1.50"-6100 m 
+Trailer-Mounted Coiled 
+Tubing Unit 
+ 
+ 
+Technical Specification 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+===== PAGE 2 =====
+ 
+ 
+ 
+ 
+ 
+第 2 页 共 23 页 
+1. General Overview 
+➢ The complete equipment consists of Coiled Tubing Trailer I and Trailer II. Trailer I 
+includes Trailer Chassis I, Control Cabin Skid, Tubing Reel Skid, Hose Reels, 
+Injector Head, Gooseneck, BOP, Stripper, BOP Riser, etc. Trailer II includes 
+Trailer Chassis II, Generator, Power Unit Skid, Fuel Tank, Tool Box, etc. 
+➢ The supplied equipment and accessories are brand-new, genuine products, suitable 
+for oilfield site environments. 
+➢ The design specifications, manufacturing processes, and technical quality of the 
+supplied equipment comply with relevant international standards including API, 
+NACE, etc. 
+➢ The control system, instrument boxes, and related devices of the supplied 
+equipment have good sealing performance, with rainproof, sandproof, and 
+shock-resistant capabilities. 
+➢ Operating ambient temperature: -29 to +55°C. 
+➢ The equipment layout on the skids is rational, facilitating operation, inspection, and 
+maintenance. Necessary operating platforms, walkways, ladders, and warning 
+signs are provided. All exposed moving parts and high-temperature components 
+are equipped with safety guards. Two fire extinguishers are provided for the 
+complete unit. 
+➢ Instrumentation uses both SI and Imperial units; all gauges meet the applicable 
+anti-vibration requirements. 
+➢ All hydraulic / pneumatic / electrical lines are coded and labeled. 
+➢ The entire equipment undergoes pre-paint surface preparation and primer coating, 
+with topcoat applied per manufacturer's standard color specifications. 
+➢ The supplied equipment complies with HSE regulations regarding operator 
+protection. 
+➢ The main technical requirements for the manufactured coiled tubing equipment are 
+governed by this specification. Structural descriptions may be adjusted during the 
+detailed design stage through mutual agreement based on site conditions. 
+
+===== PAGE 3 =====
+ 
+ 
+ 
+ 
+ 
+第 3 页 共 23 页 
+2. Design and Manufacturing Standards 
+The CTU shall be designed and manufactured in accordance with, but not limited to, 
+the following standards: 
+API Spec RP5C7     Recommended Practices for Coiled Tubing Operations 
+API Spec Q1     
+ 
+Quality Management System for Oil and Gas Product Supply 
+Organizations 
+API Spec 6A     
+ 
+ Wellhead and Christmas Tree Equipment 
+API Spec 16B     
+ 
+Coiled Tubing, Pressure Control, and Wireline Well 
+Intervention Equipment 
+NACE Spec MR-01-75    Metallurgical Verification for Sulfide Stress Cracking 
+Resistance for Oilfield Equipment 
+Quality Control System:   
+Full-process quality control during design, production, and 
+manufacturing per ISO 9001. 
+3. 3. Equipment Technical Parameters 
+3.1 Overall Dimensions and Weight 
+Trailer I Dimensions (L×W×H): ~14,500 × 2,500 × 4,480 mm 
+Trailer II Dimensions (L×W×H): ~12,000 × 2,500 × 4,200 mm 
+Trailer I Total Weight: ~31 t (excluding tubing) 
+Trailer II Total Weight: ~20 t 
+3.2 Main Technical Parameters 
+Maximum Pulling Force: 80,000 lbs 
+Maximum Injecting Force: 40,000 lbs 
+Maximum Speed (High Gear): 200 ft/min 
+Maximum Speed (Low Gear): 108 ft/min 
+Minimum Running Speed: 3 ft/min 
+Gooseneck Radius: 72" 
+Maximum Reel Capacity: 1.5" tubing: 6,829 m 
+
+===== PAGE 4 =====
+ 
+ 
+ 
+ 
+ 
+第 4 页 共 23 页 
+BOP (FET): Bore 4-1/16", Working Pressure 10,000 psi 
+Stripper (FET): Bore 4-1/16", Working Pressure 10,000 psi 
+BOP Riser (FET): Bore 4-1/16", Working Pressure 10,000 psi 
+4. Trailer I Configuration and Parameters 
+4.1 Trailer I Chassis 
+Chassis: Drop-deck low-bed semi-trailer 
+Weight Rating: Permitted gross weight 55 t 
+Overall Dimensions: 14,500 × 2,500 × 1,700 mm 
+Axles: 3 BPW 14 t axles (tandem) 
+Brake System: Equipped with brakes, brake shoes, ABS, and parking brake 
+Tires: 12.00R20 × 12 tires 
+Leaf Springs: 8 leaves 
+Suspension: Reinforced 3-axle suspension 
+Landing Gear: One set of 30 t hydraulic landing gear; one set of JOST A441-S-TAB 
+single-acting landing gear. Max static load 60 t; 
+max dynamic load 
+30 t 
+Material: Q690CF (yield strength 690 MPa), CO2 shielded arc welded 
+Spare Tire: 1 pc 
+Fifth Wheel Kingpin: JOST No. 90 kingpin, with 3-1/2" to 2-1/2" adapter 
+Electrical System: Voltage 24V; equipped with LED lights including side marker 
+lights, tail lights, turn signals, and rear fog 
+lights; CCC certified 
+Painting: Per SA 2.5; epoxy polyamide primer 
+polyamide primer; final film thickness 85–100 
+μm 
+
+===== PAGE 5 =====
+ 
+ 
+ 
+ 
+ 
+第 5 页 共 23 页 
+4.2 Injector Head 
+The injector head is a FOXSSON product, equipped with a 72" gooseneck, suitable for 
+1.50" OD coiled tubing. 
+4.2.1 Main Technical Parameters 
+Maximum Pulling Force: 80,000 lbs 
+Maximum Injecting Force: 40,000 lbs 
+Maximum Speed (High Gear): 200 ft/min 
+Maximum Speed (Low Gear): 108 ft/min 
+Minimum Running Speed: 3 ft/min 
+Gooseneck Radius: 72" 
+4.2.2 The design load capacity of all structural and auxiliary systems of the injector head 
+is 95,000 lbs. 
+4.2.3 The injector head gearbox is a double planetary gearbox with high reduction ratio. 
+Each side has an input shaft, brake, and power output sprocket; the integral drive 
+sprocket ensures precise alignment and enhanced strength. 
+4.2.4 The injector head is powered by a high-speed, high-pressure, swashplate-type 
+variable-displacement piston hydraulic motor. 
+4.2.5 The brake is installed between the motor and gearbox; it is spring-loaded / 
+pressure-released with manual braking capability. 
+4.2.6 The hydraulic motor is directly connected to two counterbalance valves to prevent 
+runaway in case of power loss. 
+4.2.7 The two hydraulic lines supplying the motor are fitted with high-pressure filters 
+with visual clogging indicators. 
+4.2.8 The injector head uses a quick-change tubing gripping system. 
+4.2.9 The injector head is equipped with heavy-duty chains and "quick-connect" gripper 
+block carriers. Gripper blocks are integral semi-circular grooved type. Each carrier has 
+two lifetime-lubricated heavy-duty bearings, enabling gripper block changes for different 
+tubing sizes without chain replacement. 
+
+===== PAGE 6 =====
+ 
+ 
+ 
+ 
+ 
+第 6 页 共 23 页 
+4.2.10 The tubing clamping system uses three independent hydraulic cylinders, each 
+circuit equipped with an accumulator. Tubing clamping is achieved through a pair of 
+integral, reversible, hardened and polished steel slide plates. The slide plate system 
+self-centers, ensuring uniform loading on the gripper blocks and tubing. The clamping 
+system is remotely controlled via valves on the control cabin panel. 
+4.2.11 Chain tensioning is achieved by a tensioning hydraulic cylinder; the tensioning 
+system is remotely controlled via valves in the control cabin. 
+4.2.12 The injector head chain lubrication system uses a pressurized spray system, 
+remotely controlled via valves on the control cabin panel. 
+4.2.13 The gooseneck position is adjustable; it is of flared design with a 72" bending 
+radius, mounted on the injector head, and can be folded and disassembled for storage and 
+transport. 
+4.2.14 Equipped with a double-acting hydraulic load cell to indicate tubing weight 
+(over-pull) and slack. 
+4.2.15 A flange for connection to the stripper is mounted at the base of the injector head, 
+using pin-type connection for quick disassembly. 
+4.2.16 The outer frame has 4 lifting lugs. The outer frame and slings are only for lifting 
+the injector head during shipment and rig-up; they must not be used to lift the full load on 
+the injector head. 
+4.2.17 A set of short support legs is provided to support the injector head with stripper 
+installed. 
+4.2.18 A set of long, adjustable-length aluminum support legs is provided to support the 
+injector head at the wellhead. 
+4.2.19 The injector head is equipped with a folding work platform. 
+4.2.20 Both electronic and mechanical depth counters are provided; tubing depth is 
+displayed locally and remotely transmitted to the control console. 
+4.3 Blowout Preventer (BOP) 
+4.3.1 Brand: FET (Vanoil). 
+
+===== PAGE 7 =====
+ 
+ 
+ 
+ 
+ 
+第 7 页 共 23 页 
+4.3.2 Bore: 4-1/16". 
+4.3.3 Structure: Integral, four-ram. From top to bottom: blind (full-seal), shear, pipe-ram 
+slips, and pipe (half-seal) rams. Hydraulically controlled; hydraulic cylinder rated working 
+pressure 3,000 psi. 
+4.3.4 The blind, slips, and pipe rams are equipped with locking devices for mechanical 
+locking after hydraulic closure. 
+4.3.5 Rated Working Pressure: 10,000 psi; Test Pressure: 15,000 psi 
+4.3.6 Operating Temperature: -20°F to 250°F. 
+4.3.7 Service Environment: H2S (H2S ≤ 0.5 psi). 
+4.3.8 Applicable Tubing Size: 1" to 2-3/8". 
+4.3.9 Top Connection: 4-1/16"-10K BX155 bolted flange, with 2 pcs 4-1/16"-10K BX155 
+flange × CB44 box adapters. 
+4.3.10 Bottom Connection: 4-1/16"-10K BX155 blind bore flange, with 1 pc 4-1/16"-10K 
+BX155 flange × CB44 pin adapter. 
+4.3.11 Side Connection: BX 2-1/16"-10K BX152 bolted flange × Fig 2" 1502 box. 
+4.3.12 Hydraulic Connection: NPT 1/2". 
+4.3.13 Rams are interchangeable by replacing the ram blocks. 
+4.3.14 This BOP is configured for 1.50" OD coiled tubing. 
+4.4 Side-Door Stripper 
+4.4.1 Brand: FET (Vanoil). 
+4.4.2 Bore: 4-1/16". 
+4.4.3 Structure: Side-door, single-stage. Hydraulically controlled; hydraulic cylinder rated 
+working pressure 3,000 psi. 
+4.4.4 Rated Working Pressure: 10,000 psi; Test Pressure: 15,000 psi 
+4.4.5 Operating Temperature: -20°F to 250°F. 
+4.4.6 Service Environment: H2S (H2S ≤ 0.5 psi). 
+4.4.7 Applicable Tubing Size: 1" to 2-7/8". 
+4.4.8 Top Connection: 8 × 1-1/14"-7UNC. 
+
+===== PAGE 8 =====
+ 
+ 
+ 
+ 
+ 
+第 8 页 共 23 页 
+4.4.9 Bottom Connection: CB44 pin. 
+4.4.10 Side Connection: BX 2-1/16"-10K BX152 bolted flange × Fig 2" 1502 box. 
+4.4.11 Hydraulic Connections: Side-door opening: NPT 3/8"; Ram opening: NPT 1/2". 
+4.4.12 This stripper is configured for 1.50" OD coiled tubing. 
+4.5 BOP Riser (Flow Tube) 
+BOP risers: 4.06" bore, 5,000 psi WP; 3 pcs of 6 ft and 6 pcs of 4 
+ft length. Threaded connections at both ends: one end CB44 pin, the other end CB44 box. 
+          
+4.6 Hydraulic Hose Reels and Hoses 
+4.6.1 BOP Control Hose Reel 
+One BOP control hose reel, with 16 swivel connections, hoses rated for 3,000 psi 
+working pressure, hose length 40 m. 
+4.6.2 Injector Head Control Hose Reel 
+One injector head control hose reel, with 16 swivel connections, hoses rated for 3,000 
+psi working pressure, length 40 m. 
+4.6.3 Injector Head Power Hose Reel 
+One injector head power hose reel, with 2 swivel connections, hoses rated for 3,000 
+psi working pressure, length 40 m. 
+4.6.4 Hose Reel Drive 
+The hydraulic hose reels are driven by hydraulic motors, operated through directional 
+and speed control valves. 
+4.6.5 Quick-Connection Manifold Panel 
+The hydraulic hose reels are located behind the coiled tubing reel. The BOP and 
+injector head control hose reels are equipped with multi-port hydraulic swivels, directly 
+connected to the quick-connection junction panel. Nameplates are installed on all bulkhead 
+fittings. 
+
+===== PAGE 9 =====
+ 
+ 
+ 
+ 
+ 
+第 9 页 共 23 页 
+4.7 Control Cabin Skid 
+4.7.1 The control cabin skid enables centralized monitoring and control of key operating 
+parameters of the coiled tubing equipment. The skid has 4-point lifting lugs and a pin-type 
+removable guard frame surrounding the entire skid. Except for a hinged bar above the door 
+header, the frame is fully enclosed with no openings or hinges. The cabin skid base has 
+forklift slots for moving the skid: 300 mm × 150 mm fork pockets, 1,830 mm 
+center-to-center. The cabin body is made of stainless steel. 
+4.7.2 The cabin is of lifting type. During operations, it is raised to the appropriate height by 
+hydraulic cylinders so the operator has a clear view of the wellhead and coiled tubing 
+operations. Once in the raised position, the cabin is mechanically locked to prevent 
+slippage. Pivot points are equipped with grease fittings and stainless steel pins. Lifting 
+stroke: 800–1,000 mm. 
+4.7.3 Control Cabin Dimensions (L×W×H): 83" × 157" × 88". 
+4.7.4 A pull-out platform is provided for entering the cabin door; the platform extends to 
+the cabin door area. The platform is installed parallel to the cabin rather than directly 
+facing it. Handrails are provided on both the access ladder and platform. Handrails are 
+made of stainless steel and can be secured to the guard frame for storage. Ladder treads and 
+platform are covered with fiberglass anti-slip grating. The ladder is formed from bent steel 
+plate. The ladder is stored in a retractable bracket under the cabin skid base. 
+4.7.5 There is a 75 mm clearance all around between the cabin and the guard frame, so that 
+shackles do not damage the cabin during lifting. A bolted protective plate is designed 
+alongside the cabin roof. 
+4.7.6 The cabin is fully enclosed and insulated, with a swing-type exterior door featuring a 
+sealed, insulated structure. The door has a 300 mm × 300 mm observation window. The 
+door is on the side of the skid; an emergency escape window is provided at the rear of the 
+cabin. A ladder surrounds the skid for roof access and emergency evacuation; the ladder 
+has anti-slip features. Interior walls are white resin-textured panels. Flooring is gray plastic 
+floor tiles. 
+
+===== PAGE 10 =====
+ 
+ 
+ 
+ 
+ 
+第 10 页 共 23 
+4.7.7 The cabin has a 5° slanted front window spanning the full cabin width, equipped with 
+pneumatic windshield wipers and stainless steel guards. The wiper control valve is clearly 
+labeled on the instrument panel. The guard frame mesh is mounted on the inner side of the 
+frame. A folding step is provided below the frame crossbeam. The front window uses 
+high-strength impact-resistant glass. 
+4.7.8 Two 450 mm × 600 mm sliding windows are located on each side of the cabin, 
+positioned at a height suitable for operator observation and installed toward the front. Both 
+side windows are equipped with stainless steel protective bars. 
+4.7.9 The cabin roof is integrally bent and welded with no openings. Equipped with 4 × 
+220 VAC exterior floodlights (2 front, 2 rear) and 2 × 220 VAC interior lights. Exterior 
+lights are mounted at the four exterior corners of the cabin and equipped with stainless 
+steel guards. Interior lights have a 30-minute emergency backup battery for power failure. 
+Required supply: 220 VAC, 50 Hz. 
+4.7.10 An air horn is installed below the front of the cabin. The air horn control valve is 
+clearly labeled on the instrument panel. 
+4.7.11 A height-, tilt-, and rotation-adjustable operator seat (black vinyl upholstery) is 
+provided at the center of the cabin. A full-width bench seat (black vinyl) is installed on the 
+rear wall. A work desk is mounted beside the side wall for data acquisition and other 
+equipment installation. 
+4.7.12 Quick-removal panels with handles are installed on the front exterior and both sides 
+of the cabin for internal access to the console. The panels are secured with quarter-turn 
+fasteners and can be removed without tools. 
+4.7.13 The cabin is equipped with 2 wall-mounted 12,000–18,000 BTU air conditioning 
+units, suitable for tropical climates. 
+4.7.14 The cabin is equipped with marine-grade cables, multi-pin plugs, and multi-pin 
+sockets. Cables include: 12V power to the cabin, tachometer, and engine control. All 
+cables are 24 m long and stored on reels. A 15,000 psi dual-pen circular chart recorder is 
+provided (for wellhead and circulation pressure). 
+4.7.15 Four cable feed-through modules are provided in the cabin floor for routing cables 
+into the cabin, enabling convenient connection to the DAS box and other 
+
+===== PAGE 11 =====
+ 
+ 
+ 
+ 
+ 
+第 11 页 共 23 
+electrical/electronic components. 
+4.7.16 Two pneumatic and mechanical emergency manual pumps are installed below the 
+panel, with panel-mounted air regulating valves and bleed valves. 
+4.7.17 Control Console, Controllers, and Instruments 
+The console is L-shaped with upper and lower panels, allowing the operator at the 
+operating position to conveniently reach all controls. Integrated controls and instruments 
+include: 
+➢ 
+Engine operating status display module; readable data includes engine speed, oil 
+pressure, water temperature, voltage 
+➢ 
+Engine throttle 
+➢ 
+Engine start switch 
+➢ 
+Generator emergency shut-down 
+➢ 
+Air pressure gauge 
+➢ 
+Hydraulic oil temperature gauge 
+➢ 
+Priority control pressure gauge 
+➢ 
+Injector head pressure regulating valve 
+➢ 
+Injector head up/down directional control valve 
+➢ 
+Injector head hydraulic pump control valve (speed) 
+➢ 
+Injector head hydraulic motor control valve (torque and speed) 
+➢ 
+Injector head motor pressure gauge 
+➢ 
+Injector head hydraulic pump charge pressure gauge 
+➢ 
+Injector head hydraulic pump control pressure gauge 
+➢ 
+Injector head hydraulic motor control pressure gauge 
+➢ 
+Injector head brake control pressure gauge 
+➢ 
+Injector head chain lubrication control valve 
+➢ 
+Injector head clamping selector switch 
+➢ 
+Injector head clamping supply pressure gauge 
+➢ 
+Injector head clamping pressure regulation 
+➢ 
+Injector head upper clamping control lever 
+➢ 
+Injector head middle clamping control lever 
+
+===== PAGE 12 =====
+ 
+ 
+ 
+ 
+ 
+第 12 页 共 23 
+➢ 
+Injector head lower clamping control lever 
+➢ 
+Injector head upper clamping pressure gauge 
+➢ 
+Injector head middle clamping pressure gauge 
+➢ 
+Injector head lower clamping pressure gauge 
+➢ 
+Injector head emergency clamping supply 
+➢ 
+Injector head chain tensioning pressure regulating valve 
+➢ 
+Injector head chain tensioning pressure gauge 
+➢ 
+Injector head chain tensioning pressure regulation 
+➢ 
+Injector head emergency chain tensioning supply 
+➢ 
+Injector head chain lubrication selector switch 
+➢ 
+BOP supply switch 
+➢ 
+BOP manual emergency switch 
+➢ 
+BOP supply pressure gauge 
+➢ 
+BOP system pressure gauge 
+➢ 
+BOP blind ram control (with lock and latching device) 
+➢ 
+BOP shear ram control (with lock and latching device) 
+➢ 
+BOP pipe ram control (with lock and latching device) 
+➢ 
+BOP slips ram control (with lock and latching device) 
+➢ 
+Auxiliary BOP control (with lock and latching device) 
+➢ 
+Auxiliary BOP control (with lock and latching device) 
+➢ 
+No.1 stripper pressure gauge 
+➢ 
+No.2 stripper pressure gauge 
+➢ 
+Stripper selector control valve (No.1 / No.2 stripper selection) 
+➢ 
+Pneumatic hand pump air pressure regulating valve 
+➢ 
+Pneumatic hand pump pressure gauge 
+➢ 
+Stripper pressure relief valve 
+➢ 
+Stripper quick-clamp valve 
+➢ 
+No.1 stripper directional control valve 
+➢ 
+No.2 stripper directional control valve 
+➢ 
+Wellhead pressure gauge (MD TOTCO, 15,000 psi) 
+
+===== PAGE 13 =====
+ 
+ 
+ 
+ 
+ 
+第 13 页 共 23 
+➢ 
+Circulation pressure gauge (MD TOTCO, 15,000 psi) 
+➢ 
+Coiled tubing flow rate electronic display 
+➢ 
+Coiled tubing depth electronic display 
+➢ 
+Weight indicator (analog and digital display) 
+➢ 
+Tubing reel brake control 
+➢ 
+Tubing reel tension control 
+➢ 
+Tubing reel directional control (with locking device) 
+➢ 
+Tubing reel pressure gauge 
+➢ 
+Tubing reel brake pressure gauge 
+➢ 
+Reel guide arm lift/lower control (with locking device) 
+➢ 
+Reel forced tubing guide control 
+➢ 
+Reel tubing lubrication control 
+➢ 
+Front light switch 
+➢ 
+Rear light switch 
+➢ 
+Rear light switch 
+➢ 
+Cabin interior light switch 
+➢ 
+Console panel lighting switch 
+➢ 
+Air horn control 
+➢ 
+Windshield wiper control 
+➢ 
+All emergency levers are red in color 
+4.7.18 Control Cabin Hydraulic Hoses and Fittings 
+4.7.18.1 All hoses are equipped with quick-connect fittings; fitting caps and plugs are 
+securely attached to the hoses. 
+4.7.18.2 Hose reels are mounted in the guard frame in front of the control cabin. 
+4.7.18.3 All control hose reels are fitted with multi-port hydraulic swivels for direct 
+connection to the bulkhead panel. 
+4.7.18.4 Two 8 kg fire extinguishers are installed on the equipment. 
+4.7.18.5 All hose reels are fitted with multi-port hydraulic swivels for direct connection to 
+the bulkhead panel. Bulkhead plates are provided on the hose reels; reels are mounted in 
+front of the cabin. 
+
+===== PAGE 14 =====
+ 
+ 
+ 
+ 
+ 
+第 14 页 共 23 
+4.7.18.6 A 4-spool control valve located on the right side of the control cabin operates the 
+hose reels; the 4 spools independently control each hose reel. An additional single-spool 
+valve operates the cabin lift cylinder. 
+4.7.18.7 Stainless steel hose clamps are installed at the ends of all hose bundles. Stainless 
+steel hose tags have 6 mm tall numbers on both sides. 
+4.7.18.8 The injector head and BOP hose bundles have chain and ring connection points on 
+both the injector head and BOP. 
+4.8 Data Acquisition and Analysis Software 
+Data acquisition and analysis software includes TAS, FACT, 
+and Data Acquisition System (3 systems total). Software by MEDCO, with dongle and 
+antivirus. 
+Compatible with Microsoft Windows; can be installed on multiple computers. 
+4.8.1 Tubing Analysis System (TAS) 
+The Tubing Analysis System (TAS) is a computer program used to perform various 
+simulations frequently required in computer and tubing applications. TAS serves as a 
+coiled tubing operations simulator, enabling design of flow rate strings, drillpipe 
+applications, underbalanced drilling, cementing, and line simulations. The fluid circulation 
+module can be used for coiled tubing, drillpipe, underbalanced drilling, and many other 
+fluid circulation applications. 
+4.8.2 Fatigue Analysis System (FACT) 
+The coiled tubing fatigue analysis system optimizes the safe use of 
+safe use of coiled tubing strings. Fatigue analysis tracks and analyzes the life consumption 
+of a single coiled tubing string or sections operating in a well or at the oilfield site, and 
+returns consumption data. This software helps determine the maximum number of 
+operating cycles before fatigue failure; this value varies depending on internal pressure and 
+gooseneck/reel dimensions. 
+4.8.3 Data Acquisition System: The data acquisition system collects and displays the 
+following: 
+
+===== PAGE 15 =====
+ 
+ 
+ 
+ 
+ 
+第 15 页 共 23 
+A. Over-pull (tubing weight) 
+B. Slack (tubing light) 
+C. Circulation pressure 
+D. Wellhead pressure 
+E. Coiled tubing speed 
+F. Coiled tubing depth 
+G. Flow rate 
+H. BOP hydraulic pressure 
+I. Chain gripping pressure 
+J. Chain tensioning pressure 
+K. Injector head hydraulic motor pressure 
+L. Reel hydraulic motor pressure 
+M. Reel brake pressure 
+N. Stripper pressure 
+O. Injector head brake pressure 
+P. Over Pull 
+Q. Engine running hours 
+R. Power unit engine oil pressure 
+4.9 Tubing Reel Skid 
+The tubing reel skid consists of the coiled tubing reel, lubrication oil tank, and skid 
+frame. The skid base is equipped with a drip pan, 300 mm × 150 mm forklift pockets 
+(1,830 mm center-to-center), and lifting lugs at each corner. Enclosed base with drain 
+port. 
+4.9.1 Dimensions and Weight 
+Overall Dimensions (L×W×H): ~4,800 × 2,500 × 3,500 mm 
+Total Weight: ~8 t (excluding tubing) 
+4.9.2 Tubing Reel Body Dimensions 
+Reel Inner Diameter: 84" 
+
+===== PAGE 16 =====
+ 
+ 
+ 
+ 
+ 
+第 16 页 共 23 
+Flange Diameter: 135" 
+Reel Internal Width: 70" 
+4.9.3 Reel Drive 
+Reel is directly driven by hydraulic motor and gearbox (left side), with 
+quick-connect 
+junction panel with quick-connect fittings for connecting the hydraulic motor and 
+hydraulic power. 
+4.9.4 Swivel and High-Pressure Manifold 
+The swivel, internal and external manifolds use 2" high-pressure piping rated for 
+10,000 psi working pressure. The manifold system is equipped with: one 1.75" swivel, 
+one Cameron 2" liquid turbine flow meter, two plug valves, and one set of Honeywell 
+pressure sensors measuring circulation pressure and transmitting data to the control cabin. 
+The internal manifold system includes 2" FIG 1502 wing unions, plug valves, T-unions, 
+and plugs, with a ball injection port. The swivel is FET brand. 
+4.9.5 The tubing guide can perform automatic guiding via chain drive or manual forced 
+guiding via a hydraulic motor; automatic/manual switching is achieved through a clutch. 
+The guide arm elevation angle can be adjusted by a hydraulic cylinder to accommodate 
+different wellhead heights and different layers of coiled tubing on the reel; maximum 
+elevation angle is 87°. 
+4.9.6 An adjustable depth counter is mounted on the guide, suitable for 1-1/4" to 2-7/8" 
+OD coiled tubing. The adjustable depth counter has a 5-digit resettable mechanical 
+counter. An electronic encoder is also installed to feed signals to the data acquisition 
+system; the display can toggle between the guide encoder and injector head encoder 
+signals. 
+4.9.7 A spray-type coiled tubing lubrication device is installed behind the adjustable 
+depth counter, remotely controlled from the control cabin via the pneumatic control 
+system. The coiled tubing lubrication oil tank has a capacity of 112 L; the lubrication 
+tank is provided with a pressure vessel inspection certificate. 
+4.9.8 The coiled tubing reel control hydraulic lines use quick-connect fittings for rapid 
+
+===== PAGE 17 =====
+ 
+ 
+ 
+ 
+ 
+第 17 页 共 23 
+connection and disconnection; hydraulic lines and quick-connect fittings are Eaton or 
+equivalent brand. 
+4.9.9 Steel lug plates are provided on both sides of the coiled tubing reel, equipped with 
+round-link chains and ratchet-type tensioners for securing the reel body during transport. 
+4.9.10 Ladders are mounted on both sides of the reel for operator access during reel 
+inspection and maintenance. 
+4.9.11 The tubing reel body is secured to the skid base by supports. A quick-connection 
+panel for hydraulic lines and electrical/pneumatic circuits is provided, enabling rapid 
+connection and disconnection between the reel body and the hydraulic, electrical, and 
+pneumatic systems. The reel body is equipped with a lifting frame for hoisting, enabling 
+rapid installation and removal of the reel body. 
+4.9.12 Guards are installed on all exposed parts of the drive system. 
+ 
+5. Trailer II Configuration and Parameters 
+5.1 Trailer II Chassis 
+Chassis: Semi-trailer 
+Weight Rating: Permitted gross weight 40 t 
+Overall Dimensions: 12,000 × 2,500 × 1,700 mm 
+Axles: 2 BPW 14 t axles (tandem) 
+Brake System: Equipped with brakes, brake shoes, ABS, and parking brake 
+Tires: 12.00R20 × 8 tires 
+Leaf Springs: 8 leaves 
+Suspension: Reinforced 2-axle suspension 
+Landing Gear: One set of 30 t hydraulic landing gear; one set of JOST A441-S-TAB 
+single-acting landing gear. Max static load 60 t; 
+max dynamic load 
+30 t 
+
+===== PAGE 18 =====
+ 
+ 
+ 
+ 
+ 
+第 18 页 共 23 
+Material: Q690CF (yield strength 690 MPa), CO2 shielded arc welded 
+Spare Tire: 1 pc 
+Fifth Wheel Kingpin: JOST No. 90 kingpin, with 3-1/2" to 2-1/2" adapter 
+Electrical System: Voltage 24V; equipped with LED lights including side marker 
+lights, tail lights, turn signals, and rear fog 
+lights; CCC certified 
+Painting: Per SA 2.5; epoxy polyamide primer 
+polyamide primer; final film thickness 85–100 
+μm 
+5.2 Three-Phase AC Generator Skid 
+The three-phase AC generator skid consists of a diesel engine, generator, and skid 
+frame. The skid base is equipped with lifting holes. Main technical parameters are as 
+follows: 
+Rated Power: 50 kW 
+Voltage: 220 V 
+Overall Dimensions (L×W×H): ~1,880 × 900 × 1,300 mm 
+Total Weight: ~1,200 kg 
+Ambient Temperature: 60°C 
+Air Intake: Turbocharged with aftercooler 
+Governor: Electronic speed governor 
+Starting: 24V electric start 
+Cooling: Closed-loop water cooling 
+5.3 Power Unit Skid 
+Power skid: diesel engine, fuel tank, transfer case, hydraulic pumps, hydraulic tank, 
+radiator, generator, 
+batteries. The skid base has a drip pan, 300 × 150 mm forklift pockets (1,830 mm c-c), and 
+lifting lugs at each corner. Enclosed base with drain port. 
+5.3.1 Dimensions and Weight 
+
+===== PAGE 19 =====
+ 
+ 
+ 
+ 
+ 
+第 19 页 共 23 
+Overall Dimensions (L×W×H): ~4,800 × 2,500 × 2,800 mm 
+Total Weight: ~10 t (excluding fluids) 
+5.3.2 Engine 
+CAT C15 turbocharged diesel engine, 540 HP @ 2,100 RPM, 4-stroke, 6-cylinder; 
+main configuration as follows: 
+➢ Electronic engine management system. 
+➢ Equipped with 24V electric starter motor. 
+➢ 24V 80A DC alternator. 
+➢ Horizontal exhaust muffler system. 
+➢ Heavy-duty air cleaner with restriction indicator. 
+➢ Equipped with intake shut-off valve for emergency engine shutdown. 
+➢ Heavy-duty radiator, suitable for +55°C ambient operating conditions. 
+➢ SAE No. 1 flywheel housing. 
+➢ BENDIX 31.4 CFM air compressor and air system, including a 100 L air 
+receiver, FRL units, safety valve, bleed valve, air pressure gauge, and necessary 
+hose fittings. The compressor maintains 0.8 MPa pressure in the receiver. 
+➢ Equipped with a 550 L stainless steel diesel fuel tank; a baffle plate is provided 
+between suction and return lines inside the tank, with a drain valve at the tank 
+bottom. 
+➢ The diesel engine control panel includes start, stop, emergency stop, and speed 
+control, as well as engine status indicators. 
+5.3.3 Hydraulic System 
+The hydraulic system is engine-driven, with sufficient power to operate and 
+control the coiled tubing reel, injector head, power hose reels, and BOP control 
+system. A transfer case is provided. The hydraulic system is equipped with complete 
+hydraulic components, safety devices, and auxiliary devices to ensure stable system 
+operation. 
+5.3.3.1 Main Hydraulic System 
+
+===== PAGE 20 =====
+ 
+ 
+ 
+ 
+ 
+第 20 页 共 23 
+The main hydraulic system drives the injector head; it is a closed-loop system 
+consisting of hydraulic pumps, hydraulic motors, hydraulic valves, and filters. It has 
+stepless speed regulation. 
+5.3.3.2 Auxiliary Hydraulic System 
+The auxiliary hydraulic system is powered by hydraulic pumps for the 
+following equipment: 
+➢ Tubing reel drive motor 
+➢ Tubing guide motor 
+➢ Tubing guide height control cylinder 
+➢ Hose reel motor 
+➢ Control cabin lift cylinder 
+➢ BOP control 
+➢ Stripper control 
+➢ Injector head chain gripper clamping system 
+➢ Injector head chain tensioning system 
+➢ Hydraulic oil cooling fan 
+5.3.3.3 Accumulators matched to the BOP control are installed in the hydraulic 
+system to enable BOP operation and control in the event of hydraulic system failure. 
+5.3.3.4 A manual hand pump system is provided to supply backup power for the 
+BOP, stripper, injector head chain clamping system, and injector head chain 
+tensioning system. 
+5.3.3.5 High-quality hydraulic oil suitable for all seasons is provided. 
+5.3.3.6 Complete hydraulic components, safety devices, and auxiliary devices are 
+provided; piping is bundled and labeled by system, and tested at 1.5 times the rated 
+working pressure. 
+5.3.3.7 All hydraulic components shall be arranged and installed in accordance with 
+relevant technical standards, and shall be easy to disassemble, repair, and replace. 
+5.4 Tool Box Skid 
+
+===== PAGE 21 =====
+ 
+ 
+ 
+ 
+ 
+第 21 页 共 23 
+The tool box skid base is equipped with 300 mm × 150 mm forklift pockets (1,830 mm 
+center-to-center) and lifting lugs at each corner. 
+Overall Dimensions (L×W×H): ~5,000 × 2,500 × 2,400 mm 
+5.5 Diesel Fuel Tank 
+Diesel fuel tank capacity: 2,000 L. 
+6. Accessories (Quantity: 3 Units) 
+6.1 Adapters and Fittings 
+Item 
+Description 
+QTY. 
+1 
+Adapter 7-1/16" Quick Otis Union Pin To 4- 1/16" Quick Union Box(CB44) 
+3 
+2 
+6"-3000psi Flange × 4-1/16" Union Box 
+3 
+3 
+3"-3000psi Flange × 4-1/16" Union Box  
+3 
+4 
+3"-5000psi Flange × 4-1/16" Union Box  
+3 
+5 
+6"-5000psi Flange × 4-1/16" Union Box  
+3 
+6 
+Gripper Blocks Set For 1-3/4"  for  injector head 
+120 
+7 
+Gripper Blocks Set For 1-1/2" for  injector head 
+180 
+8 
+Conversion Kit For Bop  1-3/4"  
+3 SET 
+9 
+Conversion Kit For Bop  2-3/8" 
+2 SET 
+10 
+Conversion Kit For Stripper 1-3/4"  
+3 SET 
+11 
+Conversion Kit For Stripper 2-3/8"  
+2 SET 
+6.2 Downhole Tools 
+Item 
+Description 
+QTY
+. 
+1 
+FULL SIZE DIMPLE/Slips Connector for 1.5" CT  
+3 
+
+===== PAGE 22 =====
+ 
+ 
+ 
+ 
+ 
+第 22 页 共 23 
+2 
+Knuckle Joint for 1.5" CT  
+3 
+3 
+Centralizer（BOW SPRING） 
+3 
+Above tools are NOV brand. 
+6.3 Two-Year Spare Parts 
+Engine 
+No. 
+Name 
+Specification / Model 
+Qty. 
+Remarks 
+1 
+C15 Engine Fuel Filter 
+ 
+3 
+ 
+2 
+C15 Engine Air Filter 
+ 
+3 
+ 
+3 
+C15 Engine Oil Filter 
+ 
+3 
+ 
+Hydraulic System 
+No. 
+Name 
+Specification / Model 
+Qty. 
+Remarks 
+1 
+Ball Valve (2-way) 
+ 
+3 
+ 
+2 
+Ball Valve (3-way) 
+ 
+3 
+ 
+3 
+Pressure Gauge 40 MPa 
+ 
+3 
+ 
+4 
+Pressure Gauge 25 MPa 
+ 
+3 
+ 
+5 
+Pressure Gauge 16 MPa 
+ 
+3 
+ 
+6 
+Pressure Gauge 6 MPa 
+ 
+3 
+ 
+7 
+Air Pressure Gauge 0–200 psi 
+ 
+3 
+ 
+8 
+Suction Filter Element 
+ 
+3 
+ 
+
+===== PAGE 23 =====
+ 
+ 
+ 
+ 
+ 
+第 23 页 共 23 
+9 
+Return Filter Element 
+ 
+3 
+ 
+10 
+High-pressure Filter Element 
+ 
+3 
+ 
+11 
+Charge Filter 
+ 
+3 
+ 
+12 
+Air Filter Element 
+ 
+3 
+ 
+13 
+3/8" Quick-Connect Fitting 
+ 
+3 
+ 
+14 
+3/4" Quick-Connect Fitting 
+ 
+3 
+ 
+15 
+1/2" Quick-Connect Fitting 
+ 
+3 
+ 
+16 
+Nitrogen Accumulator Charging 
+ 
+3 
+ 
+17 
+O-Ring 1/2" Flange Connection 
+ 
+6 
+ 
+18 
+O-Ring 3/4" Flange Connection 
+ 
+6 
+ 
+19 
+O-Ring 1" Flange Connection 
+ 
+6 
+ 
+20 
+O-Ring 1-1/4" Flange Connection 
+ 
+6 
+ 
+21 
+O-Ring 1-1/2" Flange Connection 
+ 
+6 
+ 
+22 
+O-Ring 2" Flange Connection 
+ 
+6 
+ 
+23 
+O-Ring 1-1/4" Flange Connection 
+ 
+6 
+ 
+Coiled Tubing Reel 
+No. 
+Name 
+Specification / Model 
+Qty. 
+Remarks 
+1 
+Slip Tongue Body 
+ 
+3 
+ 
+2 
+Swivel Repair Kit 
+ 
+3 
+ 
+3 
+Tubing Lubrication Sponge 
+ 
+6 
+ 
+4 
+Clutch Friction Disc 
+ 
+3 
+ 
+5 
+Mechanical Counter Friction 
+ 
+3 
+ 
+6 
+Tubing Lubrication Retaining 
+1.5" tubing 
+3 
+ 
+
+===== PAGE 24 =====
+ 
+ 
+ 
+ 
+ 
+第 24 页 共 23 
+Injector Head 
+No. 
+Name 
+Specification / Model 
+Qty. 
+Remarks 
+1 
+Gripper Block Cushion Pad 
+ 
+12 
+ 
+2 
+Gooseneck Roller 
+ 
+6 
+ 
+3 
+Load Cell Transmission Fluid 
+ 
+3 
+ 
+4 
+Load Cell Repair Kit 
+ 
+3 
+ 
+Wellhead Control Equipment 
+No. 
+Name 
+Specification / Model 
+Qty. 
+Remarks 
+1 
+BOP Repair Kit 
+ 
+3 
+ 
+2 
+Stripper Repair Kit 
+ 
+3 
+ 
+ 
+ 
+ 
+7. Miscellaneous 
+7.1 Technical Documentation 
+Upon delivery, the Supplier shall provide the following documents to the Buyer, and is 
+responsible for the completeness and accuracy of the technical documentation. 
+ Product Operation Manual and O&M Manual: 1 set 
+ Product Certificate of Conformity: 1 set 
+ Packing List: 2 copies 
+ Operation Manuals for Major Purchased Components: 1 set 
+7.2 Quality Assurance 
+7.2.1 Equipment Selection: The purchased unit is a complete set manufactured by a 
+
+===== PAGE 25 =====
+ 
+ 
+ 
+ 
+ 
+第 25 页 共 23 
+specialized professional manufacturer. 
+7.2.2 The technology provided is advanced and reliable; the selected equipment, 
+instruments, and materials are brand new with superior performance, reliable quality, 
+and good vibration and shock resistance. Valid production, quality, and safety 
+certificates for major components are provided. 
+7.2.3 The company is ISO 9001 certified and maintains a strict quality management 
+system. 
+7.2.4 The company has a proven track record of manufacturing and successfully 
+operating multiple sets of similar equipment. 
+7.2.5 The design, production, and commissioning of the complete equipment can be 
+conducted under the supervision of the Buyer's representative; issues raised by the 
+customer are rectified promptly, and production proceeds with the Buyer's approval. 
+7.2.6 Inspection and acceptance are conducted throughout the entire process from 
+design, production, factory delivery, to site installation, fully ensuring the customer 
+receives high-quality, highly reliable equipment. 
+7.2.7 During the warranty period, all quality issues attributable to design or material 
+selection shall be repaired, maintained, and replaced by the Supplier free of charge. 
+The warranty does not cover wear-and-tear consumable components, including (but 
+not limited to): filter elements, air filters, diesel filters, lighting fixtures, etc. 
+7.3 Technical Training 
+To ensure equipment operators fully understand the equipment structure, technical 
+performance, and operation and maintenance, the manufacturer provides 30 days of 
+technical training at the manufacturing plant. Specific content includes: 
+
+===== PAGE 26 =====
+ 
+ 
+ 
+ 
+ 
+第 26 页 共 23 
+7.3.1 10 days trial run testing; 
+7.3.2 15 days facility orientation; 
+7.3.3 30 days operational testing. 
+7.4 After-Sales Service 
+The whole-unit warranty period is one year. During the warranty period, replacement 
+parts caused by Supplier's manufacturing or assembly quality issues are provided free of 
+charge. Damage to parts caused by Buyer's operation is supplied by the Supplier at the 
+Buyer's expense. Beyond the warranty period, the Supplier guarantees prompt and 
+thorough service. 
+ 
+ 
+ 
+ 
+ 
+ 
